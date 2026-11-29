@@ -36987,6 +36987,8 @@ start
 407823	Reach this level again after your fourth rebirth.
 407824	Reach this level again after your fifth rebirth.
 407825	Some of these items can only be bought with W-Coin, and your W-Coin\nbalance cannot cover them. R-Coin cannot be used for those items.
+407826	Reborn II Elite 2.5 Set Box
+407827	A full Elite 2.5 armour set for your class, the reward for your second rebirth. <Right-click to open>
 407830	Equip Astraea Set
 407831	You wear the Astraea Set
 407832	Equip Cold Astraea Set

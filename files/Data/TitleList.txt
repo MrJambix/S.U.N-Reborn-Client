@@ -103,8 +103,8 @@
 	100	405212	1	0	0	0	0	0	0	0	0	0		//	Crownslayer	SUN Ranking Headhunter rank 1
 	101	405213	1	0	0	0	0	0	0	0	0	0		//	Kingsbane	SUN Ranking Headhunter rank 2
 	102	405214	1	0	0	0	0	0	0	0	0	0		//	Bounty Stalker	SUN Ranking Headhunter rank 3
-	103	407710	1	0	0	0	0	0	0	0	0	0		//	Reborn I	Rebirth tier 1 (ACScript 1700)
-	104	407711	1	0	0	0	0	0	0	0	0	0		//	Reborn II	Rebirth tier 2 (ACScript 1701)
-	105	407712	1	0	0	0	0	0	0	0	0	0		//	Reborn III	Rebirth tier 3 (ACScript 1702)
-	106	407713	1	0	0	0	0	0	0	0	0	0		//	Reborn IV	Rebirth tier 4 (ACScript 1703)
-	107	407714	1	0	0	0	0	0	0	0	0	0		//	Reborn V	Rebirth tier 5 (ACScript 1704)
+	103	407710	1	28	1	400	78	1	3	0	0	0		//	Reborn I	Rebirth tier 1 (ACScript 1700)
+	104	407711	1	73	5	8	93	1	200	0	0	0		//	Reborn II	Rebirth tier 2 (ACScript 1701)
+	105	407712	1	49	2	6	51	2	3	0	0	0		//	Reborn III	Rebirth tier 3 (ACScript 1702)
+	106	407713	1	41	1	3	78	1	5	28	1	400		//	Reborn IV	Rebirth tier 4 (ACScript 1703)
+	107	407714	1	78	1	8	73	5	15	28	1	800		//	Reborn V	Rebirth tier 5 (ACScript 1704)

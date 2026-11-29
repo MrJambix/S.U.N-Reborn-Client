@@ -5888,15 +5888,24 @@
 	5228	Rebirth_Title_RebornIII	0	0	0	0	0	105	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					
 	5229	Rebirth_Title_RebornIV	0	0	0	0	0	106	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					
 	5230	Rebirth_Title_RebornV	0	0	0	0	0	107	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					
-	5231	Rebirth_LongRoadBack_class1_repeat	0	0	0	0	0	0	0	0	0	0	0	0	0	1	50242	1	0	50243	1	0	0	0	0	0	0	0	0	0	0
-	5232	Rebirth_LongRoadBack_class2_repeat	0	0	0	0	0	0	0	0	0	0	0	0	0	1	50244	1	0	50245	1	0	0	0	0	0	0	0	0	0	0
-	5233	Rebirth_LongRoadBack_class3_repeat	0	0	0	0	0	0	0	0	0	0	0	0	0	1	50250	1	0	50251	1	0	0	0	0	0	0	0	0	0	0
-	5234	Rebirth_LongRoadBack_class4_repeat	0	0	0	0	0	0	0	0	0	0	0	0	0	1	50246	1	0	50247	1	0	0	0	0	0	0	0	0	0	0
-	5235	Rebirth_LongRoadBack_class5_repeat	0	0	0	0	0	0	0	0	0	0	0	0	0	1	50248	1	0	50249	1	0	0	0	0	0	0	0	0	0	0
-	5236	Rebirth_LongRoadBack_class6_repeat	0	0	0	0	0	0	0	0	0	0	0	0	0	1	50256	1	0	50257	1	0	0	0	0	0	0	0	0	0	0
-	5237	Rebirth_LongRoadBack_class7_repeat	0	0	0	0	0	0	0	0	0	0	0	0	0	1	50142	1	0	0	0	0	0	0	0	0	0	0	0	0	0
-	5238	Rebirth_LongRoadBack_class8_repeat	0	0	0	0	0	0	0	0	0	0	0	0	0	1	50589	1	0	0	0	0	0	0	0	0	0	0	0	0	0
-	5239	Rebirth_LongRoadBack_class9_repeat	0	0	0	0	0	0	0	0	0	0	0	0	0	1	35187	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5231	Rebirth_LongRoadBack_class1_repeat	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5232	Rebirth_LongRoadBack_class2_repeat	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5233	Rebirth_LongRoadBack_class3_repeat	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5234	Rebirth_LongRoadBack_class4_repeat	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5235	Rebirth_LongRoadBack_class5_repeat	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5236	Rebirth_LongRoadBack_class6_repeat	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5237	Rebirth_LongRoadBack_class7_repeat	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5238	Rebirth_LongRoadBack_class8_repeat	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5239	Rebirth_LongRoadBack_class9_repeat	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5246	Rebirth_Second_E25Set_class1	0	0	0	0	0	0	0	0	0	47430	1	0	2	2	50078	10000	0	50079	10000	0	0	0	0	0	0	0	0	0	0
+	5247	Rebirth_Second_E25Set_class2	0	0	0	0	0	0	0	0	0	47431	1	0	2	2	50080	10000	0	50081	10000	0	0	0	0	0	0	0	0	0	0
+	5248	Rebirth_Second_E25Set_class3	0	0	0	0	0	0	0	0	0	47432	1	0	2	2	50086	10000	0	50087	10000	0	0	0	0	0	0	0	0	0	0
+	5249	Rebirth_Second_E25Set_class4	0	0	0	0	0	0	0	0	0	47433	1	0	2	2	50082	10000	0	50083	10000	0	0	0	0	0	0	0	0	0	0
+	5250	Rebirth_Second_E25Set_class5	0	0	0	0	0	0	0	0	0	47434	1	0	2	2	50084	10000	0	50085	10000	0	0	0	0	0	0	0	0	0	0
+	5251	Rebirth_Second_E25Set_class6	0	0	0	0	0	0	0	0	0	47435	1	0	2	2	50088	10000	0	50089	10000	0	0	0	0	0	0	0	0	0	0
+	5252	Rebirth_Second_E25Set_class7	0	0	0	0	0	0	0	0	0	47436	1	0	2	1	50132	10000	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5253	Rebirth_Second_E25Set_class8	0	0	0	0	0	0	0	0	0	47437	1	0	2	1	50324	10000	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5254	Rebirth_Second_E25Set_class9	0	0	0	0	0	0	0	0	0	47438	1	0	2	1	35182	10000	0	0	0	0	0	0	0	0	0	0	0	0	0
 	5240	Quest2468_Paladin_SephiraHelmetP	0	5000	30000	0	0	0	0	0	0	0	0	0	2	1	21435	10000	0	7138	1	0	0	0	0	0	0	0	0	0	0					
 	5241	GhostBusters_Paladin	90981	0	0	0	0	0	0	0	0	0	0	0	2	1	55616	1	0	0	0	0	0	0	0	0	0	0	0	0	0					
 	5242	TempleRuler_Paladin	90983	0	0	0	0	0	0	0	0	0	0	0	2	1	3960	50000	0	0	0	0	0	0	0	0	0	0	0	0	0					
