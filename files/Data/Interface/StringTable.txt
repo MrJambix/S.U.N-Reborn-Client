@@ -13684,9 +13684,9 @@ start
 //¿ÀÈÄ 6:50 2010-01-07	
 155429	PP Card only
 155430	Buy W coin
-155431	W coin(c)
-155432	W coin(p)
-155433	Total W coin
+155431	W-Coin
+155432	R-Coin
+155433	Total
 155434	%d
 155435	%d
 155436	%d

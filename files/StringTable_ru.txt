@@ -2289,6 +2289,7 @@ start
 41204	Сгусток эфира, наполненный силой дикого зверя. Съев его, вы мгновенно получаете немного брони.
 41205	Кажется, будто после него двигаешься быстрее.
 41206	Горькое снадобье из трав. Придаёт сил.
+41209	Guild War Champion's Banner (Guild Master)
 40205	Зелье скорости
 40206	Зелье силы
 180801	Когда же явятся имперские солдаты?
@@ -5825,7 +5826,7 @@ start
 5867	Only the super host of the room can use it.
 5868	You do not have the item of the super host of the room.
 5869	Not an affiliated Premium.
-155304	 W Coin
+155304	 W/R-Coin
 158033	Spirit of the Liberators
 159007	Converts 1 point of proficiency 2 (Berserk, Dragonic, Summon, Circle) to 1 training point.
 159009	Converts 1 spirit to 1 training point.
@@ -7168,6 +7169,7 @@ start
 45147	Sickle of Roshfelt
 150009	You must select a target.
 150010	You need to get closer.
+150586	Paladin Swimsuit Costume (Unlimited)
 155390	Sun point item
 155391	%d
 155388	-%s
@@ -13684,9 +13686,9 @@ start
 //їАИД 6:50 2010-01-07	
 155429	PP Card only
 155430	Buy W coin
-155431	W Coin(c)
-155432	W Coin(p)
-155433	Total W coin
+155431	W-Coin
+155432	R-Coin
+155433	Total
 155434	%d
 155435	%d
 155436	%d
@@ -19360,7 +19362,7 @@ start
 155497	%s
 155498	Amount Currently Held
 155499	Buying Price
-155500	Remaining W Coin
+155500	Remaining W/R-Coin
 155501	Gift
 155504	You don't have enough game money\nto buy it. Please charge more cash to buy it.
 155505	Buy 
@@ -33798,6 +33800,8 @@ start
 202828	Grants nearby allies Penetration and increased base Attack Power.
 204744	Absorption Down
 204745	Reduces the share of damage dealt that is converted to HP.
+204756	Paladin Valentine Costume
+204757	Paladin Frog Costume
 25298	Monster Damage Down
 26292	Reduces the damage taken from monsters.
 91147	Shining Liberation Stone
@@ -34660,6 +34664,11 @@ start
 181982	[E-9] Vasto
 204775	[Ortana] Longinus
 204776	[Ortana II] Void Longinus
+204777	Serient Champion's Banner
+204778	Sonnenschein Conqueror's Flag
+204820	Squire's
+204825	Customized Binding
+204854	Battlefield
 404532	Lance
 160601	Black Kalbus
 160651	Summons your Black Kalbus. <Right click to summon> Once summoned, press <Shift + Space> to enter Flight Mode.
@@ -36867,4 +36876,269 @@ start
 406059	Use a liberation stone of the same grade this skill was liberated with.
 407694	Wishing You Were Relentless
 407695	Keep it in your inventory and its blessing is always on and never expires. Your SD recovers 100 faster, 10% of all damage you take is thrown back at the attacker, and every normal attack, with any weapon, strikes up to three enemies around your target.
+407710	Reborn I
+407711	Reborn II
+407712	Reborn III
+407713	Reborn IV
+407714	Reborn V
+407715	First Rebirth
+407716	Second Rebirth
+407717	Third Rebirth
+407718	Fourth Rebirth
+407719	Fifth Rebirth
+407720	Be reborn once by Aldric the Twice-Born in Etherain. Reward: the title Reborn I.
+407721	Be reborn twice by Aldric the Twice-Born in Etherain. Reward: the title Reborn II.
+407722	Be reborn three times by Aldric the Twice-Born in Etherain. Reward: the title Reborn III.
+407723	Be reborn four times by Aldric the Twice-Born in Etherain. Reward: the title Reborn IV.
+407724	Be reborn five times by Aldric the Twice-Born in Etherain. Reward: the title Reborn V.
+407730	Reborn I: Level 10
+407731	Reborn I: Level 20
+407732	Reborn I: Level 30
+407733	Reborn I: Level 40
+407734	Reborn I: Level 50
+407735	Reborn I: Level 60
+407736	Reborn I: Level 70
+407737	Reborn I: Level 80
+407738	Reborn I: Level 90
+407739	Reborn I: Level 100
+407740	Reborn I: Level 110
+407741	Reborn I: Level 120
+407742	Reborn I: Level 130
+407743	Reborn I: Level 140
+407744	Reborn I: Level 150
+407745	Reborn I: Level 160
+407746	Reborn I: Level 170
+407747	Reborn I: Level 177
+407748	Reborn II: Level 10
+407749	Reborn II: Level 20
+407750	Reborn II: Level 30
+407751	Reborn II: Level 40
+407752	Reborn II: Level 50
+407753	Reborn II: Level 60
+407754	Reborn II: Level 70
+407755	Reborn II: Level 80
+407756	Reborn II: Level 90
+407757	Reborn II: Level 100
+407758	Reborn II: Level 110
+407759	Reborn II: Level 120
+407760	Reborn II: Level 130
+407761	Reborn II: Level 140
+407762	Reborn II: Level 150
+407763	Reborn II: Level 160
+407764	Reborn II: Level 170
+407765	Reborn II: Level 177
+407766	Reborn III: Level 10
+407767	Reborn III: Level 20
+407768	Reborn III: Level 30
+407769	Reborn III: Level 40
+407770	Reborn III: Level 50
+407771	Reborn III: Level 60
+407772	Reborn III: Level 70
+407773	Reborn III: Level 80
+407774	Reborn III: Level 90
+407775	Reborn III: Level 100
+407776	Reborn III: Level 110
+407777	Reborn III: Level 120
+407778	Reborn III: Level 130
+407779	Reborn III: Level 140
+407780	Reborn III: Level 150
+407781	Reborn III: Level 160
+407782	Reborn III: Level 170
+407783	Reborn III: Level 177
+407784	Reborn IV: Level 10
+407785	Reborn IV: Level 20
+407786	Reborn IV: Level 30
+407787	Reborn IV: Level 40
+407788	Reborn IV: Level 50
+407789	Reborn IV: Level 60
+407790	Reborn IV: Level 70
+407791	Reborn IV: Level 80
+407792	Reborn IV: Level 90
+407793	Reborn IV: Level 100
+407794	Reborn IV: Level 110
+407795	Reborn IV: Level 120
+407796	Reborn IV: Level 130
+407797	Reborn IV: Level 140
+407798	Reborn IV: Level 150
+407799	Reborn IV: Level 160
+407800	Reborn IV: Level 170
+407801	Reborn IV: Level 177
+407802	Reborn V: Level 10
+407803	Reborn V: Level 20
+407804	Reborn V: Level 30
+407805	Reborn V: Level 40
+407806	Reborn V: Level 50
+407807	Reborn V: Level 60
+407808	Reborn V: Level 70
+407809	Reborn V: Level 80
+407810	Reborn V: Level 90
+407811	Reborn V: Level 100
+407812	Reborn V: Level 110
+407813	Reborn V: Level 120
+407814	Reborn V: Level 130
+407815	Reborn V: Level 140
+407816	Reborn V: Level 150
+407817	Reborn V: Level 160
+407818	Reborn V: Level 170
+407819	Reborn V: Level 177
+407820	Reach this level again after your first rebirth.
+407821	Reach this level again after your second rebirth.
+407822	Reach this level again after your third rebirth.
+407823	Reach this level again after your fourth rebirth.
+407824	Reach this level again after your fifth rebirth.
+407825	Some of these items can only be bought with W-Coin, and your W-Coin\nbalance cannot cover them. R-Coin cannot be used for those items.
+407830	Equip Astraea Set
+407831	You wear the Astraea Set
+407832	Equip Cold Astraea Set
+407833	You wear the Cold Astraea Set
+407834	Equip Nergal Set
+407835	You wear the Nergal Set
+407836	Equip Blood-stained Nergal Set
+407837	Equip all the Blood-stained Nergal Set
+407838	Equip Camulus Set
+407839	You wear the Camulus Set.
+407840	Equip Dark Dyed Camulus Set
+407841	Equip all the Dark Dyed Camulus Set
+407842	Equip Surtr Set
+407843	Equip all the Surtr Set
+407844	Reincarnation of Devil : Sephira
+407845	You wear the Sephira set
+407846	Bloodstained Reincarnation of Devil : Sephira
+407847	You wear the Bloodstained Sephira set
+407900	Ghastly Conqueror of Forest Box (Paladin)
+407901	Ghastly Conqueror of Sewers Box (Paladin)
+407902	Ghastly Conqueror of Snowy Plain Box (Paladin)
+407903	Ghastly Conqueror of Dragonkin Box (Paladin)
+407904	Ghastly Conqueror of Aiort Box (Paladin)
+407905	Ghastly Conqueror of Helron Box (Paladin)
+407906	Box of the Conqueror of Forest Armor Box for Paladin
+407907	Box of the Conqueror of Sewers Armor Box for Paladin
+407908	Box of the Conqueror of Snowy Plain Armor Box for Paladin
+407909	Box of the Conqueror of Dragonkin Armor Box for Paladin
+407910	Box of the Conqueror of Aiort Armor Box for Paladin
+407911	Box of the Conqueror of Helron Armor Box for Paladin
+407950	Aegis
+407951	Punisher
+407952	[W-2] Blood-stained Sephira's
+407960	Bloodstained Sephira's Lance
+407961	Bloodstained Sephira Armor
+407962	Bloodstained Sephira Pants
+407963	Bloodstained Sephira Helmet
+407964	Bloodstained Sephira Gloves
+407965	Bloodstained Sephira Boots
+407966	Bloodstained Sephira Protector
+407967	Bloodstained Sephira Belt
+407968	Bloodstained Sephira Shirt
+408000	Ultimate Distant Heavens
+408001	Homecoming
+408002	Lost Sanctuary
+408003	Rising Dawn
+408004	Guiding Star
+408005	Vigilant Oath
+408006	Hymn of the Morning Sky
+408007	Hidden Grace
+408008	Distant Heavens
+408009	The Silent Prayer of Another Heaven
+408010	[U-1] Hemera
+408011	[U-2] Theia
+408012	[U-1.5] Serene Hemera
+408013	[Time-limited] Blood-stained Aurora's
+408014	Customized Acolyte
+408015	Customized Lost Sanctuary
+408016	Customized Rising Dawn
+408017	Customized Guiding Star
+408018	Customized Vigilant Oath
+408019	Customized Hymn of the Morning Sky
+408020	Customized Hidden Grace
+408021	Customized Distant Heavens
+408022	Customized The Silent Prayer of Another Heaven
+408023	[U-2.5] Blood-stained Theia's
+408024	Ultimate Silver Seraph
+408025	Ultimate Silver Seraph
+408026	Morning Prayer
+408027	Gentle Radiance
+408028	Pilgrim Knight's
+408029	Holy Crusader's
+408030	Celestial Warden's
+408031	Silver Seraph
+408032	Twilight Halo
+408033	Eternal Dawn
+408034	Hallowed Conqueror of Forest
+408035	Hallowed Conqueror of Sewers
+408036	Hallowed Conqueror of Snowy Plain
+408037	Hallowed Conqueror of Dragonkin
+408038	Hallowed Conqueror of Aiort
+408039	Hallowed Conqueror of Helron
+408040	Customized Morning Prayer
+408041	Customized Gentle Radiance
+408042	Customized Pilgrim Knight's
+408043	Customized Holy Crusader's
+408044	Customized Celestial Warden's
+408045	Customized Silver Seraph
+408046	Customized Twilight Halo
+408047	Customized Eternal Dawn
+408048	Jade Celestial
+408049	[Enhancement] Paladin Samurai Costume (Unlimited)
+408050	[Exclusive] Cold-Blooded Menhit
+408051	[Exclusive] Cold-Blooded Astraea
+408052	Immortality Wing(P)
+408053	Night-Hag's Wing(P)
+408054	Lesser Soul Charm (P)
+408055	Greater Soul Charm (P)
+408056	Frost Nail (Fire) (P)
+408057	Frost Nail (Water) (P)
+408058	Frost Nail (Wind) (P)
+408059	Frost Nail (Earth) (P)
+408060	Frost Nail (Darkness) (P)
+408061	Tempting Frost Nail (P)
+408062	Dark Twisted Frost Nail of Falcon (P)
+408063	Dark Twisted Frost Nail of Virgorous Attack (P)
+408064	Dark Twisted Frost Nail of Resolution (P)
+408065	Dark Twisted Frost Nail of Guarding (P)
+408066	White Wing(P)
+408067	Black Wing(P)
+408068	Red Wing(P)
+408069	Tempting Chaos Eye (Fire) (P)
+408070	Tempting Chaos Eye (Water) (P)
+408071	Tempting Chaos Eye (Wind) (P)
+408072	Tempting Chaos Eye (Earth) (P)
+408073	Tempting Chaos Eye (Darkness) (P)
+408074	Shuzet's Soul Charm (P)
+408075	Polished Shuzet's Soul Charm (P)
+408076	Blessed Shuzet's Soul Charm (P)
+408077	Replicated Frost Nail (Fire) (P)
+408078	[Time Limited]Golden Wing(P)
+408079	Golden White(P)
+408080	[Time Limited]Black Wing(P)
+408081	Lethally Wiseman's Black Crystal Frost Nail (P)
+408082	Wrathy Wiseman's Black Crystal Frost Nail (P)
+408083	Immovable Wiseman's Black Crystal Frost Nail (P)
+408084	Ironbound Wiseman's Black Crystal Frost Nail (P)
+408085	Grants an extra effect when equipped with a Paladin's Elite, Unique or Sephira Lance
+408200	Sephira Skin Box
+408201	A box containing the [W-1] Sephira's Lance skin.
+408202	Christmas Equipment Box (Helroid)
+408203	Christmas Equipment Box (Witchblade)
+408204	Christmas Equipment Box (Paladin)
+408205	A box containing a Christmas costume. (Helroid only)
+408206	A box containing a Christmas costume. (Witchblade only)
+408207	A box containing a Christmas costume. (Paladin only)
+408210	Equip Hallowed Conqueror of Forest Set
+408211	Equip Hallowed Conqueror of Sewers Set
+408212	Equip Hallowed Conqueror of Snowy Plain Set
+408213	Equip Hallowed Conqueror of Dragonkin Set
+408214	Equip Hallowed Conqueror of Aiort Set
+408215	Equip Hallowed Conqueror of Helron Set
+408216	You wear the Hallowed Conqueror of Forest Set
+408217	You wear the Hallowed Conqueror of Sewers Set
+408218	You wear the Hallowed Conqueror of Snowy Plain Set
+408219	You wear the Hallowed Conqueror of Dragonkin Set
+408220	You wear the Hallowed Conqueror of Aiort Set
+408221	You wear the Hallowed Conqueror of Helron Set
+600410	[Enhancement] Polka Dot Sunbrella Costume
+600411	Victor's Golden Flag
+406809	Костюм «Свадебный»: Паладин
+406834	Костюм «Окровавленная Сефира»: Паладин
+406843	Костюм «Судья»: Паладин
+406844	Костюм «Страж»: Паладин
 end

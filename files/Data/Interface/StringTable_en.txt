@@ -5825,7 +5825,7 @@ start
 5867	Only the super host of the room can use it.
 5868	You do not have the item of the super host of the room.
 5869	Not an affiliated Premium.
-155304	 W Coin
+155304	 W/R-Coin
 158033	Spirit of the Liberators
 159007	Converts 1 point of proficiency 2 (Berserk, Dragonic, Summon, Circle) to 1 training point.
 159009	Converts 1 spirit to 1 training point.
@@ -13684,9 +13684,9 @@ start
 //¿ÀÈÄ 6:50 2010-01-07	
 155429	PP Card only
 155430	Buy W coin
-155431	W Coin(c)
-155432	W Coin(p)
-155433	Total W coin
+155431	W-Coin
+155432	R-Coin
+155433	Total
 155434	%d
 155435	%d
 155436	%d
@@ -19360,7 +19360,7 @@ start
 155497	%s
 155498	Amount Currently Held
 155499	Buying Price
-155500	Remaining W Coin
+155500	Remaining W/R-Coin
 155501	Gift
 155504	You don't have enough game money\nto buy it. Please charge more cash to buy it.
 155505	Buy 

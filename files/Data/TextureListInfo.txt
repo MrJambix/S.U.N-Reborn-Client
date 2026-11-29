@@ -309,6 +309,7 @@ texture_index	file_name	x	y	width	height	FieldEnd
 6570	Data\Interface\Common_bg01.tga	814	411	40	40		// 미스틱 클래스 이미지
 6571	Data\Interface\Common_bg01.tga	947	748	40	40		// 헬로이드 클래스 이미지
 6572	Data\Interface\Common_bg02.tga	788	280	40	40		// 위치블레이드 클래스 이미지
+10036	Data\Interface\Common_bg02.tga	788	1192	40	40		// Paladin class icon (ranking list), same cell as the class picker
 6573	Data\Interface\Common_bg03.tga	5	5	472	51		// 내 랭킹 슬롯 배경
 6574	Data\Interface\Common_bg03.tga	5	62	457	51		// 랭킹 슬롯 배경
 //빙고볼							

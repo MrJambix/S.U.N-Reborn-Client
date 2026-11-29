@@ -6759,6 +6759,59 @@ StrCode	Str
 41719	Kill Beasts in the Valley Conflict Area in the Path of the Alchemist and obtain 5 <ITEMNAME=41047/>.
 41720	Kill the Red Tree Tribe in the Path of the Alchemist and obtain 3 <ITEMNAME=41048/>.
 41721	Kill the Deep Shadow Tribe in the Path of the Alchemist and obtain 3 <ITEMNAME=41049/>.
+41722	Take <ITEMNAME=41080/> to <NPCNAME=63810/>.
+41723	Take <ITEMNAME=41080/> to <NPCNAME=28231/>.
+41724	Take <ITEMNAME=41080/> to <NPCNAME=28232/>.
+41725	Take <ITEMNAME=41080/> to <NPCNAME=63812/>.
+41726	Take <ITEMNAME=41080/> to <NPCNAME=28233/>.
+41727	Take <ITEMNAME=41080/> to <NPCNAME=63817/>.
+41728	Take <ITEMNAME=41080/> to <NPCNAME=28236/>.
+41729	Take <ITEMNAME=41080/> to <NPCNAME=28238/>.
+41730	Take <ITEMNAME=41080/> to <NPCNAME=28239/>.
+41731	Within 2 minutes, take <ITEMNAME=41081/> to <NPCNAME=63268/>.
+41732	Within 2 minutes, take <ITEMNAME=41082/> to <NPCNAME=28235/> in the <MAPNAME=20104/>.
+41733	Take <ITEMNAME=41083/> to <NPCNAME=63810/>.
+41734	Combine <ITEMNAME=41084/> and <ITEMNAME=41085/> in the <ITEMNAME=7294/>, then bring <ITEMNAME=41086/> to <NPCNAME=63812/>.
+41735	Recover <ITEMNAME=41089/>, <ITEMNAME=41094/>, <ITEMNAME=41099/>, <ITEMNAME=41101/> and <ITEMNAME=41103/> from the Imperial Army in the Etherain Sewer.
+41736	Recover <ITEMNAME=41090/>, <ITEMNAME=41091/>, <ITEMNAME=41092/>, <ITEMNAME=41095/> and <ITEMNAME=41098/> from the Imperial Army in the Etherain Sewer.
+41737	Recover <ITEMNAME=41104/> from the Imperial Army in the Etherain Sewer.
+41738	Take <ITEMNAME=41105/> to <NPCNAME=63817/>.
+41739	Take <ITEMNAME=41105/> to <NPCNAME=63814/>.
+41740	Return <ITEMNAME=41106/> to <NPCNAME=28233/>.
+41741	Return <ITEMNAME=41106/> to <NPCNAME=28233/>.
+41742	Collect <ITEMNAME=41107/> in the chamber at 7 o'clock in the <MAPNAME=20104/>.
+41743	Kill <NPCNAME=1455/> in the <MAPNAME=20105/> and recover <ITEMNAME=41108/>.
+41744	Gather 3 <ITEMNAME=41109/> near the pond at the center of the <MAPNAME=20104/>.
+41745	Search the area at 12 o'clock in the <MAPNAME=20106/> and find <ITEMNAME=41110/>.
+41746	Go to the <MAPNAME=20103/> and kill <NPCNAME=1356/>.
+41747	Go to the <MAPNAME=20104/> and kill <NPCNAME=1254/>.
+41748	Take <ITEMNAME=41111/> to <NPCNAME=63818/>.
+41749	Take <ITEMNAME=41111/> to <NPCNAME=28245/>.
+41750	Take <ITEMNAME=41111/> to <NPCNAME=28246/>.
+41751	Take <ITEMNAME=41111/> to <NPCNAME=28247/>.
+41752	Take <ITEMNAME=41111/> to <NPCNAME=28248/>.
+41753	Take <ITEMNAME=41111/> to <NPCNAME=28249/>.
+41754	Take <ITEMNAME=41111/> to <NPCNAME=28250/>.
+41755	Take <ITEMNAME=41111/> to <NPCNAME=28251/>.
+41756	Take <ITEMNAME=41111/> to <NPCNAME=28252/>.
+41757	Take <ITEMNAME=41112/> to <NPCNAME=63818/>.
+41758	Take <ITEMNAME=41113/> to <NPCNAME=28253/>.
+41759	Take <ITEMNAME=41114/> to <NPCNAME=28246/>.
+41760	Take <ITEMNAME=41115/> to <NPCNAME=65128/> in the <MAPNAME=20204/>.
+41761	Take <ITEMNAME=41115/> to <NPCNAME=28256/> at the Etherain wedding hall.
+41762	Take <ITEMNAME=41115/> to <NPCNAME=65151/> in <MAPNAME=54081/>.
+41763	Give <ITEMNAME=41135/> to <NPCNAME=28255/> in the <MAPNAME=54061/> in exchange for <ITEMNAME=41116/>, and bring it to <NPCNAME=28249/>.
+41764	Give <ITEMNAME=41135/> to <NPCNAME=28255/> in the <MAPNAME=54061/> in exchange for <ITEMNAME=41117/>, and bring it to <NPCNAME=28249/>.
+41765	Give <ITEMNAME=41135/> to <NPCNAME=28255/> in the <MAPNAME=54061/> in exchange for <ITEMNAME=41118/>, and bring it to <NPCNAME=28249/>.
+41766	Buy <ITEMNAME=41119/>, <ITEMNAME=41120/> and <ITEMNAME=41121/> from <NPCNAME=28257/> and bring them to <NPCNAME=28247/>.
+41767	Buy <ITEMNAME=41132/> from <NPCNAME=28257/> in the <MAPNAME=20005/>, combine it in the <ITEMNAME=7294/>, use the result and bring <ITEMNAME=41122/> to <NPCNAME=28247/>.
+41768	Buy <ITEMNAME=41132/> from <NPCNAME=28257/> in the <MAPNAME=20005/>, combine it in the <ITEMNAME=7294/>, use the result and bring <ITEMNAME=41123/> to <NPCNAME=28247/>.
+41769	Kill <NPCNAME=1616/> in the <MAPNAME=20204/> and recover <ITEMNAME=41124/>.
+41770	Kill <NPCNAME=28242/> in the <MAPNAME=54041/> and recover <ITEMNAME=41124/>.
+41771	Kill <NPCNAME=28243/> in <MAPNAME=54081/> and recover <ITEMNAME=41124/>.
+41772	Take <ITEMNAME=41125/> to <NPCNAME=28258/> in the <MAPNAME=20101/>.
+41773	Take <ITEMNAME=41126/> to <NPCNAME=28259/> in the <MAPNAME=20203/>.
+41774	Take <ITEMNAME=41127/> to <NPCNAME=28260/> in <MAPNAME=54081/>.
 41775	Take <ITEMNAME=41050/> to <NPCNAME=65179/> in the Castle Ruins.
 41776	Kill 7 <NPCNAME=284/>, 7<NPCNAME=285/>, and 7 <NPCNAME=286/> that are wandering in the Graveyard of Pain.
 41777	Gather 2 <ITEMNAME=41051/> nearby the water south of the Graveyard of Pain.
@@ -6807,6 +6860,26 @@ StrCode	Str
 41820	Check the altar behind <NPCNAME=65096/>.
 41821	Obtain the intelligence report dropped in front of the Ardor Expedition Office, where <NPCNAME=65091/> stays, southwest of Aukra.
 41822	Take <ITEMNAME=41078/> to <NPCNAME=28227/>.
+41824	Take <ITEMNAME=41161/> to <NPCNAME=65096/>.
+41825	Take <ITEMNAME=41162/> to <NPCNAME=65097/>.
+41826	Go up to the Observatory, operate it, and report back to <NPCNAME=65417/>.
+41827	Take <ITEMNAME=41157/> to <NPCNAME=65097/>.
+41828	Inspect the Observatory machinery with <ITEMNAME=41159/>, then bring 3 <ITEMNAME=41158/> and the <ITEMNAME=41159/> to <NPCNAME=65417/>.
+41830	Take <ITEMNAME=41160/> to <NPCNAME=65094/>.
+41831	Take <ITEMNAME=41160/> to <NPCNAME=28218/>.
+41832	Take <ITEMNAME=41160/> to <NPCNAME=28290/>.
+41833	Kill monsters in the <MAPNAME=56001/> and bring <ITEMNAME=41148/> to <NPCNAME=28288/>.
+41834	Kill 5 <NPCNAME=697/> in the <MAPNAME=56001/> and obtain 3 <ITEMNAME=41149/>.
+41835	Kill 5 <NPCNAME=693/> in the <MAPNAME=56001/> and obtain 3 <ITEMNAME=41151/>.
+41836	Take <ITEMNAME=41152/> to <NPCNAME=65097/>.
+41837	Take <ITEMNAME=41153/> and <ITEMNAME=41154/> to <NPCNAME=28291/> in the <MAPNAME=56001/>.
+41838	Take <ITEMNAME=41155/> to <NPCNAME=28252/> in <MAPNAME=10003/>.
+41839	Find <ITEMNAME=41163/> in the <MAPNAME=56041/> of Helron's Castle and bring it to <NPCNAME=28294/>.
+41840	Find <ITEMNAME=41164/> in the <MAPNAME=56081/> of Helron's Castle and bring it to <NPCNAME=28294/>.
+41841	Find <ITEMNAME=41165/> in the <MAPNAME=56101/> of Helron's Castle and bring it to <NPCNAME=28294/>.
+41842	Buy <ITEMNAME=41166/> from <NPCNAME=28257/> in the <MAPNAME=20005/>, combine it with <ITEMNAME=41167/> in the <ITEMNAME=7294/>, use <ITEMNAME=41170/> and bring <ITEMNAME=41173/> to <NPCNAME=28294/>.
+41843	Buy <ITEMNAME=41166/> from <NPCNAME=28257/> in the <MAPNAME=20005/>, combine it with <ITEMNAME=41168/> in the <ITEMNAME=7294/>, use <ITEMNAME=41171/> and bring <ITEMNAME=41174/> to <NPCNAME=28294/>.
+41844	Buy <ITEMNAME=41166/> from <NPCNAME=28257/> in the <MAPNAME=20005/>, combine it with <ITEMNAME=41169/> in the <ITEMNAME=7294/>, use <ITEMNAME=41172/> and bring <ITEMNAME=41175/> to <NPCNAME=28294/>.
 //¿ÀÈÄ 6:03 2011-09-27	
 10141	How are you, <heroname/>?<RETURN=1/>I don't know what makes him so busy working at the Recruit Training Camp in this small country town, but <COLOR=FFFF00D6><NPCNAME=28183/></COLOR> hasn't come to get the "<COLOR=FFFF00D8><ITEMNAME=41039/></COLOR>," a daily newsletter of the city council.<RETURN=1/>I'd like to deliver it personally, but I can't leave here. Would you deliver today's newsletter to him?
 10142	-
@@ -11667,6 +11740,6 @@ StrCode	Str
 42646	<COLOR=FFE36C0A>[Quest End - Pip Thimble]<RETURN=1/></COLOR>Arena thread, right enough. Madame pays well for it, and so do I.
 42647	Clear Colosseum round 5 for the Atelier.
 42648	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>So. You are the one they speak of in every tavern from Etherain to the Frontier.<RETURN=1/>You walked into the Trial of Fire when others turned back, and walked out carrying its crown. You held the Temple of Blood until the seals broke, cleared the Corrupted Temple, stood your ground in the Colosseum, and carried the light of the Second Sun out of a sky that tried to swallow it. One hundred and seventy-seven times you rose stronger than the day before, and there is nothing left in this world that has not learned to fear your name.<RETURN=1/>I was like you once. Then I learned the one thing no master teaches: the greatest warriors are not the ones who reach the top. They are the ones who choose to climb again, and climb it better.<RETURN=1/>I can give you that choice. Lay down everything you have become. Your level and every scrap of experience, every stat you have trained and every skill you have learned will return to the beginning, and you will stand at level 1, as you did on your very first day.<RETURN=1/>In return I will place in your hands ten Spirit Stones of Crimson, a Unique weapon of your choosing, and a gift that never leaves you: ten free stat points, kept through every level that follows.<RETURN=1/>This can be done only once. Take off everything you are wearing before you hand this in, and think it over. When you are ready, the long road is waiting.
-42649	Remove all of your equipment, then speak with Aldric the Twice-Born in Etherain to be reborn at level 1.
+42649	Take off your gear (weapon, armour, accessories and wings; cash-slot and PC-room items can stay), then speak with Aldric the Twice-Born in Etherain to be reborn at level 1.
 42650	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Then it is done. Feel it? The weight is gone, and the road is long again.<RETURN=1/>Take these, and walk it once more knowing exactly what you are capable of. Welcome back, newcomer.
-42651	Aldric the Twice-Born offers a rebirth: return to level 1 for 10 Spirit Stones of Crimson, a U-1.5 weapon of your choice and 10 permanent bonus stat points. Only once per character.
+42651	Aldric the Twice-Born offers a rebirth: return to level 1 for a U-1.5 weapon of your choice and 10 permanent bonus stat points, and your first rebirth also brings 10 Spirit Stones of Crimson. A character can be reborn up to 5 times. Every rebirth makes levelling harder: each level needs twice the experience after the first rebirth, three times after the second, and so on. Reborn characters earn their own level achievements on the way back up.
