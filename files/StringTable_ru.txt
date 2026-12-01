@@ -7871,7 +7871,7 @@ start
 288	Loot: Leader
 1252	%d
 5071	Not enough stat initialization points
-159074	Drops item rank by 1 level (only for weapon and armor)
+159074	Strike a piece of gear for a small chance to awaken it by 1 star. If the strike fails, the gear's stats are rerolled instead.
 160311	Only death can be given to those rude men who think lightly of the king!
 400191	Secret Book of Magic Crafting
 400192	Sealed Ring of Wisemen
@@ -37143,4 +37143,10 @@ start
 406834	Костюм «Окровавленная Сефира»: Паладин
 406843	Костюм «Судья»: Паладин
 406844	Костюм «Страж»: Паладин
+408300	Click the gear you want to strike with the Alchemist's Hammer. (Esc to cancel)
+408301	Strike %s with the Alchemist's Hammer? Success awakens it by 1 star. Failure rerolls its stats.
+408302	The hammer rang true! %s awakened to %d stars.
+408303	The hammer slipped. %s had its stats rerolled.
+408304	The Alchemist's Hammer only works on gear that can be awakened.
+408305	This item is already at its highest awakening.
 end

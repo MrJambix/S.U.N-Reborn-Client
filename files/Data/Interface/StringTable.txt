@@ -7869,7 +7869,7 @@ start
 288	파티장만 획득
 1252	%d
 5071	스텟초기화 포인트가 부족합니다.
-159074	아이템의 랭크가 1단계 하향됩니다.(무기, 방어구 전용)
+159074	Strike a piece of gear for a small chance to awaken it by 1 star. If the strike fails, the gear's stats are rerolled instead.
 160311	왕을 우습게 여기는 불손한 자들에게는 죽음뿐이다!
 400191	마력 결합의 비법서
 400192	봉인된 현자의 반지
@@ -35106,6 +35106,12 @@ start
 406057	That row cannot be rerolled.
 406058	Please wait a moment for the last roll to be saved.
 406059	Use a liberation stone of the same grade this skill was liberated with.
+408300	Click the gear you want to strike with the Alchemist's Hammer. (Esc to cancel)
+408301	Strike %s with the Alchemist's Hammer? Success awakens it by 1 star. Failure rerolls its stats.
+408302	The hammer rang true! %s awakened to %d stars.
+408303	The hammer slipped. %s had its stats rerolled.
+408304	The Alchemist's Hammer only works on gear that can be awakened.
+408305	This item is already at its highest awakening.
 end
 405110	The Spear of Dawn
 405111	Complete your class change-up. The Order of the Dawn will take you, and you may create a Paladin.
