@@ -7871,7 +7871,7 @@ start
 288	Loot: Leader
 1252	%d
 5071	Not enough stat initialization points
-159074	Strike a piece of gear for a small chance to awaken it by 1 star. If the strike fails, the gear's stats are rerolled instead.
+159074	Strike a piece of gear for a small chance to awaken it by 1 star. If the strike fails, every random stat on the gear is rerolled to its lowest value.
 160311	Only death can be given to those rude men who think lightly of the king!
 400191	Secret Book of Magic Crafting
 400192	Sealed Ring of Wisemen
@@ -37144,9 +37144,30 @@ start
 406843	Paladin Judge Costume
 406844	Paladin Guardian Costume
 408300	Click the gear you want to strike with the Alchemist's Hammer. (Esc to cancel)
-408301	Strike %s with the Alchemist's Hammer? Success awakens it by 1 star. Failure rerolls its stats.
+408301	Strike %s with the Alchemist's Hammer? Success awakens it by 1 star. Failure rerolls every stat to its lowest value.
 408302	The hammer rang true! %s awakened to %d stars.
-408303	The hammer slipped. %s had its stats rerolled.
+408303	The hammer slipped. %s had every stat rerolled to its lowest value.
 408304	The Alchemist's Hammer only works on gear that can be awakened.
 408305	This item is already at its highest awakening.
+408320	Synthesize All
+408321	Compose this stack of Zards over and over in one go (up to 100 composes). Every compose rolls and pays its normal fee. Batch cost: a free Premium use (5 per day), otherwise 1 Synthesis Catalyst, otherwise 25,000,000 Heim.
+408322	Synthesize All: %d composes of %s (%d Zards).
+408323	Each compose rolls and pays its normal fee (total %s Heim).
+408324	This batch uses a free Premium use if you have one left today.
+408325	This batch uses 1 Synthesis Catalyst (you have %d).
+408326	This batch costs an extra %s Heim.
+408327	Mass Synthesis: %d composes, %d succeeded, %d failed.
+408328	Paid with a free Premium use (%d left today).
+408329	Used 1 Synthesis Catalyst (%d left).
+408330	Paid %s Heim for the batch.
+408331	You can't Synthesize All right now: no free Premium use left today, no Synthesis Catalyst, and not enough Heim (%s plus the compose fees).
+408332	You can still compose by hand as usual.
+408333	Synthesis Catalyst
+408334	Lets you use Synthesize All once in the Zard Composition window without paying the 25,000,000 Heim batch fee. Used up after one batch.
+408335	Place a Zard in the composition window first, then press Synthesize All.
+408336	Synthesize All needs at least 3 Zards of the same kind.
+408337	The additive you placed is used on each compose until it runs out.
+408338	Synthesize All is not available right now.
+408339	Synthesize All stopped early because your inventory is full.
+408340	Each compose rolls and pays its normal fee (Zard composes have no Heim fee).
 end
