@@ -37164,4 +37164,24 @@ start
 408338	Synthesize All is not available right now.
 408339	Synthesize All stopped early because your inventory is full.
 408340	Each compose rolls and pays its normal fee (Zard composes have no Heim fee).
+408350	Claim all
+408351	Claimed %d achievement rewards.
+408352	%d need you to choose a reward.
+408353	Achievement complete: %s - reward waiting
+408354	Main story
+408355	Completed
+408356	Track
+408357	Tracking
+408358	Objectives
+408359	Track this quest to follow its objectives here.
+408360	New messages
+408361	Background %d%%
+408362	Drag to resize
+408363	Other quests
+408364	Ready to turn in
+408365	No quests here yet.
+408366	Claiming... (%d left)
+408367	%d in progress
+408368	Claim all stopped: a reward could not be taken.
+408369	All done
 end
