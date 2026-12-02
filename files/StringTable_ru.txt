@@ -37190,4 +37190,15 @@ start
 408367	%d in progress
 408368	Claim all stopped: a reward could not be taken.
 408369	All done
+55006	Особые задания
+50001	Forest of Beasts
+50002	Etherain Sewer
+50003	Frozen Palace
+50004	Valley of the Dragonkin
+50005	Aiort Graveyard
+50006	Helron Castle
+50008	Приют духов
+50009	Горы Борея
+6913	Упорный охотник
+6914	Зоркий глаз
 end
