@@ -20,6 +20,8 @@
 
 FORMAT 1
 
+[2026-12-04] fix | Fixed a crash that could happen when a window closed, for example after a Monster Coliseum match
+
 [2026-12-04] update | Fight while flying (alpha, still in testing): with your wings out you can now attack and use every skill, including in PvP. Flying is 25% faster, and Space does a wing leap. Mounts work exactly as before
 
 [2026-12-04] fix | Far less snapping back to an earlier spot when moving at high speed
