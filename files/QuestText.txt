@@ -11743,3 +11743,707 @@ StrCode	Str
 42649	Take off your gear (weapon, armour, accessories and wings; cash-slot and PC-room items can stay), then speak with Aldric the Twice-Born in Etherain to be reborn at level 1.
 42650	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Then it is done. Feel it? The weight is gone, and the road is long again.<RETURN=1/>Take these, and walk it once more knowing exactly what you are capable of. Welcome back, newcomer.
 42651	Aldric the Twice-Born offers a rebirth: return to level 1 for a U-1.5 weapon of your choice and 10 permanent bonus stat points, and your first rebirth also brings 10 Spirit Stones of Crimson. A character can be reborn up to 5 times. Every rebirth makes levelling harder: each level needs twice the experience after the first rebirth, three times after the second, and so on. Reborn characters earn their own level achievements on the way back up.
+42700	<COLOR=FFE36C0A>[Quest Start - Waymarker Liesel]<RETURN=1/></COLOR>So Aldric sent you. I can see it in the way you stand: a warrior's balance in a newcomer's body. Every Reborn walks the same road the second time, and I am the first marker on it. Your arms remember more than your strength allows. Let us close that gap, one fight at a time.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 6 Black Forest Sentry and 6 Beastman Scout, then return to Waymarker Liesel.
+42701	Defeat 6 Black Forest Sentry and 6 Beastman Scout in Zapir Lake and the Forest Entrance, then return to Waymarker Liesel.
+42702	<COLOR=FFE36C0A>[Quest End - Waymarker Liesel]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+42703	Reborn Road, First Breath (level 1): defeat 6 Black Forest Sentry and 6 Beastman Scout for Waymarker Liesel.
+42704	<COLOR=FFE36C0A>[Quest Start - Waymarker Liesel]<RETURN=1/></COLOR>Slowly. The forest has not changed, but you have.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 6 Beastman Sentry and 6 Thornwood Sentry, then return to Waymarker Liesel.
+42705	Defeat 6 Beastman Sentry and 6 Thornwood Sentry in Zapir Lake and the Forest Entrance, then return to Waymarker Liesel.
+42706	<COLOR=FFE36C0A>[Quest End - Waymarker Liesel]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+42707	Reborn Road, First Breath (level 2): defeat 6 Beastman Sentry and 6 Thornwood Sentry for Waymarker Liesel.
+42708	<COLOR=FFE36C0A>[Quest Start - Waymarker Liesel]<RETURN=1/></COLOR>Do not be ashamed of the small fights. Everyone who ever mattered started here.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 6 Beastman Scout and 6 Blue Clam Sentry, then return to Waymarker Liesel.
+42709	Defeat 6 Beastman Scout and 6 Blue Clam Sentry in Zapir Lake and the Forest Entrance, then return to Waymarker Liesel.
+42710	<COLOR=FFE36C0A>[Quest End - Waymarker Liesel]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+42711	Reborn Road, First Breath (level 3): defeat 6 Beastman Scout and 6 Blue Clam Sentry for Waymarker Liesel.
+42712	<COLOR=FFE36C0A>[Quest Start - Waymarker Liesel]<RETURN=1/></COLOR>The beastmen were here the first time you came. They will be here long after. Teach them again.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 6 Beastman Soldier and 6 Slave Archer, then return to Waymarker Liesel.
+42713	Defeat 6 Beastman Soldier and 6 Slave Archer in Zapir Lake and the Forest Entrance, then return to Waymarker Liesel.
+42714	<COLOR=FFE36C0A>[Quest End - Waymarker Liesel]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+42715	Reborn Road, First Breath (level 4): defeat 6 Beastman Soldier and 6 Slave Archer for Waymarker Liesel.
+42716	<COLOR=FFE36C0A>[Quest Start - Waymarker Liesel]<RETURN=1/></COLOR>You hold the blade like someone who has swung it ten thousand times. Now give your body the same lesson.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 6 Thick Sands Sentry and 6 Quartermaster Corps Sentry, then return to Waymarker Liesel.
+42717	Defeat 6 Thick Sands Sentry and 6 Quartermaster Corps Sentry in Zapir Lake and the Forest Entrance, then return to Waymarker Liesel.
+42718	<COLOR=FFE36C0A>[Quest End - Waymarker Liesel]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+42719	Reborn Road, First Breath (level 5): defeat 6 Thick Sands Sentry and 6 Quartermaster Corps Sentry for Waymarker Liesel.
+42720	<COLOR=FFE36C0A>[Quest Start - Waymarker Liesel]<RETURN=1/></COLOR>Slowly. The forest has not changed, but you have.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 6 Greenhill Sentry and 6 Ancient Wood Sentry, then return to Waymarker Liesel.
+42721	Defeat 6 Greenhill Sentry and 6 Ancient Wood Sentry in Zapir Lake and the Forest Entrance, then return to Waymarker Liesel.
+42722	<COLOR=FFE36C0A>[Quest End - Waymarker Liesel]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+42723	Reborn Road, First Breath (level 6): defeat 6 Greenhill Sentry and 6 Ancient Wood Sentry for Waymarker Liesel.
+42724	<COLOR=FFE36C0A>[Quest Start - Waymarker Liesel]<RETURN=1/></COLOR>Do not be ashamed of the small fights. Everyone who ever mattered started here.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 4 Blue Rivulet Sentry and 4 Narrow Valley Sentry, then return to Waymarker Liesel.
+42725	Defeat 4 Blue Rivulet Sentry and 4 Narrow Valley Sentry in Zapir Lake and the Forest Entrance, then return to Waymarker Liesel.
+42726	<COLOR=FFE36C0A>[Quest End - Waymarker Liesel]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+42727	Reborn Road, First Breath (level 7): defeat 4 Blue Rivulet Sentry and 4 Narrow Valley Sentry for Waymarker Liesel.
+42728	<COLOR=FFE36C0A>[Quest Start - Waymarker Liesel]<RETURN=1/></COLOR>The beastmen were here the first time you came. They will be here long after. Teach them again.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 4 Narrow Valley Sentry and 4 Blue Rivulet Sentry, then return to Waymarker Liesel.
+42729	Defeat 4 Narrow Valley Sentry and 4 Blue Rivulet Sentry in Zapir Lake and the Forest Entrance, then return to Waymarker Liesel.
+42730	<COLOR=FFE36C0A>[Quest End - Waymarker Liesel]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+42731	Reborn Road, First Breath (level 8): defeat 4 Narrow Valley Sentry and 4 Blue Rivulet Sentry for Waymarker Liesel.
+42732	<COLOR=FFE36C0A>[Quest Start - Waymarker Liesel]<RETURN=1/></COLOR>You hold the blade like someone who has swung it ten thousand times. Now give your body the same lesson.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 4 Narrow Valley Sentry and 4 Blue Rivulet Sentry, then return to Waymarker Liesel.
+42733	Defeat 4 Narrow Valley Sentry and 4 Blue Rivulet Sentry in Zapir Lake and the Forest Entrance, then return to Waymarker Liesel.
+42734	<COLOR=FFE36C0A>[Quest End - Waymarker Liesel]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+42735	Reborn Road, First Breath (level 9): defeat 4 Narrow Valley Sentry and 4 Blue Rivulet Sentry for Waymarker Liesel.
+42736	<COLOR=FFE36C0A>[Quest Start - Waymarker Liesel]<RETURN=1/></COLOR>This is the last mark of First Breath. The beastmen were here the first time you came. They will be here long after. Teach them again.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 1 Orladu and 1 Narrow Valley Scout Captain, then return to Waymarker Liesel.
+42737	Defeat 1 Orladu and 1 Narrow Valley Scout Captain in Zapir Lake and the Forest Entrance, then return to Waymarker Liesel.
+42738	<COLOR=FFE36C0A>[Quest End - Waymarker Liesel]<RETURN=1/></COLOR>Orladu has fallen to you twice now, and the second time it never stood a chance. The next Waymarker waits on the Path of the Alchemist. Go on. The road is long, but you know its shape.
+42739	Reborn Road, First Breath (level 10): defeat 1 Orladu and 1 Narrow Valley Scout Captain for Waymarker Liesel.
+42740	<COLOR=FFE36C0A>[Quest Start - Waymarker Bram]<RETURN=1/></COLOR>Liesel's mark is still on you, I see. Good. Out here the wall is broken and the tunnels below the city are full of things that never stayed dead. Most adventurers rush through this stretch. The Reborn should not. This is where your hands learn speed again.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 7 Zombie Raider and 4 Ramparts Pathway Archer, then return to Waymarker Bram.
+42741	Defeat 7 Zombie Raider and 4 Ramparts Pathway Archer in the Ramparts, the Path of the Alchemist and the sewers under Etherain, then return to Waymarker Bram.
+42742	<COLOR=FFE36C0A>[Quest End - Waymarker Bram]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+42743	Reborn Road, The Broken Wall (level 11): defeat 7 Zombie Raider and 4 Ramparts Pathway Archer for Waymarker Bram.
+42744	<COLOR=FFE36C0A>[Quest Start - Waymarker Bram]<RETURN=1/></COLOR>The ramparts fell long ago, but someone still guards the rubble. Make them regret it.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 7 Zombie Raider and 7 Skeleton Archer, then return to Waymarker Bram.
+42745	Defeat 7 Zombie Raider and 7 Skeleton Archer in the Ramparts, the Path of the Alchemist and the sewers under Etherain, then return to Waymarker Bram.
+42746	<COLOR=FFE36C0A>[Quest End - Waymarker Bram]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+42747	Reborn Road, The Broken Wall (level 12): defeat 7 Zombie Raider and 7 Skeleton Archer for Waymarker Bram.
+42748	<COLOR=FFE36C0A>[Quest Start - Waymarker Bram]<RETURN=1/></COLOR>Below Etherain the water runs black. What crawls out of it will not wait for you to be ready.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 7 Gray Cliff Sentry and 7 Skeleton Archer, then return to Waymarker Bram.
+42749	Defeat 7 Gray Cliff Sentry and 7 Skeleton Archer in the Ramparts, the Path of the Alchemist and the sewers under Etherain, then return to Waymarker Bram.
+42750	<COLOR=FFE36C0A>[Quest End - Waymarker Bram]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+42751	Reborn Road, The Broken Wall (level 13): defeat 7 Gray Cliff Sentry and 7 Skeleton Archer for Waymarker Bram.
+42752	<COLOR=FFE36C0A>[Quest Start - Waymarker Bram]<RETURN=1/></COLOR>You fight like a veteran and tire like a recruit. Pace yourself.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 7 Criminal Wanderer and 7 Thunder Ridge Sentry, then return to Waymarker Bram.
+42753	Defeat 7 Criminal Wanderer and 7 Thunder Ridge Sentry in the Ramparts, the Path of the Alchemist and the sewers under Etherain, then return to Waymarker Bram.
+42754	<COLOR=FFE36C0A>[Quest End - Waymarker Bram]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+42755	Reborn Road, The Broken Wall (level 14): defeat 7 Criminal Wanderer and 7 Thunder Ridge Sentry for Waymarker Bram.
+42756	<COLOR=FFE36C0A>[Quest Start - Waymarker Bram]<RETURN=1/></COLOR>Every swing you take here is a swing you will not have to think about later.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 7 Skeleton Foot Soldier and 7 Criminal Wanderer, then return to Waymarker Bram.
+42757	Defeat 7 Skeleton Foot Soldier and 7 Criminal Wanderer in the Ramparts, the Path of the Alchemist and the sewers under Etherain, then return to Waymarker Bram.
+42758	<COLOR=FFE36C0A>[Quest End - Waymarker Bram]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+42759	Reborn Road, The Broken Wall (level 15): defeat 7 Skeleton Foot Soldier and 7 Criminal Wanderer for Waymarker Bram.
+42760	<COLOR=FFE36C0A>[Quest Start - Waymarker Bram]<RETURN=1/></COLOR>The ramparts fell long ago, but someone still guards the rubble. Make them regret it.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 7 Skeleton Foot Soldier and 7 Dark Waterway Archer, then return to Waymarker Bram.
+42761	Defeat 7 Skeleton Foot Soldier and 7 Dark Waterway Archer in the Ramparts, the Path of the Alchemist and the sewers under Etherain, then return to Waymarker Bram.
+42762	<COLOR=FFE36C0A>[Quest End - Waymarker Bram]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+42763	Reborn Road, The Broken Wall (level 16): defeat 7 Skeleton Foot Soldier and 7 Dark Waterway Archer for Waymarker Bram.
+42764	<COLOR=FFE36C0A>[Quest Start - Waymarker Bram]<RETURN=1/></COLOR>Below Etherain the water runs black. What crawls out of it will not wait for you to be ready.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 7 Dark Skeleton Foot Soldier and 4 Black Cave Sentry, then return to Waymarker Bram.
+42765	Defeat 7 Dark Skeleton Foot Soldier and 4 Black Cave Sentry in the Ramparts, the Path of the Alchemist and the sewers under Etherain, then return to Waymarker Bram.
+42766	<COLOR=FFE36C0A>[Quest End - Waymarker Bram]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+42767	Reborn Road, The Broken Wall (level 17): defeat 7 Dark Skeleton Foot Soldier and 4 Black Cave Sentry for Waymarker Bram.
+42768	<COLOR=FFE36C0A>[Quest Start - Waymarker Bram]<RETURN=1/></COLOR>You fight like a veteran and tire like a recruit. Pace yourself.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 7 Dark Waterway Archer and 7 Dark Skeleton Foot Soldier, then return to Waymarker Bram.
+42769	Defeat 7 Dark Waterway Archer and 7 Dark Skeleton Foot Soldier in the Ramparts, the Path of the Alchemist and the sewers under Etherain, then return to Waymarker Bram.
+42770	<COLOR=FFE36C0A>[Quest End - Waymarker Bram]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+42771	Reborn Road, The Broken Wall (level 18): defeat 7 Dark Waterway Archer and 7 Dark Skeleton Foot Soldier for Waymarker Bram.
+42772	<COLOR=FFE36C0A>[Quest Start - Waymarker Bram]<RETURN=1/></COLOR>Every swing you take here is a swing you will not have to think about later.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 7 Dark Skeleton Foot Soldier and 4 Black Cave Sentry, then return to Waymarker Bram.
+42773	Defeat 7 Dark Skeleton Foot Soldier and 4 Black Cave Sentry in the Ramparts, the Path of the Alchemist and the sewers under Etherain, then return to Waymarker Bram.
+42774	<COLOR=FFE36C0A>[Quest End - Waymarker Bram]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+42775	Reborn Road, The Broken Wall (level 19): defeat 7 Dark Skeleton Foot Soldier and 4 Black Cave Sentry for Waymarker Bram.
+42776	<COLOR=FFE36C0A>[Quest Start - Waymarker Bram]<RETURN=1/></COLOR>This is the last mark of The Broken Wall. You fight like a veteran and tire like a recruit. Pace yourself.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 1 Black Cave Patrol Captain and 1 Carfu Monty, then return to Waymarker Bram.
+42777	Defeat 1 Black Cave Patrol Captain and 1 Carfu Monty in the Ramparts, the Path of the Alchemist and the sewers under Etherain, then return to Waymarker Bram.
+42778	<COLOR=FFE36C0A>[Quest End - Waymarker Bram]<RETURN=1/></COLOR>Carfu Monty. I remember when that name made the whole garrison nervous. Look at you now. Head north into the snow. Sigrun keeps the next mark, and she does not like to be kept waiting.
+42779	Reborn Road, The Broken Wall (level 20): defeat 1 Black Cave Patrol Captain and 1 Carfu Monty for Waymarker Bram.
+42780	<COLOR=FFE36C0A>[Quest Start - Waymarker Sigrun]<RETURN=1/></COLOR>Another one of Aldric's. The snow makes everyone quiet, Reborn. Use that. Listen to your breathing, to your footing, to the crack of ice before it breaks. The first time you came here you fought the cold. This time, fight with it.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 8 Rookie Sentry and 8 Blue Mane Plunderer, then return to Waymarker Sigrun.
+42781	Defeat 8 Rookie Sentry and 8 Blue Mane Plunderer in the Snowy Plains, the Frozen Garden and the Tower of Ruins, then return to Waymarker Sigrun.
+42782	<COLOR=FFE36C0A>[Quest End - Waymarker Sigrun]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+42783	Reborn Road, White Silence (level 21): defeat 8 Rookie Sentry and 8 Blue Mane Plunderer for Waymarker Sigrun.
+42784	<COLOR=FFE36C0A>[Quest Start - Waymarker Sigrun]<RETURN=1/></COLOR>The plains look empty until they are not. Keep moving.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 8 Beastman Cavalry and 8 Snowy Plains Beastman, then return to Waymarker Sigrun.
+42785	Defeat 8 Beastman Cavalry and 8 Snowy Plains Beastman in the Snowy Plains, the Frozen Garden and the Tower of Ruins, then return to Waymarker Sigrun.
+42786	<COLOR=FFE36C0A>[Quest End - Waymarker Sigrun]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+42787	Reborn Road, White Silence (level 22): defeat 8 Beastman Cavalry and 8 Snowy Plains Beastman for Waymarker Sigrun.
+42788	<COLOR=FFE36C0A>[Quest Start - Waymarker Sigrun]<RETURN=1/></COLOR>White Mages and Gatekeepers. They hold the old towers as if they still mattered.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 8 Ice Rock Knight and 8 Crystal Lake Scout, then return to Waymarker Sigrun.
+42789	Defeat 8 Ice Rock Knight and 8 Crystal Lake Scout in the Snowy Plains, the Frozen Garden and the Tower of Ruins, then return to Waymarker Sigrun.
+42790	<COLOR=FFE36C0A>[Quest End - Waymarker Sigrun]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+42791	Reborn Road, White Silence (level 23): defeat 8 Ice Rock Knight and 8 Crystal Lake Scout for Waymarker Sigrun.
+42792	<COLOR=FFE36C0A>[Quest Start - Waymarker Sigrun]<RETURN=1/></COLOR>Cold makes the hand slow. Do not let it make the mind slow too.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 8 Ice Rock Tracker and 8 Dragon of Snowy Plains, then return to Waymarker Sigrun.
+42793	Defeat 8 Ice Rock Tracker and 8 Dragon of Snowy Plains in the Snowy Plains, the Frozen Garden and the Tower of Ruins, then return to Waymarker Sigrun.
+42794	<COLOR=FFE36C0A>[Quest End - Waymarker Sigrun]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+42795	Reborn Road, White Silence (level 24): defeat 8 Ice Rock Tracker and 8 Dragon of Snowy Plains for Waymarker Sigrun.
+42796	<COLOR=FFE36C0A>[Quest Start - Waymarker Sigrun]<RETURN=1/></COLOR>Somewhere out there is the version of you that came through here the first time. Be faster than they were.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 8 Dragon of Snowy Plains and 8 Heavy Archer, then return to Waymarker Sigrun.
+42797	Defeat 8 Dragon of Snowy Plains and 8 Heavy Archer in the Snowy Plains, the Frozen Garden and the Tower of Ruins, then return to Waymarker Sigrun.
+42798	<COLOR=FFE36C0A>[Quest End - Waymarker Sigrun]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+42799	Reborn Road, White Silence (level 25): defeat 8 Dragon of Snowy Plains and 8 Heavy Archer for Waymarker Sigrun.
+42800	<COLOR=FFE36C0A>[Quest Start - Waymarker Sigrun]<RETURN=1/></COLOR>The plains look empty until they are not. Keep moving.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 8 Dragon of Snowy Plains and 8 Heavy Archer, then return to Waymarker Sigrun.
+42801	Defeat 8 Dragon of Snowy Plains and 8 Heavy Archer in the Snowy Plains, the Frozen Garden and the Tower of Ruins, then return to Waymarker Sigrun.
+42802	<COLOR=FFE36C0A>[Quest End - Waymarker Sigrun]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+42803	Reborn Road, White Silence (level 26): defeat 8 Dragon of Snowy Plains and 8 Heavy Archer for Waymarker Sigrun.
+42804	<COLOR=FFE36C0A>[Quest Start - Waymarker Sigrun]<RETURN=1/></COLOR>White Mages and Gatekeepers. They hold the old towers as if they still mattered.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 8 Heavy Archer and 8 Rookie Guard, then return to Waymarker Sigrun.
+42805	Defeat 8 Heavy Archer and 8 Rookie Guard in the Snowy Plains, the Frozen Garden and the Tower of Ruins, then return to Waymarker Sigrun.
+42806	<COLOR=FFE36C0A>[Quest End - Waymarker Sigrun]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+42807	Reborn Road, White Silence (level 27): defeat 8 Heavy Archer and 8 Rookie Guard for Waymarker Sigrun.
+42808	<COLOR=FFE36C0A>[Quest Start - Waymarker Sigrun]<RETURN=1/></COLOR>Cold makes the hand slow. Do not let it make the mind slow too.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 8 White Mage and 8 Rookie Guard, then return to Waymarker Sigrun.
+42809	Defeat 8 White Mage and 8 Rookie Guard in the Snowy Plains, the Frozen Garden and the Tower of Ruins, then return to Waymarker Sigrun.
+42810	<COLOR=FFE36C0A>[Quest End - Waymarker Sigrun]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+42811	Reborn Road, White Silence (level 28): defeat 8 White Mage and 8 Rookie Guard for Waymarker Sigrun.
+42812	<COLOR=FFE36C0A>[Quest Start - Waymarker Sigrun]<RETURN=1/></COLOR>Somewhere out there is the version of you that came through here the first time. Be faster than they were.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 8 White Mage and 8 Gatekeeper of Snowy Plains, then return to Waymarker Sigrun.
+42813	Defeat 8 White Mage and 8 Gatekeeper of Snowy Plains in the Snowy Plains, the Frozen Garden and the Tower of Ruins, then return to Waymarker Sigrun.
+42814	<COLOR=FFE36C0A>[Quest End - Waymarker Sigrun]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+42815	Reborn Road, White Silence (level 29): defeat 8 White Mage and 8 Gatekeeper of Snowy Plains for Waymarker Sigrun.
+42816	<COLOR=FFE36C0A>[Quest Start - Waymarker Sigrun]<RETURN=1/></COLOR>This is the last mark of White Silence. Cold makes the hand slow. Do not let it make the mind slow too.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 1 Lost Spirit of Gus and 1 Kaornish, then return to Waymarker Sigrun.
+42817	Defeat 1 Lost Spirit of Gus and 1 Kaornish in the Snowy Plains, the Frozen Garden and the Tower of Ruins, then return to Waymarker Sigrun.
+42818	<COLOR=FFE36C0A>[Quest End - Waymarker Sigrun]<RETURN=1/></COLOR>The Lost Spirit of Gus and Kaornish, both put down. The snow is quiet again, for now. Odo waits at the Crater of Blood in the Valley of the Dragonkin. He talks too much, but he knows the hot places.
+42819	Reborn Road, White Silence (level 30): defeat 1 Lost Spirit of Gus and 1 Kaornish for Waymarker Sigrun.
+42820	<COLOR=FFE36C0A>[Quest Start - Waymarker Odo]<RETURN=1/></COLOR>Ah, a Reborn! Sit, sit. No? Straight to work, then. The valley burns hotter than it used to, and everything that lives in it grew bold while you were away. I will send you through all of it, field by field, and at the end, down into the drowned prisons under Etherain. You will thank me later.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 9 Flame Cerberus and 9 Dark Earth Foot Soldier, then return to Waymarker Odo.
+42821	Defeat 9 Flame Cerberus and 9 Dark Earth Foot Soldier in the fields of the Valley of the Dragonkin, then return to Waymarker Odo.
+42822	<COLOR=FFE36C0A>[Quest End - Waymarker Odo]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+42823	Reborn Road, Embers Below (level 31): defeat 9 Flame Cerberus and 9 Dark Earth Foot Soldier for Waymarker Odo.
+42824	<COLOR=FFE36C0A>[Quest Start - Waymarker Odo]<RETURN=1/></COLOR>The Gray Earth riders patrol in pairs. Break one and the other panics.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 9 Flame Cerberus and 9 Dark Earth Foot Soldier, then return to Waymarker Odo.
+42825	Defeat 9 Flame Cerberus and 9 Dark Earth Foot Soldier in the fields of the Valley of the Dragonkin, then return to Waymarker Odo.
+42826	<COLOR=FFE36C0A>[Quest End - Waymarker Odo]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+42827	Reborn Road, Embers Below (level 32): defeat 9 Flame Cerberus and 9 Dark Earth Foot Soldier for Waymarker Odo.
+42828	<COLOR=FFE36C0A>[Quest Start - Waymarker Odo]<RETURN=1/></COLOR>The valley burns hotter than you remember. Watch the cavalry; they hit harder than they look.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 9 Gray Earth Cavalryman and 9 Dark Earth Foot Soldier, then return to Waymarker Odo.
+42829	Defeat 9 Gray Earth Cavalryman and 9 Dark Earth Foot Soldier in the fields of the Valley of the Dragonkin, then return to Waymarker Odo.
+42830	<COLOR=FFE36C0A>[Quest End - Waymarker Odo]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+42831	Reborn Road, Embers Below (level 33): defeat 9 Gray Earth Cavalryman and 9 Dark Earth Foot Soldier for Waymarker Odo.
+42832	<COLOR=FFE36C0A>[Quest Start - Waymarker Odo]<RETURN=1/></COLOR>I have marked this road for eleven Reborn before you. Three of them were faster. Prove you are the fourth.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 9 Volcano Beastman and 9 Gray Earth Cavalryman, then return to Waymarker Odo.
+42833	Defeat 9 Volcano Beastman and 9 Gray Earth Cavalryman in the fields of the Valley of the Dragonkin, then return to Waymarker Odo.
+42834	<COLOR=FFE36C0A>[Quest End - Waymarker Odo]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+42835	Reborn Road, Embers Below (level 34): defeat 9 Volcano Beastman and 9 Gray Earth Cavalryman for Waymarker Odo.
+42836	<COLOR=FFE36C0A>[Quest Start - Waymarker Odo]<RETURN=1/></COLOR>Fire and rot. Pick whichever smell you prefer and go.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 9 Cave of Death Cavalryman and 9 Volcano Beastman, then return to Waymarker Odo.
+42837	Defeat 9 Cave of Death Cavalryman and 9 Volcano Beastman in the fields of the Valley of the Dragonkin, then return to Waymarker Odo.
+42838	<COLOR=FFE36C0A>[Quest End - Waymarker Odo]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+42839	Reborn Road, Embers Below (level 35): defeat 9 Cave of Death Cavalryman and 9 Volcano Beastman for Waymarker Odo.
+42840	<COLOR=FFE36C0A>[Quest Start - Waymarker Odo]<RETURN=1/></COLOR>The Gray Earth riders patrol in pairs. Break one and the other panics.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 9 Cave of Death Cavalryman and 9 Volcano Beastman, then return to Waymarker Odo.
+42841	Defeat 9 Cave of Death Cavalryman and 9 Volcano Beastman in the fields of the Valley of the Dragonkin, then return to Waymarker Odo.
+42842	<COLOR=FFE36C0A>[Quest End - Waymarker Odo]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+42843	Reborn Road, Embers Below (level 36): defeat 9 Cave of Death Cavalryman and 9 Volcano Beastman for Waymarker Odo.
+42844	<COLOR=FFE36C0A>[Quest Start - Waymarker Odo]<RETURN=1/></COLOR>The valley burns hotter than you remember. Watch the cavalry; they hit harder than they look.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 9 Cave of Death Cavalryman and 9 Red Flame Beastman, then return to Waymarker Odo.
+42845	Defeat 9 Cave of Death Cavalryman and 9 Red Flame Beastman in the fields of the Valley of the Dragonkin, then return to Waymarker Odo.
+42846	<COLOR=FFE36C0A>[Quest End - Waymarker Odo]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+42847	Reborn Road, Embers Below (level 37): defeat 9 Cave of Death Cavalryman and 9 Red Flame Beastman for Waymarker Odo.
+42848	<COLOR=FFE36C0A>[Quest Start - Waymarker Odo]<RETURN=1/></COLOR>I have marked this road for eleven Reborn before you. Three of them were faster. Prove you are the fourth.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 9 Red Flame Beastman and 9 Flame Drake, then return to Waymarker Odo.
+42849	Defeat 9 Red Flame Beastman and 9 Flame Drake in the fields of the Valley of the Dragonkin, then return to Waymarker Odo.
+42850	<COLOR=FFE36C0A>[Quest End - Waymarker Odo]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+42851	Reborn Road, Embers Below (level 38): defeat 9 Red Flame Beastman and 9 Flame Drake for Waymarker Odo.
+42852	<COLOR=FFE36C0A>[Quest Start - Waymarker Odo]<RETURN=1/></COLOR>Fire and rot. Pick whichever smell you prefer and go.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 9 Red Flame Beastman and 4 Flame Sorcerer, then return to Waymarker Odo.
+42853	Defeat 9 Red Flame Beastman and 4 Flame Sorcerer in the fields of the Valley of the Dragonkin, then return to Waymarker Odo.
+42854	<COLOR=FFE36C0A>[Quest End - Waymarker Odo]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+42855	Reborn Road, Embers Below (level 39): defeat 9 Red Flame Beastman and 4 Flame Sorcerer for Waymarker Odo.
+42856	<COLOR=FFE36C0A>[Quest Start - Waymarker Odo]<RETURN=1/></COLOR>This is the last mark of Embers Below. I have marked this road for eleven Reborn before you. Three of them were faster. Prove you are the fourth.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 1 Hugo the Examiner and 1 Lacunase the Heartless, then return to Waymarker Odo.
+42857	Defeat 1 Hugo the Examiner and 1 Lacunase the Heartless in the fields of the Valley of the Dragonkin, then return to Waymarker Odo.
+42858	<COLOR=FFE36C0A>[Quest End - Waymarker Odo]<RETURN=1/></COLOR>Lacunase the Heartless, gone for the second time in your life. I will write that down. Halvard holds the next mark at the Sanctuary of Fortress. Dress warmly.
+42859	Reborn Road, Embers Below (level 40): defeat 1 Hugo the Examiner and 1 Lacunase the Heartless for Waymarker Odo.
+42860	<COLOR=FFE36C0A>[Quest Start - Waymarker Halvard]<RETURN=1/></COLOR>Reborn. Good. The posts around the Sanctuary have changed hands so many times nobody remembers whose they were. Right now they belong to whoever is holding a weapon. I would like that to be you. We push to the Pale Gate, post by post.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 10 East Wall Sentry and 10 Crystal Lake Sentry, then return to Waymarker Halvard.
+42861	Defeat 10 East Wall Sentry and 10 Crystal Lake Sentry in the Sanctuary of Fortress, the Snowy Plains and the Frozen Garden, then return to Waymarker Halvard.
+42862	<COLOR=FFE36C0A>[Quest End - Waymarker Halvard]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+42863	Reborn Road, The Pale Gate (level 41): defeat 10 East Wall Sentry and 10 Crystal Lake Sentry for Waymarker Halvard.
+42864	<COLOR=FFE36C0A>[Quest Start - Waymarker Halvard]<RETURN=1/></COLOR>East Wall, Crystal Lake, Wolf Rock. Every post you clear is one more place to stand.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 10 East Wall Sentry and 10 Crystal Lake Sentry, then return to Waymarker Halvard.
+42865	Defeat 10 East Wall Sentry and 10 Crystal Lake Sentry in the Sanctuary of Fortress, the Snowy Plains and the Frozen Garden, then return to Waymarker Halvard.
+42866	<COLOR=FFE36C0A>[Quest End - Waymarker Halvard]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+42867	Reborn Road, The Pale Gate (level 42): defeat 10 East Wall Sentry and 10 Crystal Lake Sentry for Waymarker Halvard.
+42868	<COLOR=FFE36C0A>[Quest Start - Waymarker Halvard]<RETURN=1/></COLOR>The frozen lake hides worse than ice. Do not linger on it.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 10 Crystal Lake Sentry and 10 South-West Post Sentry, then return to Waymarker Halvard.
+42869	Defeat 10 Crystal Lake Sentry and 10 South-West Post Sentry in the Sanctuary of Fortress, the Snowy Plains and the Frozen Garden, then return to Waymarker Halvard.
+42870	<COLOR=FFE36C0A>[Quest End - Waymarker Halvard]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+42871	Reborn Road, The Pale Gate (level 43): defeat 10 Crystal Lake Sentry and 10 South-West Post Sentry for Waymarker Halvard.
+42872	<COLOR=FFE36C0A>[Quest Start - Waymarker Halvard]<RETURN=1/></COLOR>Soldiers march in step. Break the step and the line breaks with it.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 10 South-West Post Sentry and 10 Wolf Rock Sentry, then return to Waymarker Halvard.
+42873	Defeat 10 South-West Post Sentry and 10 Wolf Rock Sentry in the Sanctuary of Fortress, the Snowy Plains and the Frozen Garden, then return to Waymarker Halvard.
+42874	<COLOR=FFE36C0A>[Quest End - Waymarker Halvard]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+42875	Reborn Road, The Pale Gate (level 44): defeat 10 South-West Post Sentry and 10 Wolf Rock Sentry for Waymarker Halvard.
+42876	<COLOR=FFE36C0A>[Quest Start - Waymarker Halvard]<RETURN=1/></COLOR>You were a legend once. Out here, legends still bleed. Be careful.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 10 Lumberjack Ghost and 10 Wolf Rock Sentry, then return to Waymarker Halvard.
+42877	Defeat 10 Lumberjack Ghost and 10 Wolf Rock Sentry in the Sanctuary of Fortress, the Snowy Plains and the Frozen Garden, then return to Waymarker Halvard.
+42878	<COLOR=FFE36C0A>[Quest End - Waymarker Halvard]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+42879	Reborn Road, The Pale Gate (level 45): defeat 10 Lumberjack Ghost and 10 Wolf Rock Sentry for Waymarker Halvard.
+42880	<COLOR=FFE36C0A>[Quest Start - Waymarker Halvard]<RETURN=1/></COLOR>East Wall, Crystal Lake, Wolf Rock. Every post you clear is one more place to stand.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 5 Frozen Lake Monster and 5 Frozen Lake Decayed Monster, then return to Waymarker Halvard.
+42881	Defeat 5 Frozen Lake Monster and 5 Frozen Lake Decayed Monster in the Sanctuary of Fortress, the Snowy Plains and the Frozen Garden, then return to Waymarker Halvard.
+42882	<COLOR=FFE36C0A>[Quest End - Waymarker Halvard]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+42883	Reborn Road, The Pale Gate (level 46): defeat 5 Frozen Lake Monster and 5 Frozen Lake Decayed Monster for Waymarker Halvard.
+42884	<COLOR=FFE36C0A>[Quest Start - Waymarker Halvard]<RETURN=1/></COLOR>The frozen lake hides worse than ice. Do not linger on it.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 5 Frozen Lake Monster and 5 Frozen Lake Decayed Monster, then return to Waymarker Halvard.
+42885	Defeat 5 Frozen Lake Monster and 5 Frozen Lake Decayed Monster in the Sanctuary of Fortress, the Snowy Plains and the Frozen Garden, then return to Waymarker Halvard.
+42886	<COLOR=FFE36C0A>[Quest End - Waymarker Halvard]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+42887	Reborn Road, The Pale Gate (level 47): defeat 5 Frozen Lake Monster and 5 Frozen Lake Decayed Monster for Waymarker Halvard.
+42888	<COLOR=FFE36C0A>[Quest Start - Waymarker Halvard]<RETURN=1/></COLOR>Soldiers march in step. Break the step and the line breaks with it.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 5 Pale Castle Gate Sentry and 5 Frozen Lake Monster, then return to Waymarker Halvard.
+42889	Defeat 5 Pale Castle Gate Sentry and 5 Frozen Lake Monster in the Sanctuary of Fortress, the Snowy Plains and the Frozen Garden, then return to Waymarker Halvard.
+42890	<COLOR=FFE36C0A>[Quest End - Waymarker Halvard]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+42891	Reborn Road, The Pale Gate (level 48): defeat 5 Pale Castle Gate Sentry and 5 Frozen Lake Monster for Waymarker Halvard.
+42892	<COLOR=FFE36C0A>[Quest Start - Waymarker Halvard]<RETURN=1/></COLOR>You were a legend once. Out here, legends still bleed. Be careful.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 5 Pale Castle Gate Sentry and 5 Lost Sentry, then return to Waymarker Halvard.
+42893	Defeat 5 Pale Castle Gate Sentry and 5 Lost Sentry in the Sanctuary of Fortress, the Snowy Plains and the Frozen Garden, then return to Waymarker Halvard.
+42894	<COLOR=FFE36C0A>[Quest End - Waymarker Halvard]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+42895	Reborn Road, The Pale Gate (level 49): defeat 5 Pale Castle Gate Sentry and 5 Lost Sentry for Waymarker Halvard.
+42896	<COLOR=FFE36C0A>[Quest Start - Waymarker Halvard]<RETURN=1/></COLOR>This is the last mark of The Pale Gate. Soldiers march in step. Break the step and the line breaks with it.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 1 Carl and 1 Castle Gate Guard Captain Jacob, then return to Waymarker Halvard.
+42897	Defeat 1 Carl and 1 Castle Gate Guard Captain Jacob in the Sanctuary of Fortress, the Snowy Plains and the Frozen Garden, then return to Waymarker Halvard.
+42898	<COLOR=FFE36C0A>[Quest End - Waymarker Halvard]<RETURN=1/></COLOR>Carl and Jacob both, and the gate is open. Ines waits inside the Ice Crystal Palace. She was Reborn herself, the first one I ever met.
+42899	Reborn Road, The Pale Gate (level 50): defeat 1 Carl and 1 Castle Gate Guard Captain Jacob for Waymarker Halvard.
+42900	<COLOR=FFE36C0A>[Quest Start - Waymarker Ines]<RETURN=1/></COLOR>Welcome, sibling. I walked this road before Aldric ever gave it a name, and I came back to mark it for those who follow. Inside these walls the Berthold Knights still keep their oaths to a dead castle. Your body is catching up to your memory now. Feel it?<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 5 Castle Gate Soldier and 5 Lost Sentry, then return to Waymarker Ines.
+42901	Defeat 5 Castle Gate Soldier and 5 Lost Sentry in the Frozen Garden, the Ice Crystal Palace and the Tower of Ruins, then return to Waymarker Ines.
+42902	<COLOR=FFE36C0A>[Quest End - Waymarker Ines]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+42903	Reborn Road, Iceblade (level 51): defeat 5 Castle Gate Soldier and 5 Lost Sentry for Waymarker Ines.
+42904	<COLOR=FFE36C0A>[Quest Start - Waymarker Ines]<RETURN=1/></COLOR>The knights never learned that their master is gone. Teach them.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 5 Wandering Enginery Soldier and 5 Castle Gate Soldier, then return to Waymarker Ines.
+42905	Defeat 5 Wandering Enginery Soldier and 5 Castle Gate Soldier in the Frozen Garden, the Ice Crystal Palace and the Tower of Ruins, then return to Waymarker Ines.
+42906	<COLOR=FFE36C0A>[Quest End - Waymarker Ines]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+42907	Reborn Road, Iceblade (level 52): defeat 5 Wandering Enginery Soldier and 5 Castle Gate Soldier for Waymarker Ines.
+42908	<COLOR=FFE36C0A>[Quest Start - Waymarker Ines]<RETURN=1/></COLOR>The towers to the east are crawling with sentries. Clear a path.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 5 Berthold Knights Soldier and 5 Wandering Enginery Soldier, then return to Waymarker Ines.
+42909	Defeat 5 Berthold Knights Soldier and 5 Wandering Enginery Soldier in the Frozen Garden, the Ice Crystal Palace and the Tower of Ruins, then return to Waymarker Ines.
+42910	<COLOR=FFE36C0A>[Quest End - Waymarker Ines]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+42911	Reborn Road, Iceblade (level 53): defeat 5 Berthold Knights Soldier and 5 Wandering Enginery Soldier for Waymarker Ines.
+42912	<COLOR=FFE36C0A>[Quest Start - Waymarker Ines]<RETURN=1/></COLOR>At this point the first time, I nearly gave up. The second time, I laughed. You will see.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 5 Berthold Knights Soldier and 11 Violent Guard Spirit, then return to Waymarker Ines.
+42913	Defeat 5 Berthold Knights Soldier and 11 Violent Guard Spirit in the Frozen Garden, the Ice Crystal Palace and the Tower of Ruins, then return to Waymarker Ines.
+42914	<COLOR=FFE36C0A>[Quest End - Waymarker Ines]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+42915	Reborn Road, Iceblade (level 54): defeat 5 Berthold Knights Soldier and 11 Violent Guard Spirit for Waymarker Ines.
+42916	<COLOR=FFE36C0A>[Quest Start - Waymarker Ines]<RETURN=1/></COLOR>Steel and ice. Strike where the frost has made the armour brittle.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 11 Frozen Lake Sentry and 11 Violent Guard Spirit, then return to Waymarker Ines.
+42917	Defeat 11 Frozen Lake Sentry and 11 Violent Guard Spirit in the Frozen Garden, the Ice Crystal Palace and the Tower of Ruins, then return to Waymarker Ines.
+42918	<COLOR=FFE36C0A>[Quest End - Waymarker Ines]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+42919	Reborn Road, Iceblade (level 55): defeat 11 Frozen Lake Sentry and 11 Violent Guard Spirit for Waymarker Ines.
+42920	<COLOR=FFE36C0A>[Quest Start - Waymarker Ines]<RETURN=1/></COLOR>The knights never learned that their master is gone. Teach them.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 11 Frozen Waterfall Sentry and 5 Berthold Knights Soldier, then return to Waymarker Ines.
+42921	Defeat 11 Frozen Waterfall Sentry and 5 Berthold Knights Soldier in the Frozen Garden, the Ice Crystal Palace and the Tower of Ruins, then return to Waymarker Ines.
+42922	<COLOR=FFE36C0A>[Quest End - Waymarker Ines]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+42923	Reborn Road, Iceblade (level 56): defeat 11 Frozen Waterfall Sentry and 5 Berthold Knights Soldier for Waymarker Ines.
+42924	<COLOR=FFE36C0A>[Quest Start - Waymarker Ines]<RETURN=1/></COLOR>The towers to the east are crawling with sentries. Clear a path.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 5 Crystal Tunnel Sentry and 11 Frozen Waterfall Sentry, then return to Waymarker Ines.
+42925	Defeat 5 Crystal Tunnel Sentry and 11 Frozen Waterfall Sentry in the Frozen Garden, the Ice Crystal Palace and the Tower of Ruins, then return to Waymarker Ines.
+42926	<COLOR=FFE36C0A>[Quest End - Waymarker Ines]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+42927	Reborn Road, Iceblade (level 57): defeat 5 Crystal Tunnel Sentry and 11 Frozen Waterfall Sentry for Waymarker Ines.
+42928	<COLOR=FFE36C0A>[Quest Start - Waymarker Ines]<RETURN=1/></COLOR>At this point the first time, I nearly gave up. The second time, I laughed. You will see.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 11 Sentry of the Eastern Ruins and 5 Crystal Tunnel Sentry, then return to Waymarker Ines.
+42929	Defeat 11 Sentry of the Eastern Ruins and 5 Crystal Tunnel Sentry in the Frozen Garden, the Ice Crystal Palace and the Tower of Ruins, then return to Waymarker Ines.
+42930	<COLOR=FFE36C0A>[Quest End - Waymarker Ines]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+42931	Reborn Road, Iceblade (level 58): defeat 11 Sentry of the Eastern Ruins and 5 Crystal Tunnel Sentry for Waymarker Ines.
+42932	<COLOR=FFE36C0A>[Quest Start - Waymarker Ines]<RETURN=1/></COLOR>Steel and ice. Strike where the frost has made the armour brittle.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 11 Sentry of the Eastern Ruins and 5 Crystal Tunnel Sentry, then return to Waymarker Ines.
+42933	Defeat 11 Sentry of the Eastern Ruins and 5 Crystal Tunnel Sentry in the Frozen Garden, the Ice Crystal Palace and the Tower of Ruins, then return to Waymarker Ines.
+42934	<COLOR=FFE36C0A>[Quest End - Waymarker Ines]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+42935	Reborn Road, Iceblade (level 59): defeat 11 Sentry of the Eastern Ruins and 5 Crystal Tunnel Sentry for Waymarker Ines.
+42936	<COLOR=FFE36C0A>[Quest Start - Waymarker Ines]<RETURN=1/></COLOR>This is the last mark of Iceblade. At this point the first time, I nearly gave up. The second time, I laughed. You will see.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 1 Vice-Captain Bruno and 1 Rumelo the Crazy, then return to Waymarker Ines.
+42937	Defeat 1 Vice-Captain Bruno and 1 Rumelo the Crazy in the Frozen Garden, the Ice Crystal Palace and the Tower of Ruins, then return to Waymarker Ines.
+42938	<COLOR=FFE36C0A>[Quest End - Waymarker Ines]<RETURN=1/></COLOR>Rumelo the Crazy, finally quiet. From here the road leaves the fields: there is no single place to train between the Palace and the Valley, so Corvin in Etherain will send you wherever the fighting is.
+42939	Reborn Road, Iceblade (level 60): defeat 1 Vice-Captain Bruno and 1 Rumelo the Crazy for Waymarker Ines.
+42940	<COLOR=FFE36C0A>[Quest Start - Waymarker Corvin]<RETURN=1/></COLOR>Ines sent you? Then you are past the easy part. Between the Palace and the Valley there is no field where a warrior your size can train in the open. Every Reborn finds their own way through these years: the Colosseum, the battle zones, the missions, the Tower. I do not care which. Bring me proof.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 24 ordinary monsters of level 59 or higher, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42941	Defeat 24 ordinary monsters of level 59 or higher in the Monster Colosseum, the battle zones, missions or the Cursed Tower, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42942	<COLOR=FFE36C0A>[Quest End - Waymarker Corvin]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+42943	Reborn Road, The Proving Years (level 61): defeat 24 ordinary monsters of level 59 or higher for Waymarker Corvin.
+42944	<COLOR=FFE36C0A>[Quest Start - Waymarker Corvin]<RETURN=1/></COLOR>Wherever you fight, fight things your own size. I will know if you do not.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 24 ordinary monsters of level 60 or higher, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42945	Defeat 24 ordinary monsters of level 60 or higher in the Monster Colosseum, the battle zones, missions or the Cursed Tower, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42946	<COLOR=FFE36C0A>[Quest End - Waymarker Corvin]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+42947	Reborn Road, The Proving Years (level 62): defeat 24 ordinary monsters of level 60 or higher for Waymarker Corvin.
+42948	<COLOR=FFE36C0A>[Quest Start - Waymarker Corvin]<RETURN=1/></COLOR>The Colosseum sands, a mission hall, the Tower. It is all the same road from here.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 24 ordinary monsters of level 61 or higher, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42949	Defeat 24 ordinary monsters of level 61 or higher in the Monster Colosseum, the battle zones, missions or the Cursed Tower, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42950	<COLOR=FFE36C0A>[Quest End - Waymarker Corvin]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+42951	Reborn Road, The Proving Years (level 63): defeat 24 ordinary monsters of level 61 or higher for Waymarker Corvin.
+42952	<COLOR=FFE36C0A>[Quest Start - Waymarker Corvin]<RETURN=1/></COLOR>These are the years where most Reborn slow down. Do not be most Reborn.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 24 ordinary monsters of level 62 or higher, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42953	Defeat 24 ordinary monsters of level 62 or higher in the Monster Colosseum, the battle zones, missions or the Cursed Tower, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42954	<COLOR=FFE36C0A>[Quest End - Waymarker Corvin]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+42955	Reborn Road, The Proving Years (level 64): defeat 24 ordinary monsters of level 62 or higher for Waymarker Corvin.
+42956	<COLOR=FFE36C0A>[Quest Start - Waymarker Corvin]<RETURN=1/></COLOR>Count your kills. I already am.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 24 ordinary monsters of level 63 or higher, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42957	Defeat 24 ordinary monsters of level 63 or higher in the Monster Colosseum, the battle zones, missions or the Cursed Tower, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42958	<COLOR=FFE36C0A>[Quest End - Waymarker Corvin]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+42959	Reborn Road, The Proving Years (level 65): defeat 24 ordinary monsters of level 63 or higher for Waymarker Corvin.
+42960	<COLOR=FFE36C0A>[Quest Start - Waymarker Corvin]<RETURN=1/></COLOR>Wherever you fight, fight things your own size. I will know if you do not.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 24 ordinary monsters of level 64 or higher, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42961	Defeat 24 ordinary monsters of level 64 or higher in the Monster Colosseum, the battle zones, missions or the Cursed Tower, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42962	<COLOR=FFE36C0A>[Quest End - Waymarker Corvin]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+42963	Reborn Road, The Proving Years (level 66): defeat 24 ordinary monsters of level 64 or higher for Waymarker Corvin.
+42964	<COLOR=FFE36C0A>[Quest Start - Waymarker Corvin]<RETURN=1/></COLOR>The Colosseum sands, a mission hall, the Tower. It is all the same road from here.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 24 ordinary monsters of level 65 or higher, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42965	Defeat 24 ordinary monsters of level 65 or higher in the Monster Colosseum, the battle zones, missions or the Cursed Tower, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42966	<COLOR=FFE36C0A>[Quest End - Waymarker Corvin]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+42967	Reborn Road, The Proving Years (level 67): defeat 24 ordinary monsters of level 65 or higher for Waymarker Corvin.
+42968	<COLOR=FFE36C0A>[Quest Start - Waymarker Corvin]<RETURN=1/></COLOR>These are the years where most Reborn slow down. Do not be most Reborn.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 24 ordinary monsters of level 66 or higher, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42969	Defeat 24 ordinary monsters of level 66 or higher in the Monster Colosseum, the battle zones, missions or the Cursed Tower, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42970	<COLOR=FFE36C0A>[Quest End - Waymarker Corvin]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+42971	Reborn Road, The Proving Years (level 68): defeat 24 ordinary monsters of level 66 or higher for Waymarker Corvin.
+42972	<COLOR=FFE36C0A>[Quest Start - Waymarker Corvin]<RETURN=1/></COLOR>Count your kills. I already am.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 24 ordinary monsters of level 67 or higher, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42973	Defeat 24 ordinary monsters of level 67 or higher in the Monster Colosseum, the battle zones, missions or the Cursed Tower, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42974	<COLOR=FFE36C0A>[Quest End - Waymarker Corvin]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+42975	Reborn Road, The Proving Years (level 69): defeat 24 ordinary monsters of level 67 or higher for Waymarker Corvin.
+42976	<COLOR=FFE36C0A>[Quest Start - Waymarker Corvin]<RETURN=1/></COLOR>This is the last mark of The Proving Years. These are the years where most Reborn slow down. Do not be most Reborn.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 1 Ghost of Altheim and 26 ordinary monsters of level 68 or higher, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42977	Defeat 1 Ghost of Altheim and 26 ordinary monsters of level 68 or higher in the Monster Colosseum, the battle zones, missions or the Cursed Tower, then return to Waymarker Corvin. Any monster that qualifies counts, wherever you fight it.
+42978	<COLOR=FFE36C0A>[Quest End - Waymarker Corvin]<RETURN=1/></COLOR>Ten years of fighting in ten trips to my door, and the Ghost of Altheim laid to rest. You are ready for the Valley again. Tamsin keeps the next mark by the Valley records on this same plaza, and she will not go easy on you.
+42979	Reborn Road, The Proving Years (level 70): defeat 1 Ghost of Altheim and 26 ordinary monsters of level 68 or higher for Waymarker Corvin.
+42980	<COLOR=FFE36C0A>[Quest Start - Waymarker Tamsin]<RETURN=1/></COLOR>Corvin's mark, and still breathing. Good. The Crater is where the drakes nest, and the Brood Mother has been laying again. Before I send you at her, you will spend some years in the hard places, the Colosseum and the dark halls, until your hands are as fast as they once were.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 26 ordinary monsters of level 69 or higher, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+42981	Defeat 26 ordinary monsters of level 69 or higher in the Valley of the Dragonkin and wherever monsters of your level gather, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+42982	<COLOR=FFE36C0A>[Quest End - Waymarker Tamsin]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+42983	Reborn Road, Ash and Abyss (level 71): defeat 26 ordinary monsters of level 69 or higher for Waymarker Tamsin.
+42984	<COLOR=FFE36C0A>[Quest Start - Waymarker Tamsin]<RETURN=1/></COLOR>The Abyss and the Colosseum do not care that you were famous. Neither do I.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 26 ordinary monsters of level 70 or higher, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+42985	Defeat 26 ordinary monsters of level 70 or higher in the Valley of the Dragonkin and wherever monsters of your level gather, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+42986	<COLOR=FFE36C0A>[Quest End - Waymarker Tamsin]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+42987	Reborn Road, Ash and Abyss (level 72): defeat 26 ordinary monsters of level 70 or higher for Waymarker Tamsin.
+42988	<COLOR=FFE36C0A>[Quest Start - Waymarker Tamsin]<RETURN=1/></COLOR>The drakes are watching. Let them see you work.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 26 ordinary monsters of level 71 or higher, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+42989	Defeat 26 ordinary monsters of level 71 or higher in the Valley of the Dragonkin and wherever monsters of your level gather, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+42990	<COLOR=FFE36C0A>[Quest End - Waymarker Tamsin]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+42991	Reborn Road, Ash and Abyss (level 73): defeat 26 ordinary monsters of level 71 or higher for Waymarker Tamsin.
+42992	<COLOR=FFE36C0A>[Quest Start - Waymarker Tamsin]<RETURN=1/></COLOR>Old strength is coming back. You can feel it in the second swing.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 6 Drake Youngling and 26 ordinary monsters of level 72 or higher, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+42993	Defeat 6 Drake Youngling and 26 ordinary monsters of level 72 or higher in the Valley of the Dragonkin and wherever monsters of your level gather, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+42994	<COLOR=FFE36C0A>[Quest End - Waymarker Tamsin]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+42995	Reborn Road, Ash and Abyss (level 74): defeat 6 Drake Youngling and 26 ordinary monsters of level 72 or higher for Waymarker Tamsin.
+42996	<COLOR=FFE36C0A>[Quest Start - Waymarker Tamsin]<RETURN=1/></COLOR>Ash in the lungs means you are close to the Crater. Breathe through it.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 1 Guardian Warrior of the Drake Knights and 26 ordinary monsters of level 73 or higher, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+42997	Defeat 1 Guardian Warrior of the Drake Knights and 26 ordinary monsters of level 73 or higher in the Valley of the Dragonkin and wherever monsters of your level gather, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+42998	<COLOR=FFE36C0A>[Quest End - Waymarker Tamsin]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+42999	Reborn Road, Ash and Abyss (level 75): defeat 1 Guardian Warrior of the Drake Knights and 26 ordinary monsters of level 73 or higher for Waymarker Tamsin.
+43000	<COLOR=FFE36C0A>[Quest Start - Waymarker Tamsin]<RETURN=1/></COLOR>The Abyss and the Colosseum do not care that you were famous. Neither do I.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 6 Drake Youngling and 26 ordinary monsters of level 74 or higher, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+43001	Defeat 6 Drake Youngling and 26 ordinary monsters of level 74 or higher in the Valley of the Dragonkin and wherever monsters of your level gather, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+43002	<COLOR=FFE36C0A>[Quest End - Waymarker Tamsin]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+43003	Reborn Road, Ash and Abyss (level 76): defeat 6 Drake Youngling and 26 ordinary monsters of level 74 or higher for Waymarker Tamsin.
+43004	<COLOR=FFE36C0A>[Quest Start - Waymarker Tamsin]<RETURN=1/></COLOR>The drakes are watching. Let them see you work.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 26 ordinary monsters of level 75 or higher, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+43005	Defeat 26 ordinary monsters of level 75 or higher in the Valley of the Dragonkin and wherever monsters of your level gather, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+43006	<COLOR=FFE36C0A>[Quest End - Waymarker Tamsin]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+43007	Reborn Road, Ash and Abyss (level 77): defeat 26 ordinary monsters of level 75 or higher for Waymarker Tamsin.
+43008	<COLOR=FFE36C0A>[Quest Start - Waymarker Tamsin]<RETURN=1/></COLOR>Old strength is coming back. You can feel it in the second swing.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 26 ordinary monsters of level 76 or higher, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+43009	Defeat 26 ordinary monsters of level 76 or higher in the Valley of the Dragonkin and wherever monsters of your level gather, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+43010	<COLOR=FFE36C0A>[Quest End - Waymarker Tamsin]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+43011	Reborn Road, Ash and Abyss (level 78): defeat 26 ordinary monsters of level 76 or higher for Waymarker Tamsin.
+43012	<COLOR=FFE36C0A>[Quest Start - Waymarker Tamsin]<RETURN=1/></COLOR>Ash in the lungs means you are close to the Crater. Breathe through it.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 1 Suraky and 26 ordinary monsters of level 77 or higher, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+43013	Defeat 1 Suraky and 26 ordinary monsters of level 77 or higher in the Valley of the Dragonkin and wherever monsters of your level gather, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+43014	<COLOR=FFE36C0A>[Quest End - Waymarker Tamsin]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+43015	Reborn Road, Ash and Abyss (level 79): defeat 1 Suraky and 26 ordinary monsters of level 77 or higher for Waymarker Tamsin.
+43016	<COLOR=FFE36C0A>[Quest Start - Waymarker Tamsin]<RETURN=1/></COLOR>This is the last mark of Ash and Abyss. Old strength is coming back. You can feel it in the second swing.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 1 Drake Brood Mother, 1 Death Dragon Volcano Knight and 28 ordinary monsters of level 78 or higher, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+43017	Defeat 1 Drake Brood Mother, 1 Death Dragon Volcano Knight and 28 ordinary monsters of level 78 or higher in the Valley of the Dragonkin and wherever monsters of your level gather, then return to Waymarker Tamsin. Any monster that qualifies counts, wherever you fight it.
+43018	<COLOR=FFE36C0A>[Quest End - Waymarker Tamsin]<RETURN=1/></COLOR>The Brood Mother is ash and the Volcano Knight with her. Aiolt is next, and Ulric keeps the guard camp in the Graveyard of Pain. Bring a strong stomach.
+43019	Reborn Road, Ash and Abyss (level 80): defeat 1 Drake Brood Mother, 1 Death Dragon Volcano Knight and 28 ordinary monsters of level 78 or higher for Waymarker Tamsin.
+43020	<COLOR=FFE36C0A>[Quest Start - Waymarker Ulric]<RETURN=1/></COLOR>Reborn. I keep the mark at the edge of the graves because nobody else will. Aiolt does not let its dead rest: they stand up, pick up their swords and start again. A little like you. Let us see who does it better.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 14 Corrupt Soldier and 14 Cursed Archer, then return to Waymarker Ulric.
+43021	Defeat 14 Corrupt Soldier and 14 Cursed Archer in the Graveyard of Pain, the Castle Ruins and the Heretical Basement Altar, then return to Waymarker Ulric.
+43022	<COLOR=FFE36C0A>[Quest End - Waymarker Ulric]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+43023	Reborn Road, Graves of Aiolt (level 81): defeat 14 Corrupt Soldier and 14 Cursed Archer for Waymarker Ulric.
+43024	<COLOR=FFE36C0A>[Quest Start - Waymarker Ulric]<RETURN=1/></COLOR>The undead do not tire. You do. That is the only advantage they have. Do not give it to them.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 14 Cursed Archer and 14 Dark Knight, then return to Waymarker Ulric.
+43025	Defeat 14 Cursed Archer and 14 Dark Knight in the Graveyard of Pain, the Castle Ruins and the Heretical Basement Altar, then return to Waymarker Ulric.
+43026	<COLOR=FFE36C0A>[Quest End - Waymarker Ulric]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+43027	Reborn Road, Graves of Aiolt (level 82): defeat 14 Cursed Archer and 14 Dark Knight for Waymarker Ulric.
+43028	<COLOR=FFE36C0A>[Quest Start - Waymarker Ulric]<RETURN=1/></COLOR>Cursed archers in the stones. Keep your head down and your shield up.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 14 Dark Knight and 14 Cursed Archer, then return to Waymarker Ulric.
+43029	Defeat 14 Dark Knight and 14 Cursed Archer in the Graveyard of Pain, the Castle Ruins and the Heretical Basement Altar, then return to Waymarker Ulric.
+43030	<COLOR=FFE36C0A>[Quest End - Waymarker Ulric]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+43031	Reborn Road, Graves of Aiolt (level 83): defeat 14 Dark Knight and 14 Cursed Archer for Waymarker Ulric.
+43032	<COLOR=FFE36C0A>[Quest Start - Waymarker Ulric]<RETURN=1/></COLOR>The Castle Ruins are full of knights who forgot they died. Remind them.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 14 Undying Zombie and 14 Dark Gladiator, then return to Waymarker Ulric.
+43033	Defeat 14 Undying Zombie and 14 Dark Gladiator in the Graveyard of Pain, the Castle Ruins and the Heretical Basement Altar, then return to Waymarker Ulric.
+43034	<COLOR=FFE36C0A>[Quest End - Waymarker Ulric]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+43035	Reborn Road, Graves of Aiolt (level 84): defeat 14 Undying Zombie and 14 Dark Gladiator for Waymarker Ulric.
+43036	<COLOR=FFE36C0A>[Quest Start - Waymarker Ulric]<RETURN=1/></COLOR>Every grave here is a warning. You are proof that some roads lead back.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 14 Undying Zombie and 14 Dark Gladiator, then return to Waymarker Ulric.
+43037	Defeat 14 Undying Zombie and 14 Dark Gladiator in the Graveyard of Pain, the Castle Ruins and the Heretical Basement Altar, then return to Waymarker Ulric.
+43038	<COLOR=FFE36C0A>[Quest End - Waymarker Ulric]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+43039	Reborn Road, Graves of Aiolt (level 85): defeat 14 Undying Zombie and 14 Dark Gladiator for Waymarker Ulric.
+43040	<COLOR=FFE36C0A>[Quest Start - Waymarker Ulric]<RETURN=1/></COLOR>The undead do not tire. You do. That is the only advantage they have. Do not give it to them.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 14 Cursed Archer and 14 Corrupt Warrior, then return to Waymarker Ulric.
+43041	Defeat 14 Cursed Archer and 14 Corrupt Warrior in the Graveyard of Pain, the Castle Ruins and the Heretical Basement Altar, then return to Waymarker Ulric.
+43042	<COLOR=FFE36C0A>[Quest End - Waymarker Ulric]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+43043	Reborn Road, Graves of Aiolt (level 86): defeat 14 Cursed Archer and 14 Corrupt Warrior for Waymarker Ulric.
+43044	<COLOR=FFE36C0A>[Quest Start - Waymarker Ulric]<RETURN=1/></COLOR>Cursed archers in the stones. Keep your head down and your shield up.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 14 Corrupt Warrior and 14 Cursed Archer, then return to Waymarker Ulric.
+43045	Defeat 14 Corrupt Warrior and 14 Cursed Archer in the Graveyard of Pain, the Castle Ruins and the Heretical Basement Altar, then return to Waymarker Ulric.
+43046	<COLOR=FFE36C0A>[Quest End - Waymarker Ulric]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+43047	Reborn Road, Graves of Aiolt (level 87): defeat 14 Corrupt Warrior and 14 Cursed Archer for Waymarker Ulric.
+43048	<COLOR=FFE36C0A>[Quest Start - Waymarker Ulric]<RETURN=1/></COLOR>The Castle Ruins are full of knights who forgot they died. Remind them.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 14 Corrupt Warrior and 14 The Forsaken, then return to Waymarker Ulric.
+43049	Defeat 14 Corrupt Warrior and 14 The Forsaken in the Graveyard of Pain, the Castle Ruins and the Heretical Basement Altar, then return to Waymarker Ulric.
+43050	<COLOR=FFE36C0A>[Quest End - Waymarker Ulric]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+43051	Reborn Road, Graves of Aiolt (level 88): defeat 14 Corrupt Warrior and 14 The Forsaken for Waymarker Ulric.
+43052	<COLOR=FFE36C0A>[Quest Start - Waymarker Ulric]<RETURN=1/></COLOR>Every grave here is a warning. You are proof that some roads lead back.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 14 The Forsaken and 14 Corrupt Warrior, then return to Waymarker Ulric.
+43053	Defeat 14 The Forsaken and 14 Corrupt Warrior in the Graveyard of Pain, the Castle Ruins and the Heretical Basement Altar, then return to Waymarker Ulric.
+43054	<COLOR=FFE36C0A>[Quest End - Waymarker Ulric]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+43055	Reborn Road, Graves of Aiolt (level 89): defeat 14 The Forsaken and 14 Corrupt Warrior for Waymarker Ulric.
+43056	<COLOR=FFE36C0A>[Quest Start - Waymarker Ulric]<RETURN=1/></COLOR>This is the last mark of Graves of Aiolt. The Castle Ruins are full of knights who forgot they died. Remind them.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 3 Dark Bishop and 3 Dark Door Guard, then return to Waymarker Ulric.
+43057	Defeat 3 Dark Bishop and 3 Dark Door Guard in the Graveyard of Pain, the Castle Ruins and the Heretical Basement Altar, then return to Waymarker Ulric.
+43058	<COLOR=FFE36C0A>[Quest End - Waymarker Ulric]<RETURN=1/></COLOR>The Dark Bishops and the Door Guards, broken. The Accursed Stone Chamber is next. Maren is waiting outside it. She does not sleep much.
+43059	Reborn Road, Graves of Aiolt (level 90): defeat 3 Dark Bishop and 3 Dark Door Guard for Waymarker Ulric.
+43060	<COLOR=FFE36C0A>[Quest Start - Waymarker Maren]<RETURN=1/></COLOR>Do not step on the circle. Thank you. Something in this chamber has been collecting souls, and the Reborn have a particular kind of soul: worn smooth, polished twice. It would love to have yours. So let us take the fight to it first.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 15 The Forsaken and 15 Giant Crow, then return to Waymarker Maren.
+43061	Defeat 15 The Forsaken and 15 Giant Crow in the Heretical Basement Altar and the Accursed Stone Chamber, then return to Waymarker Maren.
+43062	<COLOR=FFE36C0A>[Quest End - Waymarker Maren]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+43063	Reborn Road, The Soul Collector (level 91): defeat 15 The Forsaken and 15 Giant Crow for Waymarker Maren.
+43064	<COLOR=FFE36C0A>[Quest Start - Waymarker Maren]<RETURN=1/></COLOR>The Forsaken were people once. They do not remember, and you should not hesitate.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 15 Contaminated Plant and 15 Giant Crow, then return to Waymarker Maren.
+43065	Defeat 15 Contaminated Plant and 15 Giant Crow in the Heretical Basement Altar and the Accursed Stone Chamber, then return to Waymarker Maren.
+43066	<COLOR=FFE36C0A>[Quest End - Waymarker Maren]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+43067	Reborn Road, The Soul Collector (level 92): defeat 15 Contaminated Plant and 15 Giant Crow for Waymarker Maren.
+43068	<COLOR=FFE36C0A>[Quest Start - Waymarker Maren]<RETURN=1/></COLOR>The possessed knights move like puppets. Cut the strings.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 15 Returned Warrior and 15 Giant Crow, then return to Waymarker Maren.
+43069	Defeat 15 Returned Warrior and 15 Giant Crow in the Heretical Basement Altar and the Accursed Stone Chamber, then return to Waymarker Maren.
+43070	<COLOR=FFE36C0A>[Quest End - Waymarker Maren]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+43071	Reborn Road, The Soul Collector (level 93): defeat 15 Returned Warrior and 15 Giant Crow for Waymarker Maren.
+43072	<COLOR=FFE36C0A>[Quest Start - Waymarker Maren]<RETURN=1/></COLOR>The hundredth level is close. Remember what it felt like the first time. This time, feel it sooner.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 15 Returned Warrior and 15 Possessed Knight, then return to Waymarker Maren.
+43073	Defeat 15 Returned Warrior and 15 Possessed Knight in the Heretical Basement Altar and the Accursed Stone Chamber, then return to Waymarker Maren.
+43074	<COLOR=FFE36C0A>[Quest End - Waymarker Maren]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+43075	Reborn Road, The Soul Collector (level 94): defeat 15 Returned Warrior and 15 Possessed Knight for Waymarker Maren.
+43076	<COLOR=FFE36C0A>[Quest Start - Waymarker Maren]<RETURN=1/></COLOR>Protectors of a chamber that should never have been opened. Close it for them.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 15 Possessed Knight and 15 Possessed Follower, then return to Waymarker Maren.
+43077	Defeat 15 Possessed Knight and 15 Possessed Follower in the Heretical Basement Altar and the Accursed Stone Chamber, then return to Waymarker Maren.
+43078	<COLOR=FFE36C0A>[Quest End - Waymarker Maren]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+43079	Reborn Road, The Soul Collector (level 95): defeat 15 Possessed Knight and 15 Possessed Follower for Waymarker Maren.
+43080	<COLOR=FFE36C0A>[Quest Start - Waymarker Maren]<RETURN=1/></COLOR>The Forsaken were people once. They do not remember, and you should not hesitate.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 15 Possessed Knight and 15 Possessed Follower, then return to Waymarker Maren.
+43081	Defeat 15 Possessed Knight and 15 Possessed Follower in the Heretical Basement Altar and the Accursed Stone Chamber, then return to Waymarker Maren.
+43082	<COLOR=FFE36C0A>[Quest End - Waymarker Maren]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+43083	Reborn Road, The Soul Collector (level 96): defeat 15 Possessed Knight and 15 Possessed Follower for Waymarker Maren.
+43084	<COLOR=FFE36C0A>[Quest Start - Waymarker Maren]<RETURN=1/></COLOR>The possessed knights move like puppets. Cut the strings.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 15 Possessed Follower and 15 Possessed Knight, then return to Waymarker Maren.
+43085	Defeat 15 Possessed Follower and 15 Possessed Knight in the Heretical Basement Altar and the Accursed Stone Chamber, then return to Waymarker Maren.
+43086	<COLOR=FFE36C0A>[Quest End - Waymarker Maren]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+43087	Reborn Road, The Soul Collector (level 97): defeat 15 Possessed Follower and 15 Possessed Knight for Waymarker Maren.
+43088	<COLOR=FFE36C0A>[Quest Start - Waymarker Maren]<RETURN=1/></COLOR>The hundredth level is close. Remember what it felt like the first time. This time, feel it sooner.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 15 Protector of the Stone Chamber and 15 Possessed Follower, then return to Waymarker Maren.
+43089	Defeat 15 Protector of the Stone Chamber and 15 Possessed Follower in the Heretical Basement Altar and the Accursed Stone Chamber, then return to Waymarker Maren.
+43090	<COLOR=FFE36C0A>[Quest End - Waymarker Maren]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+43091	Reborn Road, The Soul Collector (level 98): defeat 15 Protector of the Stone Chamber and 15 Possessed Follower for Waymarker Maren.
+43092	<COLOR=FFE36C0A>[Quest Start - Waymarker Maren]<RETURN=1/></COLOR>Protectors of a chamber that should never have been opened. Close it for them.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 15 Protector of the Stone Chamber and 15 Demon's Puppet, then return to Waymarker Maren.
+43093	Defeat 15 Protector of the Stone Chamber and 15 Demon's Puppet in the Heretical Basement Altar and the Accursed Stone Chamber, then return to Waymarker Maren.
+43094	<COLOR=FFE36C0A>[Quest End - Waymarker Maren]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+43095	Reborn Road, The Soul Collector (level 99): defeat 15 Protector of the Stone Chamber and 15 Demon's Puppet for Waymarker Maren.
+43096	<COLOR=FFE36C0A>[Quest Start - Waymarker Maren]<RETURN=1/></COLOR>This is the last mark of The Soul Collector. The hundredth level is close. Remember what it felt like the first time. This time, feel it sooner.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 3 Collector of Souls and 3 Spite that Consumes, then return to Waymarker Maren.
+43097	Defeat 3 Collector of Souls and 3 Spite that Consumes in the Heretical Basement Altar and the Accursed Stone Chamber, then return to Waymarker Maren.
+43098	<COLOR=FFE36C0A>[Quest End - Waymarker Maren]<RETURN=1/></COLOR>The Collectors are empty-handed, and the Spite that Consumes has nothing left to consume. Edda keeps the next mark in the Nirvelle Swamp. Mind the crocodiles.
+43099	Reborn Road, The Soul Collector (level 100): defeat 3 Collector of Souls and 3 Spite that Consumes for Waymarker Maren.
+43100	<COLOR=FFE36C0A>[Quest Start - Waymarker Edda]<RETURN=1/></COLOR>Reborn, welcome to the swamp. Between here and the Prison of Lost Souls there is a place that is neither this world nor the next. The Middle Realm, the priests call it. Things leak out of it. You will push them back in.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 16 Materialized Darkness and 16 Obsession that Rots, then return to Waymarker Edda.
+43101	Defeat 16 Materialized Darkness and 16 Obsession that Rots in inside the Accursed Stone Chamber, the Nirvelle Swamp and the Prison of Lost Souls, then return to Waymarker Edda.
+43102	<COLOR=FFE36C0A>[Quest End - Waymarker Edda]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+43103	Reborn Road, The Middle Realm (level 101): defeat 16 Materialized Darkness and 16 Obsession that Rots for Waymarker Edda.
+43104	<COLOR=FFE36C0A>[Quest Start - Waymarker Edda]<RETURN=1/></COLOR>Materialized darkness. It is exactly as unpleasant as it sounds.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 16 Obsession that Rots and 16 Materialized Darkness, then return to Waymarker Edda.
+43105	Defeat 16 Obsession that Rots and 16 Materialized Darkness in inside the Accursed Stone Chamber, the Nirvelle Swamp and the Prison of Lost Souls, then return to Waymarker Edda.
+43106	<COLOR=FFE36C0A>[Quest End - Waymarker Edda]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+43107	Reborn Road, The Middle Realm (level 102): defeat 16 Obsession that Rots and 16 Materialized Darkness for Waymarker Edda.
+43108	<COLOR=FFE36C0A>[Quest Start - Waymarker Edda]<RETURN=1/></COLOR>The ether crocodiles are fat and slow until they are not.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 16 Possessed Destroyer and 16 Obsession that Rots, then return to Waymarker Edda.
+43109	Defeat 16 Possessed Destroyer and 16 Obsession that Rots in inside the Accursed Stone Chamber, the Nirvelle Swamp and the Prison of Lost Souls, then return to Waymarker Edda.
+43110	<COLOR=FFE36C0A>[Quest End - Waymarker Edda]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+43111	Reborn Road, The Middle Realm (level 103): defeat 16 Possessed Destroyer and 16 Obsession that Rots for Waymarker Edda.
+43112	<COLOR=FFE36C0A>[Quest Start - Waymarker Edda]<RETURN=1/></COLOR>The prison guards still patrol cells that have been empty for years. Give them something to do.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 16 Possessed Destroyer and 16 Wicked Gladiator, then return to Waymarker Edda.
+43113	Defeat 16 Possessed Destroyer and 16 Wicked Gladiator in inside the Accursed Stone Chamber, the Nirvelle Swamp and the Prison of Lost Souls, then return to Waymarker Edda.
+43114	<COLOR=FFE36C0A>[Quest End - Waymarker Edda]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+43115	Reborn Road, The Middle Realm (level 104): defeat 16 Possessed Destroyer and 16 Wicked Gladiator for Waymarker Edda.
+43116	<COLOR=FFE36C0A>[Quest Start - Waymarker Edda]<RETURN=1/></COLOR>You are stronger now than most people ever become. Do not stop here.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 16 Swamp Man-Eating Flower and 16 Wicked Gladiator, then return to Waymarker Edda.
+43117	Defeat 16 Swamp Man-Eating Flower and 16 Wicked Gladiator in inside the Accursed Stone Chamber, the Nirvelle Swamp and the Prison of Lost Souls, then return to Waymarker Edda.
+43118	<COLOR=FFE36C0A>[Quest End - Waymarker Edda]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+43119	Reborn Road, The Middle Realm (level 105): defeat 16 Swamp Man-Eating Flower and 16 Wicked Gladiator for Waymarker Edda.
+43120	<COLOR=FFE36C0A>[Quest Start - Waymarker Edda]<RETURN=1/></COLOR>Materialized darkness. It is exactly as unpleasant as it sounds.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 16 Wicked Gladiator and 16 Swamp Man-Eating Flower, then return to Waymarker Edda.
+43121	Defeat 16 Wicked Gladiator and 16 Swamp Man-Eating Flower in inside the Accursed Stone Chamber, the Nirvelle Swamp and the Prison of Lost Souls, then return to Waymarker Edda.
+43122	<COLOR=FFE36C0A>[Quest End - Waymarker Edda]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+43123	Reborn Road, The Middle Realm (level 106): defeat 16 Wicked Gladiator and 16 Swamp Man-Eating Flower for Waymarker Edda.
+43124	<COLOR=FFE36C0A>[Quest Start - Waymarker Edda]<RETURN=1/></COLOR>The ether crocodiles are fat and slow until they are not.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 16 Corrupt Knight and 16 Monster Bird of Magic Barrier, then return to Waymarker Edda.
+43125	Defeat 16 Corrupt Knight and 16 Monster Bird of Magic Barrier in inside the Accursed Stone Chamber, the Nirvelle Swamp and the Prison of Lost Souls, then return to Waymarker Edda.
+43126	<COLOR=FFE36C0A>[Quest End - Waymarker Edda]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+43127	Reborn Road, The Middle Realm (level 107): defeat 16 Corrupt Knight and 16 Monster Bird of Magic Barrier for Waymarker Edda.
+43128	<COLOR=FFE36C0A>[Quest Start - Waymarker Edda]<RETURN=1/></COLOR>The prison guards still patrol cells that have been empty for years. Give them something to do.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 16 Black Ether Crocodile and 16 Pit Scout, then return to Waymarker Edda.
+43129	Defeat 16 Black Ether Crocodile and 16 Pit Scout in inside the Accursed Stone Chamber, the Nirvelle Swamp and the Prison of Lost Souls, then return to Waymarker Edda.
+43130	<COLOR=FFE36C0A>[Quest End - Waymarker Edda]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+43131	Reborn Road, The Middle Realm (level 108): defeat 16 Black Ether Crocodile and 16 Pit Scout for Waymarker Edda.
+43132	<COLOR=FFE36C0A>[Quest Start - Waymarker Edda]<RETURN=1/></COLOR>You are stronger now than most people ever become. Do not stop here.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 16 Zombie Ether Crocodile and 16 Pit Scout, then return to Waymarker Edda.
+43133	Defeat 16 Zombie Ether Crocodile and 16 Pit Scout in inside the Accursed Stone Chamber, the Nirvelle Swamp and the Prison of Lost Souls, then return to Waymarker Edda.
+43134	<COLOR=FFE36C0A>[Quest End - Waymarker Edda]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+43135	Reborn Road, The Middle Realm (level 109): defeat 16 Zombie Ether Crocodile and 16 Pit Scout for Waymarker Edda.
+43136	<COLOR=FFE36C0A>[Quest Start - Waymarker Edda]<RETURN=1/></COLOR>This is the last mark of The Middle Realm. The prison guards still patrol cells that have been empty for years. Give them something to do.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 3 Rite-Master of the Middle Realm and 3 Black Ether Gorilla, then return to Waymarker Edda.
+43137	Defeat 3 Rite-Master of the Middle Realm and 3 Black Ether Gorilla in inside the Accursed Stone Chamber, the Nirvelle Swamp and the Prison of Lost Souls, then return to Waymarker Edda.
+43138	<COLOR=FFE36C0A>[Quest End - Waymarker Edda]<RETURN=1/></COLOR>The Rite-Masters are silent and the gorillas have learned some manners. Kasimir waits in Bronze Moon City, at the foot of Helron's Castle.
+43139	Reborn Road, The Middle Realm (level 110): defeat 3 Rite-Master of the Middle Realm and 3 Black Ether Gorilla for Waymarker Edda.
+43140	<COLOR=FFE36C0A>[Quest Start - Waymarker Kasimir]<RETURN=1/></COLOR>Another Reborn at the gate. The castle has eaten armies, but it has never eaten one of Aldric's. Let us keep it that way. The city outside is overrun, the prison below is restless, and the Lower Level is full of Helron's soldiers. We take all three.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 17 The Depraved and 17 Monster Bird of Magic Barrier, then return to Waymarker Kasimir.
+43141	Defeat 17 The Depraved and 17 Monster Bird of Magic Barrier in Bronze Moon City, the Prison of Lost Souls and the Lower Level of Helron's Castle, then return to Waymarker Kasimir.
+43142	<COLOR=FFE36C0A>[Quest End - Waymarker Kasimir]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+43143	Reborn Road, Helron's Gate (level 111): defeat 17 The Depraved and 17 Monster Bird of Magic Barrier for Waymarker Kasimir.
+43144	<COLOR=FFE36C0A>[Quest Start - Waymarker Kasimir]<RETURN=1/></COLOR>Mutated weredogs. Whatever Helron did to them, it did not make them friendlier.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 17 Mutated Weredog and 17 Dimension Creature, then return to Waymarker Kasimir.
+43145	Defeat 17 Mutated Weredog and 17 Dimension Creature in Bronze Moon City, the Prison of Lost Souls and the Lower Level of Helron's Castle, then return to Waymarker Kasimir.
+43146	<COLOR=FFE36C0A>[Quest End - Waymarker Kasimir]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+43147	Reborn Road, Helron's Gate (level 112): defeat 17 Mutated Weredog and 17 Dimension Creature for Waymarker Kasimir.
+43148	<COLOR=FFE36C0A>[Quest Start - Waymarker Kasimir]<RETURN=1/></COLOR>The dimension creatures fold in and out of sight. Strike when they solidify.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 17 Dimension Creature and 17 Knight of Restraint, then return to Waymarker Kasimir.
+43149	Defeat 17 Dimension Creature and 17 Knight of Restraint in Bronze Moon City, the Prison of Lost Souls and the Lower Level of Helron's Castle, then return to Waymarker Kasimir.
+43150	<COLOR=FFE36C0A>[Quest End - Waymarker Kasimir]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+43151	Reborn Road, Helron's Gate (level 113): defeat 17 Dimension Creature and 17 Knight of Restraint for Waymarker Kasimir.
+43152	<COLOR=FFE36C0A>[Quest Start - Waymarker Kasimir]<RETURN=1/></COLOR>Helron's soldiers fight in pairs. Separate them.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 17 Rotten Guard and 17 Spear-Flame Warrior, then return to Waymarker Kasimir.
+43153	Defeat 17 Rotten Guard and 17 Spear-Flame Warrior in Bronze Moon City, the Prison of Lost Souls and the Lower Level of Helron's Castle, then return to Waymarker Kasimir.
+43154	<COLOR=FFE36C0A>[Quest End - Waymarker Kasimir]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+43155	Reborn Road, Helron's Gate (level 114): defeat 17 Rotten Guard and 17 Spear-Flame Warrior for Waymarker Kasimir.
+43156	<COLOR=FFE36C0A>[Quest Start - Waymarker Kasimir]<RETURN=1/></COLOR>The gate is close. So is the version of you that once stormed it.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 17 Ferocious Monster in the Castle and 17 Knight of Restraint, then return to Waymarker Kasimir.
+43157	Defeat 17 Ferocious Monster in the Castle and 17 Knight of Restraint in Bronze Moon City, the Prison of Lost Souls and the Lower Level of Helron's Castle, then return to Waymarker Kasimir.
+43158	<COLOR=FFE36C0A>[Quest End - Waymarker Kasimir]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+43159	Reborn Road, Helron's Gate (level 115): defeat 17 Ferocious Monster in the Castle and 17 Knight of Restraint for Waymarker Kasimir.
+43160	<COLOR=FFE36C0A>[Quest Start - Waymarker Kasimir]<RETURN=1/></COLOR>Mutated weredogs. Whatever Helron did to them, it did not make them friendlier.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 17 Ferocious Monster in the Castle and 17 Helron Soldier, then return to Waymarker Kasimir.
+43161	Defeat 17 Ferocious Monster in the Castle and 17 Helron Soldier in Bronze Moon City, the Prison of Lost Souls and the Lower Level of Helron's Castle, then return to Waymarker Kasimir.
+43162	<COLOR=FFE36C0A>[Quest End - Waymarker Kasimir]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+43163	Reborn Road, Helron's Gate (level 116): defeat 17 Ferocious Monster in the Castle and 17 Helron Soldier for Waymarker Kasimir.
+43164	<COLOR=FFE36C0A>[Quest Start - Waymarker Kasimir]<RETURN=1/></COLOR>The dimension creatures fold in and out of sight. Strike when they solidify.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 17 Hungry Monster in the Castle and 8 Helron's Dual Sword Soldier, then return to Waymarker Kasimir.
+43165	Defeat 17 Hungry Monster in the Castle and 8 Helron's Dual Sword Soldier in Bronze Moon City, the Prison of Lost Souls and the Lower Level of Helron's Castle, then return to Waymarker Kasimir.
+43166	<COLOR=FFE36C0A>[Quest End - Waymarker Kasimir]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+43167	Reborn Road, Helron's Gate (level 117): defeat 17 Hungry Monster in the Castle and 8 Helron's Dual Sword Soldier for Waymarker Kasimir.
+43168	<COLOR=FFE36C0A>[Quest Start - Waymarker Kasimir]<RETURN=1/></COLOR>Helron's soldiers fight in pairs. Separate them.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 17 Greedy Helron's Dual Sword Soldier and 17 Helron Armored Knight, then return to Waymarker Kasimir.
+43169	Defeat 17 Greedy Helron's Dual Sword Soldier and 17 Helron Armored Knight in Bronze Moon City, the Prison of Lost Souls and the Lower Level of Helron's Castle, then return to Waymarker Kasimir.
+43170	<COLOR=FFE36C0A>[Quest End - Waymarker Kasimir]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+43171	Reborn Road, Helron's Gate (level 118): defeat 17 Greedy Helron's Dual Sword Soldier and 17 Helron Armored Knight for Waymarker Kasimir.
+43172	<COLOR=FFE36C0A>[Quest Start - Waymarker Kasimir]<RETURN=1/></COLOR>The gate is close. So is the version of you that once stormed it.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 17 Cold Blooded Helron Armored Knight and 17 Helron Sorcerer, then return to Waymarker Kasimir.
+43173	Defeat 17 Cold Blooded Helron Armored Knight and 17 Helron Sorcerer in Bronze Moon City, the Prison of Lost Souls and the Lower Level of Helron's Castle, then return to Waymarker Kasimir.
+43174	<COLOR=FFE36C0A>[Quest End - Waymarker Kasimir]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+43175	Reborn Road, Helron's Gate (level 119): defeat 17 Cold Blooded Helron Armored Knight and 17 Helron Sorcerer for Waymarker Kasimir.
+43176	<COLOR=FFE36C0A>[Quest Start - Waymarker Kasimir]<RETURN=1/></COLOR>This is the last mark of Helron's Gate. Helron's soldiers fight in pairs. Separate them.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 1 Galois and 3 Arrogant Helron Sorcerer, then return to Waymarker Kasimir.
+43177	Defeat 1 Galois and 3 Arrogant Helron Sorcerer in Bronze Moon City, the Prison of Lost Souls and the Lower Level of Helron's Castle, then return to Waymarker Kasimir.
+43178	<COLOR=FFE36C0A>[Quest End - Waymarker Kasimir]<RETURN=1/></COLOR>Galois and the Arrogant Sorcerers are down, and the gate is yours. Rosalind holds the mark on the Mid Level, with the Liberation Army.
+43179	Reborn Road, Helron's Gate (level 120): defeat 1 Galois and 3 Arrogant Helron Sorcerer for Waymarker Kasimir.
+43180	<COLOR=FFE36C0A>[Quest Start - Waymarker Rosalind]<RETURN=1/></COLOR>The Liberation Army lets me stand here because I am useful. Be useful too. The castle's upper floors twist back on themselves; the escorts, the giants and the sorcerers have had a long time to settle in. We are going to unsettle them.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 18 Strong Helron Beast and 18 Helron Assault Soldier, then return to Waymarker Rosalind.
+43181	Defeat 18 Strong Helron Beast and 18 Helron Assault Soldier in the upper floors of Helron's Castle, then return to Waymarker Rosalind.
+43182	<COLOR=FFE36C0A>[Quest End - Waymarker Rosalind]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+43183	Reborn Road, The Twisted Castle (level 121): defeat 18 Strong Helron Beast and 18 Helron Assault Soldier for Waymarker Rosalind.
+43184	<COLOR=FFE36C0A>[Quest Start - Waymarker Rosalind]<RETURN=1/></COLOR>Dark giants. Go for the knees.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 18 Lizard Shield Warrior and 18 Dark Security Guard, then return to Waymarker Rosalind.
+43185	Defeat 18 Lizard Shield Warrior and 18 Dark Security Guard in the upper floors of Helron's Castle, then return to Waymarker Rosalind.
+43186	<COLOR=FFE36C0A>[Quest End - Waymarker Rosalind]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+43187	Reborn Road, The Twisted Castle (level 122): defeat 18 Lizard Shield Warrior and 18 Dark Security Guard for Waymarker Rosalind.
+43188	<COLOR=FFE36C0A>[Quest Start - Waymarker Rosalind]<RETURN=1/></COLOR>The study watchers report everything. Make sure there is nothing left to report.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 18 Cunning Watcher of the Study and 18 Altar Spellcaster, then return to Waymarker Rosalind.
+43189	Defeat 18 Cunning Watcher of the Study and 18 Altar Spellcaster in the upper floors of Helron's Castle, then return to Waymarker Rosalind.
+43190	<COLOR=FFE36C0A>[Quest End - Waymarker Rosalind]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+43191	Reborn Road, The Twisted Castle (level 123): defeat 18 Cunning Watcher of the Study and 18 Altar Spellcaster for Waymarker Rosalind.
+43192	<COLOR=FFE36C0A>[Quest Start - Waymarker Rosalind]<RETURN=1/></COLOR>Every floor up is another floor you climbed once already. You know the way.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 18 Beastman Legion Sentry and 18 Helron Guard Soldier, then return to Waymarker Rosalind.
+43193	Defeat 18 Beastman Legion Sentry and 18 Helron Guard Soldier in the upper floors of Helron's Castle, then return to Waymarker Rosalind.
+43194	<COLOR=FFE36C0A>[Quest End - Waymarker Rosalind]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+43195	Reborn Road, The Twisted Castle (level 124): defeat 18 Beastman Legion Sentry and 18 Helron Guard Soldier for Waymarker Rosalind.
+43196	<COLOR=FFE36C0A>[Quest Start - Waymarker Rosalind]<RETURN=1/></COLOR>The escorts guard their captains closely. Peel them away first.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 18 Red Scale Security and 18 Death Dragon Sentry, then return to Waymarker Rosalind.
+43197	Defeat 18 Red Scale Security and 18 Death Dragon Sentry in the upper floors of Helron's Castle, then return to Waymarker Rosalind.
+43198	<COLOR=FFE36C0A>[Quest End - Waymarker Rosalind]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+43199	Reborn Road, The Twisted Castle (level 125): defeat 18 Red Scale Security and 18 Death Dragon Sentry for Waymarker Rosalind.
+43200	<COLOR=FFE36C0A>[Quest Start - Waymarker Rosalind]<RETURN=1/></COLOR>Dark giants. Go for the knees.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 18 Evil Dark Giant and 18 Strong Armored Foot Soldier, then return to Waymarker Rosalind.
+43201	Defeat 18 Evil Dark Giant and 18 Strong Armored Foot Soldier in the upper floors of Helron's Castle, then return to Waymarker Rosalind.
+43202	<COLOR=FFE36C0A>[Quest End - Waymarker Rosalind]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+43203	Reborn Road, The Twisted Castle (level 126): defeat 18 Evil Dark Giant and 18 Strong Armored Foot Soldier for Waymarker Rosalind.
+43204	<COLOR=FFE36C0A>[Quest Start - Waymarker Rosalind]<RETURN=1/></COLOR>The study watchers report everything. Make sure there is nothing left to report.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 9 Helron Evil Sorcerer and 18 Evil Dark Giant, then return to Waymarker Rosalind.
+43205	Defeat 9 Helron Evil Sorcerer and 18 Evil Dark Giant in the upper floors of Helron's Castle, then return to Waymarker Rosalind.
+43206	<COLOR=FFE36C0A>[Quest End - Waymarker Rosalind]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+43207	Reborn Road, The Twisted Castle (level 127): defeat 9 Helron Evil Sorcerer and 18 Evil Dark Giant for Waymarker Rosalind.
+43208	<COLOR=FFE36C0A>[Quest Start - Waymarker Rosalind]<RETURN=1/></COLOR>Every floor up is another floor you climbed once already. You know the way.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 18 Strong Armored Foot Soldier and 18 Evil Dark Giant, then return to Waymarker Rosalind.
+43209	Defeat 18 Strong Armored Foot Soldier and 18 Evil Dark Giant in the upper floors of Helron's Castle, then return to Waymarker Rosalind.
+43210	<COLOR=FFE36C0A>[Quest End - Waymarker Rosalind]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+43211	Reborn Road, The Twisted Castle (level 128): defeat 18 Strong Armored Foot Soldier and 18 Evil Dark Giant for Waymarker Rosalind.
+43212	<COLOR=FFE36C0A>[Quest Start - Waymarker Rosalind]<RETURN=1/></COLOR>The escorts guard their captains closely. Peel them away first.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 9 Helron Evil Sorcerer and 18 Evil Dark Giant, then return to Waymarker Rosalind.
+43213	Defeat 9 Helron Evil Sorcerer and 18 Evil Dark Giant in the upper floors of Helron's Castle, then return to Waymarker Rosalind.
+43214	<COLOR=FFE36C0A>[Quest End - Waymarker Rosalind]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+43215	Reborn Road, The Twisted Castle (level 129): defeat 9 Helron Evil Sorcerer and 18 Evil Dark Giant for Waymarker Rosalind.
+43216	<COLOR=FFE36C0A>[Quest Start - Waymarker Rosalind]<RETURN=1/></COLOR>This is the last mark of The Twisted Castle. Every floor up is another floor you climbed once already. You know the way.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 1 Escort Captain Schultz and 1 Devil Sorcerer Herion, then return to Waymarker Rosalind.
+43217	Defeat 1 Escort Captain Schultz and 1 Devil Sorcerer Herion in the upper floors of Helron's Castle, then return to Waymarker Rosalind.
+43218	<COLOR=FFE36C0A>[Quest End - Waymarker Rosalind]<RETURN=1/></COLOR>Schultz and Herion, both done. The castle is behind you. Jory waits on the Kortoq Coastline; after this place, the sea air will feel like a holiday.
+43219	Reborn Road, The Twisted Castle (level 130): defeat 1 Escort Captain Schultz and 1 Devil Sorcerer Herion for Waymarker Rosalind.
+43220	<COLOR=FFE36C0A>[Quest Start - Waymarker Jory]<RETURN=1/></COLOR>Ha! A Reborn, out here! The expedition said you would come. Coast first, jungle after: crabs, worms, lizard tribes and then the Bloody Fang raiders. Everything here wants to bite. Bite back.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 19 Mutant Hook Worm and 19 Kortoq Coast Hermit Crab, then return to Waymarker Jory.
+43221	Defeat 19 Mutant Hook Worm and 19 Kortoq Coast Hermit Crab in the Kortoq Coastline and the Galenoa Jungle, then return to Waymarker Jory.
+43222	<COLOR=FFE36C0A>[Quest End - Waymarker Jory]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+43223	Reborn Road, Salt and Fang (level 131): defeat 19 Mutant Hook Worm and 19 Kortoq Coast Hermit Crab for Waymarker Jory.
+43224	<COLOR=FFE36C0A>[Quest Start - Waymarker Jory]<RETURN=1/></COLOR>The crayfish pinch harder than you would think. Do not ask me how I know.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 19 Kortoq Coast Crayfish and 19 Bitesaurus, then return to Waymarker Jory.
+43225	Defeat 19 Kortoq Coast Crayfish and 19 Bitesaurus in the Kortoq Coastline and the Galenoa Jungle, then return to Waymarker Jory.
+43226	<COLOR=FFE36C0A>[Quest End - Waymarker Jory]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+43227	Reborn Road, Salt and Fang (level 132): defeat 19 Kortoq Coast Crayfish and 19 Bitesaurus for Waymarker Jory.
+43228	<COLOR=FFE36C0A>[Quest Start - Waymarker Jory]<RETURN=1/></COLOR>The lizard tribes are organised. Hit the warriors before the chasers arrive.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 19 Golden Lizard Tribe Warrior and 19 Jade Beetle Tribe Warrior, then return to Waymarker Jory.
+43229	Defeat 19 Golden Lizard Tribe Warrior and 19 Jade Beetle Tribe Warrior in the Kortoq Coastline and the Galenoa Jungle, then return to Waymarker Jory.
+43230	<COLOR=FFE36C0A>[Quest End - Waymarker Jory]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+43231	Reborn Road, Salt and Fang (level 133): defeat 19 Golden Lizard Tribe Warrior and 19 Jade Beetle Tribe Warrior for Waymarker Jory.
+43232	<COLOR=FFE36C0A>[Quest Start - Waymarker Jory]<RETURN=1/></COLOR>In the jungle the plants fight too. Watch your feet.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 19 Browning Nepenes and 19 Pebble House Suak, then return to Waymarker Jory.
+43233	Defeat 19 Browning Nepenes and 19 Pebble House Suak in the Kortoq Coastline and the Galenoa Jungle, then return to Waymarker Jory.
+43234	<COLOR=FFE36C0A>[Quest End - Waymarker Jory]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+43235	Reborn Road, Salt and Fang (level 134): defeat 19 Browning Nepenes and 19 Pebble House Suak for Waymarker Jory.
+43236	<COLOR=FFE36C0A>[Quest Start - Waymarker Jory]<RETURN=1/></COLOR>The Bloody Fang have scouts everywhere. Let them report how fast you are.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 9 Vicious Bitesaurus and 19 Browning Nepenes, then return to Waymarker Jory.
+43237	Defeat 9 Vicious Bitesaurus and 19 Browning Nepenes in the Kortoq Coastline and the Galenoa Jungle, then return to Waymarker Jory.
+43238	<COLOR=FFE36C0A>[Quest End - Waymarker Jory]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+43239	Reborn Road, Salt and Fang (level 135): defeat 9 Vicious Bitesaurus and 19 Browning Nepenes for Waymarker Jory.
+43240	<COLOR=FFE36C0A>[Quest Start - Waymarker Jory]<RETURN=1/></COLOR>The crayfish pinch harder than you would think. Do not ask me how I know.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 19 Strong Muscul and 19 Mad Rhinosaurus, then return to Waymarker Jory.
+43241	Defeat 19 Strong Muscul and 19 Mad Rhinosaurus in the Kortoq Coastline and the Galenoa Jungle, then return to Waymarker Jory.
+43242	<COLOR=FFE36C0A>[Quest End - Waymarker Jory]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+43243	Reborn Road, Salt and Fang (level 136): defeat 19 Strong Muscul and 19 Mad Rhinosaurus for Waymarker Jory.
+43244	<COLOR=FFE36C0A>[Quest Start - Waymarker Jory]<RETURN=1/></COLOR>The lizard tribes are organised. Hit the warriors before the chasers arrive.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 19 Arboreal Nepenes and 9 Speedy Hook Raptor, then return to Waymarker Jory.
+43245	Defeat 19 Arboreal Nepenes and 9 Speedy Hook Raptor in the Kortoq Coastline and the Galenoa Jungle, then return to Waymarker Jory.
+43246	<COLOR=FFE36C0A>[Quest End - Waymarker Jory]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+43247	Reborn Road, Salt and Fang (level 137): defeat 19 Arboreal Nepenes and 9 Speedy Hook Raptor for Waymarker Jory.
+43248	<COLOR=FFE36C0A>[Quest Start - Waymarker Jory]<RETURN=1/></COLOR>In the jungle the plants fight too. Watch your feet.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 19 Golden Lizard Tribe Guardian and 19 Bloody Fang Manhunter, then return to Waymarker Jory.
+43249	Defeat 19 Golden Lizard Tribe Guardian and 19 Bloody Fang Manhunter in the Kortoq Coastline and the Galenoa Jungle, then return to Waymarker Jory.
+43250	<COLOR=FFE36C0A>[Quest End - Waymarker Jory]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+43251	Reborn Road, Salt and Fang (level 138): defeat 19 Golden Lizard Tribe Guardian and 19 Bloody Fang Manhunter for Waymarker Jory.
+43252	<COLOR=FFE36C0A>[Quest Start - Waymarker Jory]<RETURN=1/></COLOR>The Bloody Fang have scouts everywhere. Let them report how fast you are.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 19 Bloody Nepenes and 19 Golden Lizard Tribe Hunter, then return to Waymarker Jory.
+43253	Defeat 19 Bloody Nepenes and 19 Golden Lizard Tribe Hunter in the Kortoq Coastline and the Galenoa Jungle, then return to Waymarker Jory.
+43254	<COLOR=FFE36C0A>[Quest End - Waymarker Jory]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+43255	Reborn Road, Salt and Fang (level 139): defeat 19 Bloody Nepenes and 19 Golden Lizard Tribe Hunter for Waymarker Jory.
+43256	<COLOR=FFE36C0A>[Quest Start - Waymarker Jory]<RETURN=1/></COLOR>This is the last mark of Salt and Fang. In the jungle the plants fight too. Watch your feet.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 1 Liddell and 1 Bloody Fang Elite Escort, then return to Waymarker Jory.
+43257	Defeat 1 Liddell and 1 Bloody Fang Elite Escort in the Kortoq Coastline and the Galenoa Jungle, then return to Waymarker Jory.
+43258	<COLOR=FFE36C0A>[Quest End - Waymarker Jory]<RETURN=1/></COLOR>Liddell and the Fang's elite escort, gone. Thea holds the next mark at the Noble Scarlet Cave. Bring a torch and a strong stomach for bees.
+43259	Reborn Road, Salt and Fang (level 140): defeat 1 Liddell and 1 Bloody Fang Elite Escort for Waymarker Jory.
+43260	<COLOR=FFE36C0A>[Quest Start - Waymarker Thea]<RETURN=1/></COLOR>Quiet, Reborn, the researchers are working. Thank you. Two places: the Scarlet Cave, where the queen bee rules, and the Land of Eternal Castle, where nothing ever dies of old age. Both have forgotten what a real hunter looks like.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 20 Venomous Fang Hooked Insect and 20 Painful Capipu, then return to Waymarker Thea.
+43261	Defeat 20 Venomous Fang Hooked Insect and 20 Painful Capipu in the Noble Scarlet Cave and the Land of Eternal Castle, then return to Waymarker Thea.
+43262	<COLOR=FFE36C0A>[Quest End - Waymarker Thea]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+43263	Reborn Road, Scarlet and Eternal (level 141): defeat 20 Venomous Fang Hooked Insect and 20 Painful Capipu for Waymarker Thea.
+43264	<COLOR=FFE36C0A>[Quest Start - Waymarker Thea]<RETURN=1/></COLOR>Scarlet bats in the dark, echidnas in the rock. The cave is never empty.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 20 Venomous Fang Hooked Insect and 20 Earth Echidna, then return to Waymarker Thea.
+43265	Defeat 20 Venomous Fang Hooked Insect and 20 Earth Echidna in the Noble Scarlet Cave and the Land of Eternal Castle, then return to Waymarker Thea.
+43266	<COLOR=FFE36C0A>[Quest End - Waymarker Thea]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+43267	Reborn Road, Scarlet and Eternal (level 142): defeat 20 Venomous Fang Hooked Insect and 20 Earth Echidna for Waymarker Thea.
+43268	<COLOR=FFE36C0A>[Quest Start - Waymarker Thea]<RETURN=1/></COLOR>Nothing in the Eternal lands grows old. Everything there can still be cut down.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 20 Pillar Uak and 20 Earth Echidna, then return to Waymarker Thea.
+43269	Defeat 20 Pillar Uak and 20 Earth Echidna in the Noble Scarlet Cave and the Land of Eternal Castle, then return to Waymarker Thea.
+43270	<COLOR=FFE36C0A>[Quest End - Waymarker Thea]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+43271	Reborn Road, Scarlet and Eternal (level 143): defeat 20 Pillar Uak and 20 Earth Echidna for Waymarker Thea.
+43272	<COLOR=FFE36C0A>[Quest Start - Waymarker Thea]<RETURN=1/></COLOR>The Red Beak hunters are as good as they think they are. Be better.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 20 Red Queen Bee Hunter and 20 Red Queen Bee Worker, then return to Waymarker Thea.
+43273	Defeat 20 Red Queen Bee Hunter and 20 Red Queen Bee Worker in the Noble Scarlet Cave and the Land of Eternal Castle, then return to Waymarker Thea.
+43274	<COLOR=FFE36C0A>[Quest End - Waymarker Thea]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+43275	Reborn Road, Scarlet and Eternal (level 144): defeat 20 Red Queen Bee Hunter and 20 Red Queen Bee Worker for Waymarker Thea.
+43276	<COLOR=FFE36C0A>[Quest Start - Waymarker Thea]<RETURN=1/></COLOR>You are nearly where you stood before. Nearly. Keep going.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 20 Thorn Climer and 20 Giant Wasp, then return to Waymarker Thea.
+43277	Defeat 20 Thorn Climer and 20 Giant Wasp in the Noble Scarlet Cave and the Land of Eternal Castle, then return to Waymarker Thea.
+43278	<COLOR=FFE36C0A>[Quest End - Waymarker Thea]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+43279	Reborn Road, Scarlet and Eternal (level 145): defeat 20 Thorn Climer and 20 Giant Wasp for Waymarker Thea.
+43280	<COLOR=FFE36C0A>[Quest Start - Waymarker Thea]<RETURN=1/></COLOR>Scarlet bats in the dark, echidnas in the rock. The cave is never empty.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 20 Eternal Muscul and 20 Eternal Raptor, then return to Waymarker Thea.
+43281	Defeat 20 Eternal Muscul and 20 Eternal Raptor in the Noble Scarlet Cave and the Land of Eternal Castle, then return to Waymarker Thea.
+43282	<COLOR=FFE36C0A>[Quest End - Waymarker Thea]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+43283	Reborn Road, Scarlet and Eternal (level 146): defeat 20 Eternal Muscul and 20 Eternal Raptor for Waymarker Thea.
+43284	<COLOR=FFE36C0A>[Quest Start - Waymarker Thea]<RETURN=1/></COLOR>Nothing in the Eternal lands grows old. Everything there can still be cut down.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 20 Virulent Wasp and 20 Eternal Echidna, then return to Waymarker Thea.
+43285	Defeat 20 Virulent Wasp and 20 Eternal Echidna in the Noble Scarlet Cave and the Land of Eternal Castle, then return to Waymarker Thea.
+43286	<COLOR=FFE36C0A>[Quest End - Waymarker Thea]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+43287	Reborn Road, Scarlet and Eternal (level 147): defeat 20 Virulent Wasp and 20 Eternal Echidna for Waymarker Thea.
+43288	<COLOR=FFE36C0A>[Quest Start - Waymarker Thea]<RETURN=1/></COLOR>The Red Beak hunters are as good as they think they are. Be better.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 20 Forest Watchman and 20 Red Beak Scout, then return to Waymarker Thea.
+43289	Defeat 20 Forest Watchman and 20 Red Beak Scout in the Noble Scarlet Cave and the Land of Eternal Castle, then return to Waymarker Thea.
+43290	<COLOR=FFE36C0A>[Quest End - Waymarker Thea]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+43291	Reborn Road, Scarlet and Eternal (level 148): defeat 20 Forest Watchman and 20 Red Beak Scout for Waymarker Thea.
+43292	<COLOR=FFE36C0A>[Quest Start - Waymarker Thea]<RETURN=1/></COLOR>You are nearly where you stood before. Nearly. Keep going.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 20 Red Beak Hunter and 20 Red Beak Scout, then return to Waymarker Thea.
+43293	Defeat 20 Red Beak Hunter and 20 Red Beak Scout in the Noble Scarlet Cave and the Land of Eternal Castle, then return to Waymarker Thea.
+43294	<COLOR=FFE36C0A>[Quest End - Waymarker Thea]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+43295	Reborn Road, Scarlet and Eternal (level 149): defeat 20 Red Beak Hunter and 20 Red Beak Scout for Waymarker Thea.
+43296	<COLOR=FFE36C0A>[Quest Start - Waymarker Thea]<RETURN=1/></COLOR>This is the last mark of Scarlet and Eternal. The Red Beak hunters are as good as they think they are. Be better.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 1 Red Beak Kuzan and 1 Queen Beenabee, then return to Waymarker Thea.
+43297	Defeat 1 Red Beak Kuzan and 1 Queen Beenabee in the Noble Scarlet Cave and the Land of Eternal Castle, then return to Waymarker Thea.
+43298	<COLOR=FFE36C0A>[Quest End - Waymarker Thea]<RETURN=1/></COLOR>The Queen and Kuzan, both fallen. Anselm keeps the mark in Astorea Canyon, past the old excavation.
+43299	Reborn Road, Scarlet and Eternal (level 150): defeat 1 Red Beak Kuzan and 1 Queen Beenabee for Waymarker Thea.
+43300	<COLOR=FFE36C0A>[Quest Start - Waymarker Anselm]<RETURN=1/></COLOR>Reborn. You have come far enough that the road gets lonely. Few walk it this far twice. Canyon, ancient ruins, the old temple at Esmara: each holds guardians that outlived their makers. They have not met someone who already beat them once.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 21 Old Scoparius and 21 Spotted Muscool, then return to Waymarker Anselm.
+43301	Defeat 21 Old Scoparius and 21 Spotted Muscool in Astorea Canyon, the Resting Place of the Ancients and Old Esmara, then return to Waymarker Anselm.
+43302	<COLOR=FFE36C0A>[Quest End - Waymarker Anselm]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+43303	Reborn Road, The Canyon of Ruin (level 151): defeat 21 Old Scoparius and 21 Spotted Muscool for Waymarker Anselm.
+43304	<COLOR=FFE36C0A>[Quest Start - Waymarker Anselm]<RETURN=1/></COLOR>The crystals of ruin shatter loudly. Use the noise.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 21 Keen Wasp and 21 Keen-Eared Stone-Eater, then return to Waymarker Anselm.
+43305	Defeat 21 Keen Wasp and 21 Keen-Eared Stone-Eater in Astorea Canyon, the Resting Place of the Ancients and Old Esmara, then return to Waymarker Anselm.
+43306	<COLOR=FFE36C0A>[Quest End - Waymarker Anselm]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+43307	Reborn Road, The Canyon of Ruin (level 152): defeat 21 Keen Wasp and 21 Keen-Eared Stone-Eater for Waymarker Anselm.
+43308	<COLOR=FFE36C0A>[Quest Start - Waymarker Anselm]<RETURN=1/></COLOR>In the Resting Place the scorpions are the least of your worries.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 21 101st Supply Corps Valkyrie Squadmate and 21 101st Supply Corps Berserker Squadmate, then return to Waymarker Anselm.
+43309	Defeat 21 101st Supply Corps Valkyrie Squadmate and 21 101st Supply Corps Berserker Squadmate in Astorea Canyon, the Resting Place of the Ancients and Old Esmara, then return to Waymarker Anselm.
+43310	<COLOR=FFE36C0A>[Quest End - Waymarker Anselm]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+43311	Reborn Road, The Canyon of Ruin (level 153): defeat 21 101st Supply Corps Valkyrie Squadmate and 21 101st Supply Corps Berserker Squadmate for Waymarker Anselm.
+43312	<COLOR=FFE36C0A>[Quest Start - Waymarker Anselm]<RETURN=1/></COLOR>The squads at Esmara are hungry, tired and still dangerous. So were you, once.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 21 Small Capipu and 21 Aged Turtle Monster, then return to Waymarker Anselm.
+43313	Defeat 21 Small Capipu and 21 Aged Turtle Monster in Astorea Canyon, the Resting Place of the Ancients and Old Esmara, then return to Waymarker Anselm.
+43314	<COLOR=FFE36C0A>[Quest End - Waymarker Anselm]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+43315	Reborn Road, The Canyon of Ruin (level 154): defeat 21 Small Capipu and 21 Aged Turtle Monster for Waymarker Anselm.
+43316	<COLOR=FFE36C0A>[Quest Start - Waymarker Anselm]<RETURN=1/></COLOR>Your old strength is almost all back. What you do with the rest is up to you.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 21 Cold Crystal and 21 Bigfoot Yeti, then return to Waymarker Anselm.
+43317	Defeat 21 Cold Crystal and 21 Bigfoot Yeti in Astorea Canyon, the Resting Place of the Ancients and Old Esmara, then return to Waymarker Anselm.
+43318	<COLOR=FFE36C0A>[Quest End - Waymarker Anselm]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+43319	Reborn Road, The Canyon of Ruin (level 155): defeat 21 Cold Crystal and 21 Bigfoot Yeti for Waymarker Anselm.
+43320	<COLOR=FFE36C0A>[Quest Start - Waymarker Anselm]<RETURN=1/></COLOR>The crystals of ruin shatter loudly. Use the noise.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 21 Long neck Icekel and 21 Temple Monster Bird, then return to Waymarker Anselm.
+43321	Defeat 21 Long neck Icekel and 21 Temple Monster Bird in Astorea Canyon, the Resting Place of the Ancients and Old Esmara, then return to Waymarker Anselm.
+43322	<COLOR=FFE36C0A>[Quest End - Waymarker Anselm]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+43323	Reborn Road, The Canyon of Ruin (level 156): defeat 21 Long neck Icekel and 21 Temple Monster Bird for Waymarker Anselm.
+43324	<COLOR=FFE36C0A>[Quest Start - Waymarker Anselm]<RETURN=1/></COLOR>In the Resting Place the scorpions are the least of your worries.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 21 Weary ValkyrieSquad and 21 Polluted Magic Seal Helminth, then return to Waymarker Anselm.
+43325	Defeat 21 Weary ValkyrieSquad and 21 Polluted Magic Seal Helminth in Astorea Canyon, the Resting Place of the Ancients and Old Esmara, then return to Waymarker Anselm.
+43326	<COLOR=FFE36C0A>[Quest End - Waymarker Anselm]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+43327	Reborn Road, The Canyon of Ruin (level 157): defeat 21 Weary ValkyrieSquad and 21 Polluted Magic Seal Helminth for Waymarker Anselm.
+43328	<COLOR=FFE36C0A>[Quest Start - Waymarker Anselm]<RETURN=1/></COLOR>The squads at Esmara are hungry, tired and still dangerous. So were you, once.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 21 Jade Beetle Slave and 21 Stray Forest Guardian, then return to Waymarker Anselm.
+43329	Defeat 21 Jade Beetle Slave and 21 Stray Forest Guardian in Astorea Canyon, the Resting Place of the Ancients and Old Esmara, then return to Waymarker Anselm.
+43330	<COLOR=FFE36C0A>[Quest End - Waymarker Anselm]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+43331	Reborn Road, The Canyon of Ruin (level 158): defeat 21 Jade Beetle Slave and 21 Stray Forest Guardian for Waymarker Anselm.
+43332	<COLOR=FFE36C0A>[Quest Start - Waymarker Anselm]<RETURN=1/></COLOR>Your old strength is almost all back. What you do with the rest is up to you.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 21 Broken Guardian and 21 Faint Magic Seal Spirit, then return to Waymarker Anselm.
+43333	Defeat 21 Broken Guardian and 21 Faint Magic Seal Spirit in Astorea Canyon, the Resting Place of the Ancients and Old Esmara, then return to Waymarker Anselm.
+43334	<COLOR=FFE36C0A>[Quest End - Waymarker Anselm]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+43335	Reborn Road, The Canyon of Ruin (level 159): defeat 21 Broken Guardian and 21 Faint Magic Seal Spirit for Waymarker Anselm.
+43336	<COLOR=FFE36C0A>[Quest Start - Waymarker Anselm]<RETURN=1/></COLOR>This is the last mark of The Canyon of Ruin. The squads at Esmara are hungry, tired and still dangerous. So were you, once.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 1 Iron Guardian and 1 Daemonic Woobo, then return to Waymarker Anselm.
+43337	Defeat 1 Iron Guardian and 1 Daemonic Woobo in Astorea Canyon, the Resting Place of the Ancients and Old Esmara, then return to Waymarker Anselm.
+43338	<COLOR=FFE36C0A>[Quest End - Waymarker Anselm]<RETURN=1/></COLOR>The Iron Guardian and Woobo are dust. Nadia waits on the Hills of the Sky Path. It gets cold up there.
+43339	Reborn Road, The Canyon of Ruin (level 160): defeat 1 Iron Guardian and 1 Daemonic Woobo for Waymarker Anselm.
+43340	<COLOR=FFE36C0A>[Quest Start - Waymarker Nadia]<RETURN=1/></COLOR>You made it up the hill. Most do not, not twice. The Sky Path runs along the roof of the world, and the Ether Mist Ridge below it is thick with things that feed on ether. You have a lot of it in you now. They will notice.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 22 Long-tailed Highland Eagle and 22 Highland Wolf Spider, then return to Waymarker Nadia.
+43341	Defeat 22 Long-tailed Highland Eagle and 22 Highland Wolf Spider in the Hills of the Sky Path and the Ether Mist Ridge, then return to Waymarker Nadia.
+43342	<COLOR=FFE36C0A>[Quest End - Waymarker Nadia]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+43343	Reborn Road, The Sky Path (level 161): defeat 22 Long-tailed Highland Eagle and 22 Highland Wolf Spider for Waymarker Nadia.
+43344	<COLOR=FFE36C0A>[Quest Start - Waymarker Nadia]<RETURN=1/></COLOR>The eagles nest on the cliffs. They dive at anything that moves. Keep moving anyway.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 22 Long-tailed Highland Eagle and 22 Highland Wolf Spider, then return to Waymarker Nadia.
+43345	Defeat 22 Long-tailed Highland Eagle and 22 Highland Wolf Spider in the Hills of the Sky Path and the Ether Mist Ridge, then return to Waymarker Nadia.
+43346	<COLOR=FFE36C0A>[Quest End - Waymarker Nadia]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+43347	Reborn Road, The Sky Path (level 162): defeat 22 Long-tailed Highland Eagle and 22 Highland Wolf Spider for Waymarker Nadia.
+43348	<COLOR=FFE36C0A>[Quest Start - Waymarker Nadia]<RETURN=1/></COLOR>The squads up here are tired of the cold. They are not tired of fighting.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 22 Long-tailed Highland Eagle and 22 Highland Wolf Spider, then return to Waymarker Nadia.
+43349	Defeat 22 Long-tailed Highland Eagle and 22 Highland Wolf Spider in the Hills of the Sky Path and the Ether Mist Ridge, then return to Waymarker Nadia.
+43350	<COLOR=FFE36C0A>[Quest End - Waymarker Nadia]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+43351	Reborn Road, The Sky Path (level 163): defeat 22 Long-tailed Highland Eagle and 22 Highland Wolf Spider for Waymarker Nadia.
+43352	<COLOR=FFE36C0A>[Quest Start - Waymarker Nadia]<RETURN=1/></COLOR>Bayaba warriors in the mist. You will hear them before you see them.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 22 Fog Hill Swamp Crocodile and 22 Cave Armor Spider, then return to Waymarker Nadia.
+43353	Defeat 22 Fog Hill Swamp Crocodile and 22 Cave Armor Spider in the Hills of the Sky Path and the Ether Mist Ridge, then return to Waymarker Nadia.
+43354	<COLOR=FFE36C0A>[Quest End - Waymarker Nadia]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+43355	Reborn Road, The Sky Path (level 164): defeat 22 Fog Hill Swamp Crocodile and 22 Cave Armor Spider for Waymarker Nadia.
+43356	<COLOR=FFE36C0A>[Quest Start - Waymarker Nadia]<RETURN=1/></COLOR>Ten more years to the top. You can almost see it from here.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 22 Bayaba Tribe Debilitating Warrior and 22 Fog Hill Thorn Tentacles, then return to Waymarker Nadia.
+43357	Defeat 22 Bayaba Tribe Debilitating Warrior and 22 Fog Hill Thorn Tentacles in the Hills of the Sky Path and the Ether Mist Ridge, then return to Waymarker Nadia.
+43358	<COLOR=FFE36C0A>[Quest End - Waymarker Nadia]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+43359	Reborn Road, The Sky Path (level 165): defeat 22 Bayaba Tribe Debilitating Warrior and 22 Fog Hill Thorn Tentacles for Waymarker Nadia.
+43360	<COLOR=FFE36C0A>[Quest Start - Waymarker Nadia]<RETURN=1/></COLOR>The eagles nest on the cliffs. They dive at anything that moves. Keep moving anyway.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 22 Berserk Squad tired of the cold and 22 Elementalist Squad tired of the cold, then return to Waymarker Nadia.
+43361	Defeat 22 Berserk Squad tired of the cold and 22 Elementalist Squad tired of the cold in the Hills of the Sky Path and the Ether Mist Ridge, then return to Waymarker Nadia.
+43362	<COLOR=FFE36C0A>[Quest End - Waymarker Nadia]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+43363	Reborn Road, The Sky Path (level 166): defeat 22 Berserk Squad tired of the cold and 22 Elementalist Squad tired of the cold for Waymarker Nadia.
+43364	<COLOR=FFE36C0A>[Quest Start - Waymarker Nadia]<RETURN=1/></COLOR>The squads up here are tired of the cold. They are not tired of fighting.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 22 Ether Extract Monitors and 22 Poison-Bill Hornbills Hunter, then return to Waymarker Nadia.
+43365	Defeat 22 Ether Extract Monitors and 22 Poison-Bill Hornbills Hunter in the Hills of the Sky Path and the Ether Mist Ridge, then return to Waymarker Nadia.
+43366	<COLOR=FFE36C0A>[Quest End - Waymarker Nadia]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+43367	Reborn Road, The Sky Path (level 167): defeat 22 Ether Extract Monitors and 22 Poison-Bill Hornbills Hunter for Waymarker Nadia.
+43368	<COLOR=FFE36C0A>[Quest Start - Waymarker Nadia]<RETURN=1/></COLOR>Bayaba warriors in the mist. You will hear them before you see them.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 22 Wandering Perform Aents and 22 Fog Hill Bine, then return to Waymarker Nadia.
+43369	Defeat 22 Wandering Perform Aents and 22 Fog Hill Bine in the Hills of the Sky Path and the Ether Mist Ridge, then return to Waymarker Nadia.
+43370	<COLOR=FFE36C0A>[Quest End - Waymarker Nadia]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+43371	Reborn Road, The Sky Path (level 168): defeat 22 Wandering Perform Aents and 22 Fog Hill Bine for Waymarker Nadia.
+43372	<COLOR=FFE36C0A>[Quest Start - Waymarker Nadia]<RETURN=1/></COLOR>Ten more years to the top. You can almost see it from here.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 22 Wandering Perform Aents and 22 Ether Extract Monitors, then return to Waymarker Nadia.
+43373	Defeat 22 Wandering Perform Aents and 22 Ether Extract Monitors in the Hills of the Sky Path and the Ether Mist Ridge, then return to Waymarker Nadia.
+43374	<COLOR=FFE36C0A>[Quest End - Waymarker Nadia]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+43375	Reborn Road, The Sky Path (level 169): defeat 22 Wandering Perform Aents and 22 Ether Extract Monitors for Waymarker Nadia.
+43376	<COLOR=FFE36C0A>[Quest Start - Waymarker Nadia]<RETURN=1/></COLOR>This is the last mark of The Sky Path. Bayaba warriors in the mist. You will hear them before you see them.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 2 Ether Research Foreman and 1 Rock Fist GolfKeane, then return to Waymarker Nadia.
+43377	Defeat 2 Ether Research Foreman and 1 Rock Fist GolfKeane in the Hills of the Sky Path and the Ether Mist Ridge, then return to Waymarker Nadia.
+43378	<COLOR=FFE36C0A>[Quest End - Waymarker Nadia]<RETURN=1/></COLOR>GolfKeane, put down for good. Evander waits at the Gate of Heaven. This is the last stretch, Reborn.
+43379	Reborn Road, The Sky Path (level 170): defeat 2 Ether Research Foreman and 1 Rock Fist GolfKeane for Waymarker Nadia.
+43380	<COLOR=FFE36C0A>[Quest Start - Waymarker Evander]<RETURN=1/></COLOR>The last mark. I have waited here a long time for someone to walk the whole road twice. Beyond the gate the ice spirits and the delegation's fanatics guard the way, and the Drifting Giant Machine still circles overhead. Finish this, and go back to Aldric. He will want to see your face.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 23 Dulled Polar Spider and 23 Lower Demons, then return to Waymarker Evander.
+43381	Defeat 23 Dulled Polar Spider and 23 Lower Demons in the Gate of Heaven, then return to Waymarker Evander.
+43382	<COLOR=FFE36C0A>[Quest End - Waymarker Evander]<RETURN=1/></COLOR>You are getting your edge back. I can see it.
+43383	Reborn Road, The Gate of Heaven (level 171): defeat 23 Dulled Polar Spider and 23 Lower Demons for Waymarker Evander.
+43384	<COLOR=FFE36C0A>[Quest Start - Waymarker Evander]<RETURN=1/></COLOR>Ice spores burst when they die. Stand back.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 23 Lower Demons and 23 Gate of Heaven Ice Spirits, then return to Waymarker Evander.
+43385	Defeat 23 Lower Demons and 23 Gate of Heaven Ice Spirits in the Gate of Heaven, then return to Waymarker Evander.
+43386	<COLOR=FFE36C0A>[Quest End - Waymarker Evander]<RETURN=1/></COLOR>Good. Your body remembers a little more each time.
+43387	Reborn Road, The Gate of Heaven (level 172): defeat 23 Lower Demons and 23 Gate of Heaven Ice Spirits for Waymarker Evander.
+43388	<COLOR=FFE36C0A>[Quest Start - Waymarker Evander]<RETURN=1/></COLOR>The delegation investigators ask too many questions. Give them one answer.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 23 Gate of Heaven Ice Spirits and 23 Heaven Delegation Investigator, then return to Waymarker Evander.
+43389	Defeat 23 Gate of Heaven Ice Spirits and 23 Heaven Delegation Investigator in the Gate of Heaven, then return to Waymarker Evander.
+43390	<COLOR=FFE36C0A>[Quest End - Waymarker Evander]<RETURN=1/></COLOR>That will do. Rest a moment, then we go again.
+43391	Reborn Road, The Gate of Heaven (level 173): defeat 23 Gate of Heaven Ice Spirits and 23 Heaven Delegation Investigator for Waymarker Evander.
+43392	<COLOR=FFE36C0A>[Quest Start - Waymarker Evander]<RETURN=1/></COLOR>Frost Claws and wraiths. Even here at the end, the road tests you.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 23 Heaven Delegation Investigator and 23 Frost Claw Snowman, then return to Waymarker Evander.
+43393	Defeat 23 Heaven Delegation Investigator and 23 Frost Claw Snowman in the Gate of Heaven, then return to Waymarker Evander.
+43394	<COLOR=FFE36C0A>[Quest End - Waymarker Evander]<RETURN=1/></COLOR>Faster than last time. Keep that pace.
+43395	Reborn Road, The Gate of Heaven (level 174): defeat 23 Heaven Delegation Investigator and 23 Frost Claw Snowman for Waymarker Evander.
+43396	<COLOR=FFE36C0A>[Quest Start - Waymarker Evander]<RETURN=1/></COLOR>Almost there. Do not get careless on the last step.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 23 Wraith Imbued Excavation Member and 23 Frost Claw Snowman, then return to Waymarker Evander.
+43397	Defeat 23 Wraith Imbued Excavation Member and 23 Frost Claw Snowman in the Gate of Heaven, then return to Waymarker Evander.
+43398	<COLOR=FFE36C0A>[Quest End - Waymarker Evander]<RETURN=1/></COLOR>Clean work, Reborn. The road goes on.
+43399	Reborn Road, The Gate of Heaven (level 175): defeat 23 Wraith Imbued Excavation Member and 23 Frost Claw Snowman for Waymarker Evander.
+43400	<COLOR=FFE36C0A>[Quest Start - Waymarker Evander]<RETURN=1/></COLOR>One last fight. The giants that drift above the Gate have outlasted every army sent against them. They have not met you twice.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 1 Drifting Ice Giants and 1 Drifting P4 Giant Machine, then return to Aldric the Twice-Born in Etherain.
+43401	Defeat 1 Drifting Ice Giants and 1 Drifting P4 Giant Machine in the Gate of Heaven, then return to Aldric the Twice-Born in Etherain.
+43402	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>You walked it all again. Every mark, every fight, every level. I knew you would. Rest, Reborn. When you are ready, the road will be waiting.
+43403	Reborn Road, The Gate of Heaven (level 176): defeat 1 Drifting Ice Giants and 1 Drifting P4 Giant Machine for Waymarker Evander.

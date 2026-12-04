@@ -35118,6 +35118,200 @@ start
 408338	Synthesize All is not available right now.
 408339	Synthesize All stopped early because your inventory is full.
 408340	Each compose rolls and pays its normal fee (Zard composes have no Heim fee).
+408400	Reborn Road I: First Breath
+408420	First Breath 1: Black Forest Sentry
+408421	First Breath 2: Beastman Sentry
+408422	First Breath 3: Beastman Scout
+408423	First Breath 4: Beastman Soldier
+408424	First Breath 5: Thick Sands Sentry
+408425	First Breath 6: Greenhill Sentry
+408426	First Breath 7: Blue Rivulet Sentry
+408427	First Breath 8: Narrow Valley Sentry
+408428	First Breath 9: Narrow Valley Sentry
+408429	First Breath 10: Orladu and Narrow Valley Scout Captain
+408401	Reborn Road II: The Broken Wall
+408430	The Broken Wall 1: Zombie Raider
+408431	The Broken Wall 2: Zombie Raider
+408432	The Broken Wall 3: Gray Cliff Sentry
+408433	The Broken Wall 4: Criminal Wanderer
+408434	The Broken Wall 5: Skeleton Foot Soldier
+408435	The Broken Wall 6: Skeleton Foot Soldier
+408436	The Broken Wall 7: Dark Skeleton Foot Soldier
+408437	The Broken Wall 8: Dark Waterway Archer
+408438	The Broken Wall 9: Dark Skeleton Foot Soldier
+408439	The Broken Wall 10: Black Cave Patrol Captain and Carfu Monty
+408402	Reborn Road III: White Silence
+408440	White Silence 1: Rookie Sentry
+408441	White Silence 2: Beastman Cavalry
+408442	White Silence 3: Ice Rock Knight
+408443	White Silence 4: Ice Rock Tracker
+408444	White Silence 5: Dragon of Snowy Plains
+408445	White Silence 6: Dragon of Snowy Plains
+408446	White Silence 7: Heavy Archer
+408447	White Silence 8: White Mage
+408448	White Silence 9: White Mage
+408449	White Silence 10: Lost Spirit of Gus and Kaornish
+408403	Reborn Road IV: Embers Below
+408450	Embers Below 1: Flame Cerberus
+408451	Embers Below 2: Flame Cerberus
+408452	Embers Below 3: Gray Earth Cavalryman
+408453	Embers Below 4: Volcano Beastman
+408454	Embers Below 5: Cave of Death Cavalryman
+408455	Embers Below 6: Cave of Death Cavalryman
+408456	Embers Below 7: Cave of Death Cavalryman
+408457	Embers Below 8: Red Flame Beastman
+408458	Embers Below 9: Red Flame Beastman
+408459	Embers Below 10: Hugo the Examiner and Lacunase the Heartless
+408404	Reborn Road V: The Pale Gate
+408460	The Pale Gate 1: East Wall Sentry
+408461	The Pale Gate 2: East Wall Sentry
+408462	The Pale Gate 3: Crystal Lake Sentry
+408463	The Pale Gate 4: South-West Post Sentry
+408464	The Pale Gate 5: Lumberjack Ghost
+408465	The Pale Gate 6: Frozen Lake Monster
+408466	The Pale Gate 7: Frozen Lake Monster
+408467	The Pale Gate 8: Pale Castle Gate Sentry
+408468	The Pale Gate 9: Pale Castle Gate Sentry
+408469	The Pale Gate 10: Carl and Castle Gate Guard Captain Jacob
+408405	Reborn Road VI: Iceblade
+408470	Iceblade 1: Castle Gate Soldier
+408471	Iceblade 2: Wandering Enginery Soldier
+408472	Iceblade 3: Berthold Knights Soldier
+408473	Iceblade 4: Berthold Knights Soldier
+408474	Iceblade 5: Frozen Lake Sentry
+408475	Iceblade 6: Frozen Waterfall Sentry
+408476	Iceblade 7: Crystal Tunnel Sentry
+408477	Iceblade 8: Sentry of the Eastern Ruins
+408478	Iceblade 9: Sentry of the Eastern Ruins
+408479	Iceblade 10: Vice-Captain Bruno and Rumelo the Crazy
+408406	Reborn Road VII: The Proving Years
+408480	The Proving Years 1: Proving Ground
+408481	The Proving Years 2: Proving Ground
+408482	The Proving Years 3: Proving Ground
+408483	The Proving Years 4: Proving Ground
+408484	The Proving Years 5: Proving Ground
+408485	The Proving Years 6: Proving Ground
+408486	The Proving Years 7: Proving Ground
+408487	The Proving Years 8: Proving Ground
+408488	The Proving Years 9: Proving Ground
+408489	The Proving Years 10: Ghost of Altheim
+408407	Reborn Road VIII: Ash and Abyss
+408490	Ash and Abyss 1: Proving Ground
+408491	Ash and Abyss 2: Proving Ground
+408492	Ash and Abyss 3: Proving Ground
+408493	Ash and Abyss 4: Drake Youngling
+408494	Ash and Abyss 5: Guardian Warrior of the Drake Knights
+408495	Ash and Abyss 6: Drake Youngling
+408496	Ash and Abyss 7: Proving Ground
+408497	Ash and Abyss 8: Proving Ground
+408498	Ash and Abyss 9: Suraky
+408499	Ash and Abyss 10: Drake Brood Mother and Death Dragon Volcano Knight
+408408	Reborn Road IX: Graves of Aiolt
+408500	Graves of Aiolt 1: Corrupt Soldier
+408501	Graves of Aiolt 2: Cursed Archer
+408502	Graves of Aiolt 3: Dark Knight
+408503	Graves of Aiolt 4: Undying Zombie
+408504	Graves of Aiolt 5: Undying Zombie
+408505	Graves of Aiolt 6: Cursed Archer
+408506	Graves of Aiolt 7: Corrupt Warrior
+408507	Graves of Aiolt 8: Corrupt Warrior
+408508	Graves of Aiolt 9: The Forsaken
+408509	Graves of Aiolt 10: Dark Bishop and Dark Door Guard
+408409	Reborn Road X: The Soul Collector
+408510	The Soul Collector 1: The Forsaken
+408511	The Soul Collector 2: Contaminated Plant
+408512	The Soul Collector 3: Returned Warrior
+408513	The Soul Collector 4: Returned Warrior
+408514	The Soul Collector 5: Possessed Knight
+408515	The Soul Collector 6: Possessed Knight
+408516	The Soul Collector 7: Possessed Follower
+408517	The Soul Collector 8: Protector of the Stone Chamber
+408518	The Soul Collector 9: Protector of the Stone Chamber
+408519	The Soul Collector 10: Collector of Souls and Spite that Consumes
+408410	Reborn Road XI: The Middle Realm
+408520	The Middle Realm 1: Materialized Darkness
+408521	The Middle Realm 2: Obsession that Rots
+408522	The Middle Realm 3: Possessed Destroyer
+408523	The Middle Realm 4: Possessed Destroyer
+408524	The Middle Realm 5: Swamp Man-Eating Flower
+408525	The Middle Realm 6: Wicked Gladiator
+408526	The Middle Realm 7: Corrupt Knight
+408527	The Middle Realm 8: Black Ether Crocodile
+408528	The Middle Realm 9: Zombie Ether Crocodile
+408529	The Middle Realm 10: Rite-Master of the Middle Realm and Black Ether Gorilla
+408411	Reborn Road XII: Helron's Gate
+408530	Helron's Gate 1: The Depraved
+408531	Helron's Gate 2: Mutated Weredog
+408532	Helron's Gate 3: Dimension Creature
+408533	Helron's Gate 4: Rotten Guard
+408534	Helron's Gate 5: Ferocious Monster in the Castle
+408535	Helron's Gate 6: Ferocious Monster in the Castle
+408536	Helron's Gate 7: Hungry Monster in the Castle
+408537	Helron's Gate 8: Greedy Helron's Dual Sword Soldier
+408538	Helron's Gate 9: Cold Blooded Helron Armored Knight
+408539	Helron's Gate 10: Galois and Arrogant Helron Sorcerer
+408412	Reborn Road XIII: The Twisted Castle
+408540	The Twisted Castle 1: Strong Helron Beast
+408541	The Twisted Castle 2: Lizard Shield Warrior
+408542	The Twisted Castle 3: Cunning Watcher of the Study
+408543	The Twisted Castle 4: Beastman Legion Sentry
+408544	The Twisted Castle 5: Red Scale Security
+408545	The Twisted Castle 6: Evil Dark Giant
+408546	The Twisted Castle 7: Helron Evil Sorcerer
+408547	The Twisted Castle 8: Strong Armored Foot Soldier
+408548	The Twisted Castle 9: Helron Evil Sorcerer
+408549	The Twisted Castle 10: Escort Captain Schultz and Devil Sorcerer Herion
+408413	Reborn Road XIV: Salt and Fang
+408550	Salt and Fang 1: Mutant Hook Worm
+408551	Salt and Fang 2: Kortoq Coast Crayfish
+408552	Salt and Fang 3: Golden Lizard Tribe Warrior
+408553	Salt and Fang 4: Browning Nepenes
+408554	Salt and Fang 5: Vicious Bitesaurus
+408555	Salt and Fang 6: Strong Muscul
+408556	Salt and Fang 7: Arboreal Nepenes
+408557	Salt and Fang 8: Golden Lizard Tribe Guardian
+408558	Salt and Fang 9: Bloody Nepenes
+408559	Salt and Fang 10: Liddell and Bloody Fang Elite Escort
+408414	Reborn Road XV: Scarlet and Eternal
+408560	Scarlet and Eternal 1: Venomous Fang Hooked Insect
+408561	Scarlet and Eternal 2: Venomous Fang Hooked Insect
+408562	Scarlet and Eternal 3: Pillar Uak
+408563	Scarlet and Eternal 4: Red Queen Bee Hunter
+408564	Scarlet and Eternal 5: Thorn Climer
+408565	Scarlet and Eternal 6: Eternal Muscul
+408566	Scarlet and Eternal 7: Virulent Wasp
+408567	Scarlet and Eternal 8: Forest Watchman
+408568	Scarlet and Eternal 9: Red Beak Hunter
+408569	Scarlet and Eternal 10: Red Beak Kuzan and Queen Beenabee
+408415	Reborn Road XVI: The Canyon of Ruin
+408570	The Canyon of Ruin 1: Old Scoparius
+408571	The Canyon of Ruin 2: Keen Wasp
+408572	The Canyon of Ruin 3: 101st Supply Corps Valkyrie Squadmate
+408573	The Canyon of Ruin 4: Small Capipu
+408574	The Canyon of Ruin 5: Cold Crystal
+408575	The Canyon of Ruin 6: Long neck Icekel
+408576	The Canyon of Ruin 7: Weary ValkyrieSquad
+408577	The Canyon of Ruin 8: Jade Beetle Slave
+408578	The Canyon of Ruin 9: Broken Guardian
+408579	The Canyon of Ruin 10: Iron Guardian and Daemonic Woobo
+408416	Reborn Road XVII: The Sky Path
+408580	The Sky Path 1: Long-tailed Highland Eagle
+408581	The Sky Path 2: Long-tailed Highland Eagle
+408582	The Sky Path 3: Long-tailed Highland Eagle
+408583	The Sky Path 4: Fog Hill Swamp Crocodile
+408584	The Sky Path 5: Bayaba Tribe Debilitating Warrior
+408585	The Sky Path 6: Berserk Squad tired of the cold
+408586	The Sky Path 7: Ether Extract Monitors
+408587	The Sky Path 8: Wandering Perform Aents
+408588	The Sky Path 9: Wandering Perform Aents
+408589	The Sky Path 10: Ether Research Foreman and Rock Fist GolfKeane
+408417	Reborn Road XVIII: The Gate of Heaven
+408590	The Gate of Heaven 1: Dulled Polar Spider
+408591	The Gate of Heaven 2: Lower Demons
+408592	The Gate of Heaven 3: Gate of Heaven Ice Spirits
+408593	The Gate of Heaven 4: Heaven Delegation Investigator
+408594	The Gate of Heaven 5: Wraith Imbued Excavation Member
+408595	The Gate of Heaven 6: Drifting Ice Giants and Drifting P4 Giant Machine
 end
 405110	The Spear of Dawn
 405111	Complete your class change-up. The Order of the Dawn will take you, and you may create a Paladin.

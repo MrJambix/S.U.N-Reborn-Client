@@ -5101,4 +5101,22 @@ start
 59651	Мариэль
 59652	Мастер моды
 17533	Алдрик Дваждырождённый
+17534	Waymarker Liesel
+17535	Waymarker Bram
+17536	Waymarker Sigrun
+17537	Waymarker Odo
+17538	Waymarker Halvard
+17539	Waymarker Ines
+17540	Waymarker Corvin
+17541	Waymarker Tamsin
+17542	Waymarker Ulric
+17543	Waymarker Maren
+17544	Waymarker Edda
+17545	Waymarker Kasimir
+17546	Waymarker Rosalind
+17547	Waymarker Jory
+17548	Waymarker Thea
+17549	Waymarker Anselm
+17550	Waymarker Nadia
+17551	Waymarker Evander
 end
