@@ -31891,16 +31891,16 @@ start
 402608	Ice Palace Sale
 //오후 2:32 2015-06-02
 46901	Dark Dyed HER-P7's Confidential Document
-9891	Dano Hero
-9892	Bamboo Leaf Pledge
-9893	Red Bean Pledge
-9894	Ham Pledge
-9895	Meat Pledge
-10891	Complete the Dano Festival event AC tasks below.
-10892	Hunt monsters and collect Bamboo Leaf Pledges!!
-10893	Hunt monsters and collect Red Bean Pledges!!
-10894	Hunt monsters and collect Ham Pledges!!
-10895	Hunt monsters and collect Meat Pledges!!
+9891	Dragon Boat Hero
+9892	Dragon Boat: Use 200 Bamboo Leaf Rice Balls
+9893	Dragon Boat: Use 200 Redbean Rice Balls
+9894	Dragon Boat: Use 200 Ham Rice Balls
+9895	Dragon Boat: Use 200 Meat Rice Balls
+10891	Complete all four Dragon Boat Festival rice ball achievements.
+10892	Hunt monsters during the Dragon Boat Festival and use Bamboo Leaf Rice Balls.
+10893	Hunt monsters during the Dragon Boat Festival and use Redbean Rice Balls.
+10894	Hunt monsters during the Dragon Boat Festival and use Ham Rice Balls.
+10895	Hunt monsters during the Dragon Boat Festival and use Meat Rice Balls.
 //오후 8:35 2015-06-05
 9920	Green Earth Cleared!!
 9921	Shelter for Spirits Cleared!!
@@ -37398,4 +37398,21 @@ start
 408604	Alchemist's Hammer: %d strikes on %s, %d star(s) gained (now %d stars).
 408605	Alchemist's Hammer: %d strikes on %s, no star this time. Its stats were rerolled.
 408606	Wizard's Stone (Chamber of Secrets)
+409500	Lunar New Year: Use 100 Lovely Fireworks
+409501	Lunar New Year: Use 200 Lovely Fireworks
+409502	Lunar New Year: Use 100 Genuine Fireworks
+409503	Lunar New Year: Use 200 Genuine Fireworks
+409504	Lunar New Year: Use 100 Affectionate Fireworks
+409505	Lunar New Year: Use 200 Affectionate Fireworks
+409506	Lunar New Year: Use 100 Brilliant Fireworks
+409507	Lunar New Year: Use 200 Brilliant Fireworks
+409510	Hunt monsters during the Lunar New Year festival and use Lovely Fireworks.
+409511	Hunt monsters during the Lunar New Year festival and use Genuine Fireworks.
+409512	Hunt monsters during the Lunar New Year festival and use Affectionate Fireworks.
+409513	Hunt monsters during the Lunar New Year festival and use Brilliant Fireworks.
+409520	The Ring of Completion
+409521	The Necklace of Completion
+409522	Six relics of the continent, the Dream and Nightlight rings and the proof of Ignis, forged into a single ring.
+409523	Six relics of the continent, the necklaces of Fenlin and Skardi and the proof of Ignis, forged into a single necklace.
+409524	Completion Accessory
 end
