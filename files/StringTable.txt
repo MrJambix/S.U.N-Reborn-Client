@@ -37418,7 +37418,43 @@ start
 409513	Hunt monsters during the Lunar New Year festival and use Brilliant Fireworks.
 409520	The Ring of Completion
 409521	The Necklace of Completion
-409522	Six relics of the continent, the Dream and Nightlight rings and the proof of Ignis, forged into a single ring.
-409523	Six relics of the continent, the necklaces of Fenlin and Skardi and the proof of Ignis, forged into a single necklace.
+409522	Every ring and necklace earned through achievements, the Ring of Luck and the proof of Ignis, forged into a single ring.
+409523	Every ring and necklace earned through achievements, the Ring of Luck and the proof of Ignis, forged into a single necklace.
 409524	Completion Accessory
+59653	Timed weapons and armour can't lend their look.
+59654	That outfit is empty. Right-click it to save what you're wearing.
+59655	Outfit %d saved.
+59656	You learned the look of %s.
+59657	Weapons
+59658	Armour
+59659	Search
+59660	Collected
+59661	All
+59662	A-Z
+59663	Level
+59664	%d of %d collected
+59665	Not collected
+59666	Wear it once to learn its look.
+59667	NEW
+59668	Hide helmet
+59669	Hide wings
+59670	Hide costume
+59671	Real weapon
+59672	Outfits
+59673	Wearing
+59674	Click: wear. Right-click: save. Ctrl+right-click: clear.
+59675	Outfit %d cleared.
+59677	All slots
+59678	Helmet
+59679	Chest
+59680	Pants
+59681	Gloves
+59682	Boots
+59683	My weapon type
+59684	All types
+59685	Weapons and armour you wear are learned by themselves.
+59686	Learning a look never uses up the item.
+59687	Shows over Elite gear only
+59688	Hide looks
+59689	No match for that search.
 end

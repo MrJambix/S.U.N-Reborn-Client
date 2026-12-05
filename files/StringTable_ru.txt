@@ -37418,7 +37418,43 @@ start
 409513	Hunt monsters during the Lunar New Year festival and use Brilliant Fireworks.
 409520	The Ring of Completion
 409521	The Necklace of Completion
-409522	Six relics of the continent, the Dream and Nightlight rings and the proof of Ignis, forged into a single ring.
-409523	Six relics of the continent, the necklaces of Fenlin and Skardi and the proof of Ignis, forged into a single necklace.
+409522	Every ring and necklace earned through achievements, the Ring of Luck and the proof of Ignis, forged into a single ring.
+409523	Every ring and necklace earned through achievements, the Ring of Luck and the proof of Ignis, forged into a single necklace.
 409524	Completion Accessory
+59653	Оружие и броня с ограниченным сроком не могут передать облик.
+59654	Этот образ пуст. Нажмите ПКМ, чтобы сохранить то, что надето сейчас.
+59655	Образ %d сохранён.
+59656	Вы изучили облик: %s.
+59657	Оружие
+59658	Броня
+59659	Поиск
+59660	Собрано
+59661	Все
+59662	А-Я
+59663	Уровень
+59664	Собрано %d из %d
+59665	Не собрано
+59666	Наденьте его хотя бы раз, чтобы изучить облик.
+59667	НОВОЕ
+59668	Скрыть шлем
+59669	Скрыть крылья
+59670	Скрыть костюм
+59671	Настоящее оружие
+59672	Образы
+59673	Надето
+59674	ЛКМ: надеть. ПКМ: сохранить. Ctrl+ПКМ: очистить.
+59675	Образ %d очищен.
+59677	Все ячейки
+59678	Шлем
+59679	Доспех
+59680	Поножи
+59681	Перчатки
+59682	Сапоги
+59683	Мой тип оружия
+59684	Все типы
+59685	Надетое оружие и броня изучаются сами.
+59686	Изучение облика не тратит предмет.
+59687	Только поверх элитного снаряжения
+59688	Без облика
+59689	Ничего не найдено.
 end
