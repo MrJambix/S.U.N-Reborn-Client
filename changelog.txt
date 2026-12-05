@@ -20,6 +20,8 @@
 
 FORMAT 1
 
+[2026-12-04] update | Auto-Hunting can now be used inside the Monster Colosseum, in every round from Lv.1 to Lv.5
+
 [2026-12-04] update | New looks for the Paladin's armour from level 10 to 31: an armoured Acolyte dress at 10, a war-dress with leg guards at 14, her violet plate at 19, a darker Duskrose set at 25 that no longer blends into her skin, and the new pearl-and-crimson Oathbound set at 31
 
 [2026-12-04] fix | Fixed a crash that could happen when a window closed, for example after a Monster Coliseum match
