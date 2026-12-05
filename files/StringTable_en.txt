@@ -37389,4 +37389,13 @@ start
 408593	The Gate of Heaven 4: Heaven Delegation Investigator
 408594	The Gate of Heaven 5: Wraith Imbued Excavation Member
 408595	The Gate of Heaven 6: Drifting Ice Giants and Drifting P4 Giant Machine
+407980	R-Coin Booster (7 Days)
+407981	Doubles the R-Coin you earn from Chaos Zone matches and from tower clears (Trial of Wind, Trial of Earth, Trial of Light and the Chamber of Secrets). Right-click to start it; it then lasts 7 days. Requires Premium: it cannot be started without Premium, and it only doubles while Premium is active. One-time rewards are not doubled. Only one can run at a time. Cannot be traded, sold or dropped.
+408600	Reborn
+408601	Alchemist's Hammer
+408602	How many hammers to use on %s?
+408603	How many to use at once?
+408604	Alchemist's Hammer: %d strikes on %s, %d star(s) gained (now %d stars).
+408605	Alchemist's Hammer: %d strikes on %s, no star this time. Its stats were rerolled.
+408606	Wizard's Stone (Chamber of Secrets)
 end

@@ -514,4 +514,7 @@ z602	"z602_z.dds"
 z603	"z603_z.dds"
 z604	"z604_z.dds"
 z606	"z606_z.dds"
+//Paladin effect textures
+z589	"z589_z.dds"
+z598	"z598_z.dds"
 end	
