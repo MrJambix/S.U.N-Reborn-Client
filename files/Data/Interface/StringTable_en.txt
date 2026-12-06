@@ -35312,6 +35312,54 @@ start
 408593	The Gate of Heaven 4: Heaven Delegation Investigator
 408594	The Gate of Heaven 5: Wraith Imbued Excavation Member
 408595	The Gate of Heaven 6: Drifting Ice Giants and Drifting P4 Giant Machine
+59692	Your Premium has ended, so your Fashion Wardrobe looks are hidden. They come back by themselves when Premium is active again.
+59693	Premium is active again. Your Fashion Wardrobe looks are back.
+408380	Otherwise: %s
+408381	This compose could not be attempted.
+408800	SD
+408801	HP
+408802	MP
+408803	SP
+408804	Reset page
+408805	Battle Rotation does not use your auto time
+408806	Unlimited time (Master GM)
+408807	Loading your time...
+408808	Free %s / 60:00
+408809	Resets in %s
+408810	Resets 6h after use
+408811	Seal time %s
+408812	Rotation
+408813	PvP OPEN
+408814	Quest mode is a Premium Service feature.
+408815	Quest mode needs the Full Auto-Hunting Scroll.
+408816	%dh %02dm
+408817	%dm
+408860	EQUIPMENT
+408861	Lv.%d  %s
+408862	Equipment score  %s
+408863	%d worn    enchant avg +%d.%d
+408864	awakened %d    sockets %d/%d    set %d/%d
+408865	awakened %d    sockets %d/%d
+408866	Nothing equipped.
+408867	+%d more (no room on screen)
+408868	AWK %d
+408869	RANK %s
+408870	DIVINE
+408871	%d sockets ?
+408872	JOURNEY
+408873	Level %d
+408874	CHAPTERS
+408875	No story quest is waiting for you right now.
+408876	Reading the quest tables...
+408877	ZONE
+408878	MAIN   %d/%d
+408879	SIDE   %d/%d
+408880	GO TO
+408881	map %d  -  %d, %d
+408882	Show on Map
+408883	Lv%d
+408884	No longer tracking: %s
+408885	Max
 end
 405110	The Spear of Dawn
 405111	Complete your class change-up. The Order of the Dawn will take you, and you may create a Paladin.
