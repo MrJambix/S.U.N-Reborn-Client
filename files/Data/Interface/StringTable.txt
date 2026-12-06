@@ -35950,6 +35950,10 @@ start
 410480	Daily Quest: Aukra
 410481	Daily Quest: Kortoq
 410482	Daily Quest: Esmara Village
+409701	White Wings
+409702	Black Wings
+409703	Night-Hag's Wings
+409704	Immortality Wings
 end
 405110	The Spear of Dawn
 405111	Complete your class change-up. The Order of the Dawn will take you, and you may create a Paladin.
