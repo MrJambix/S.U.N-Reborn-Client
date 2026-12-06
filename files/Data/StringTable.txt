@@ -35652,6 +35652,61 @@ start
 409702	Black Wings
 409703	Night-Hag's Wings
 409704	Immortality Wings
+406848	Berserker Abyss Wings
+406849	Berserker Celestial Wings
+406850	Berserker Golden Feather Wings
+406851	Dragon Knight Golden Feather Wings
+406852	Valkyrie Golden Feather Wings
+406853	Elementalist Golden Feather Wings
+406854	Shadow Golden Feather Wings
+406855	Mystic Golden Feather Wings
+406856	Witchblade Golden Feather Wings
+406857	Helroid Blue Watcher Wings
+406858	Berserker Pink Feather Wings
+406859	Dragon Knight Pink Feather Wings
+406860	Valkyrie Pink Feather Wings
+406861	Elementalist Pink Feather Wings
+406862	Shadow Pink Feather Wings
+406863	Mystic Pink Feather Wings
+406864	Witchblade Pink Feather Wings
+408729	Helroid Red Wings
+408730	Helroid Gilded Wings
+408731	Helroid Black Wings
+408732	Helroid White Wings
+408733	Dragon Knight Celestial Wings
+408734	Valkyrie Celestial Wings
+408735	Elementalist Celestial Wings
+408736	Shadow Celestial Wings
+408737	Mystic Celestial Wings
+408738	Helroid Celestial Wings
+408739	Witchblade Celestial Wings
+408740	Paladin Celestial Wings
+408741	Dragon Knight Abyss Wings
+408742	Valkyrie Abyss Wings
+408743	Elementalist Abyss Wings
+408744	Shadow Abyss Wings
+408745	Mystic Abyss Wings
+408746	Helroid Abyss Wings
+408747	Witchblade Abyss Wings
+408748	Paladin Abyss Wings
+408749	Berserker Dream Wings
+408750	Dragon Knight Dream Wings
+408751	Valkyrie Dream Wings
+408752	Elementalist Dream Wings
+408753	Shadow Dream Wings
+408754	Mystic Dream Wings
+408755	Helroid Dream Wings
+408756	Witchblade Dream Wings
+408757	Paladin Dream Wings
+408758	Berserker Wings of Conviction
+408759	Dragon Knight Wings of Conviction
+408760	Valkyrie Wings of Conviction
+408761	Elementalist Wings of Conviction
+408762	Shadow Wings of Conviction
+408763	Mystic Wings of Conviction
+408764	Helroid Wings of Conviction
+408765	Witchblade Wings of Conviction
+408766	Paladin Wings of Conviction
 end
 405110	The Spear of Dawn
 405111	Complete your class change-up. The Order of the Dawn will take you, and you may create a Paladin.
