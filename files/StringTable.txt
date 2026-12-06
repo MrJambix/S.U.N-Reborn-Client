@@ -38080,6 +38080,61 @@ start
 410480	Daily Quest: Aukra
 410481	Daily Quest: Kortoq
 410482	Daily Quest: Esmara Village
+23430	[E-7] Tatenen
+23431	[E-7] Aton
+23432	[E-7] Nefer
+23433	[E-7] Seshat
+23434	[E-7] Horus
+23435	[E-7] Isis
+23436	[E-7] Reshev
+23437	[E-7] Neith
+23491	[E-6.5 to E-7] Elite Evolution Additive
+23493	Guardian Crystal Lv.7
+23495	Destruction Crystal Lv.7
+24614	[E-7.5] Tatenen of Ambition
+24615	[E-7.5] Aton of Ambition
+24616	[E-7.5] Nefer of Ambition
+24617	[E-7.5] Seshat of Ambition
+24618	[E-7.5] Horus of Ambition
+24619	[E-7.5] Isis of Ambition
+24620	[E-7.5] Reshev of Ambition
+24621	[E-7.5] Neith of Ambition
+24675	[E-7 to E-7.5] Elite Evolution Additive
+24677	Guardian Crystal Lv.7.5
+24679	Destruction Crystal Lv.7.5
+26620	[E-8] Mahes
+26621	[E-8] Miner
+26622	[E-8] Wep
+26623	[E-8] Diana
+26624	[E-8] Nergal
+26625	[E-8] Irene
+26626	[E-8] Vulca
+26627	[E-8] Menhit
+26665	[E-7.5 to E-8] Elite Evolution Additive
+26667	Guardian Crystal Lv.8
+26669	Destruction Crystal Lv.8
+181974	[E-9] Peruna
+181975	[E-9] Tiama
+181976	[E-9] Kama
+181977	[E-9] Eir
+181978	[E-9] Morrigan
+181979	[E-9] Hecate
+181980	[E-9] Enki
+181981	[E-9] Kali
+201983	[E-8.5 to E-9] Elite Evolution Additive
+201985	Guardian Crystal Lv.9
+201987	Destruction Crystal Lv.9
+204950	[E-8.5] Mahes of Conviction
+204951	[E-8.5] Miner of Conviction
+204952	[E-8.5] Wep of Conviction
+204953	[E-8.5] Diana of Conviction
+204954	[E-8.5] Nergal of Conviction
+204955	[E-8.5] Irene of Conviction
+204956	[E-8.5] Vulca of Conviction
+204957	[E-8.5] Menhit of Conviction
+204995	[E-8 to E-8.5] Elite Evolution Additive
+204997	Guardian Crystal Lv.8.5
+204999	Destruction Crystal Lv.8.5
 409701	White Wings
 409702	Black Wings
 409703	Night-Hag's Wings
