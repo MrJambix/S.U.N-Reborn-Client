@@ -35360,6 +35360,581 @@ start
 408883	Lv%d
 408884	No longer tracking: %s
 408885	Max
+410100	Contract 1: Beastman Sentry and Thornwood Sentry
+410101	Contract 2: Cull the Beastman Scouts
+410102	Contract 3: Sweep Zapir Lake and Forest Entrance
+410103	Contract 4: Ashen Shadow Sentry and Shallows Sentry
+410104	Contract 5: Cull the Beastman Soldiers
+410105	Contract 6: Sweep Zapir Lake and Forest Entrance
+410106	Contract 7: Greenhill Sentry and Ancient Wood Sentry
+410107	Contract 8: Cull the Narrow Valley Sentries
+410108	Contract 9: Sweep Forest Entrance and Zapir Lake
+410109	Contract 10: Blue Rivulet Sentry and Narrow Valley Sentry
+410110	Patrol: Zapir Lake
+410111	Patrol: Forest Entrance
+410112	Patrol: Zapir Lake (II)
+410113	Elite Hunt: Blue Clam Guard and Thornwood Defender
+410114	Elite Hunt: Greenhill Defender and Ancient Wood Defender
+410115	Wanted: Thornwood Post Captain
+410116	Wanted: Yoruba
+410117	Wanted: Ancient Wood Post Captain
+410118	Standing Bounty: Levels 1-10
+410119	Champion of Zapir Lake
+410120	Contract 1: Zombie Raider and Ghoul
+410121	Contract 2: Cull the Crimson Wood Sentries
+410122	Contract 3: Sweep Passage of Chaos and Solemn Hallway
+410123	Contract 4: Skeleton Archer and Deep Shadow Sentry
+410124	Contract 5: Cull the Skeleton Foot Soldiers
+410125	Contract 6: Sweep Rusty Floodgate Sewer and West Sewer of Maze
+410126	Contract 7: Skeleton Foot Soldier and Dark Waterway Archer
+410127	Contract 8: Cull the Dark Skeleton Foot Soldiers
+410128	Contract 9: Sweep East Sewer of Maze and Incomplete Memorial
+410129	Contract 10: Rotten Ghoul and Silent Haunter
+410130	Patrol: Path of the Alchemist
+410131	Patrol: Incomplete Memorial
+410132	Patrol: West Sewer of Maze
+410133	Elite Hunt: Gray Cliff Guard and Gray Cliff Defender
+410134	Elite Hunt: Dark Mage and Black Cave Scout
+410135	Wanted: Crimson Wood Post Captain
+410136	Wanted: Beast Watchman
+410137	Wanted: George
+410138	Standing Bounty: Levels 11-20
+410139	Champion of Etherain Outskirts
+410140	Contract 1: Snowy Plains Beastman and Beastman Cavalry
+410141	Contract 2: Cull the Crystal Lake Knights
+410142	Contract 3: Sweep Sanctuary of Fortress and Snowy Plains
+410143	Contract 4: Ice Rock Knight and Crystal Lake Scout
+410144	Contract 5: Cull the Rookie Scouts
+410145	Contract 6: Sweep Tower of Ruins and Frozen Garden
+410146	Contract 7: Rookie Guard and Heavy Archer
+410147	Contract 8: Cull the Old Underground Sentries
+410148	Contract 9: Sweep Tower of Ruins and Solemn Hallway
+410149	Contract 10: Old Underground Sentry and Gatekeeper of Snowy Plains
+410150	Patrol: Sanctuary of Fortress
+410151	Patrol: Snowy Plains
+410152	Patrol: Tower of Ruins
+410153	Elite Hunt: Shallow Waterway Decayed Ghoul and Rough Path Abandoned Skeleton
+410154	Elite Hunt: Old Underground Scout and White Mage
+410155	Wanted: Oruchi
+410156	Wanted: Martius
+410157	Wanted: Rotten Waterway Gran
+410158	Standing Bounty: Levels 21-30
+410159	Champion of the White Silence
+410160	Contract 1: Gray Earth Cavalryman and Gray Earth Archer
+410161	Contract 2: Cull the Gray Earth Cavalrymen
+410162	Contract 3: Sweep Karwan's Crater and Grave of Ancient Dragon
+410163	Contract 4: Volcano Beastman and Gray Earth Cavalryman
+410164	Contract 5: Cull: Cave of Death Cavalryman
+410165	Contract 6: Sweep Red Lava Valley and Karwan's Crater
+410166	Contract 7: Red Flame Beastman and Flame Sorcerer
+410167	Contract 8: Cull the Flame Sorcerers
+410168	Contract 9: Sweep Wailing Valley
+410169	Contract 10: Flame Sorcerer and Red Flame Beastman
+410170	Patrol: Karwan's Crater
+410171	Patrol: Red Lava Valley
+410172	Patrol: Wailing Valley
+410173	Elite Hunt: Leaders of Level 32+
+410174	Elite Hunt: Leaders of Level 37+
+410175	Wanted: Knight of Darkness
+410176	Wanted: Lacunase the Heartless
+410177	Wanted: Angus
+410178	Standing Bounty: Levels 31-40
+410179	Champion of the Valley of the Dragonkin
+410180	Contract 1: East Wall Sentry and South-West Post Sentry
+410181	Contract 2: Cull the East Wall Sentries
+410182	Contract 3: Sweep Sanctuary of Fortress and Snowy Plains
+410183	Contract 4: South-West Post Sentry and Wolf Rock Sentry
+410184	Contract 5: Cull the Wolf Rock Sentries
+410185	Contract 6: Sweep Snowy Plains and Sanctuary of Fortress
+410186	Contract 7: Frozen Lake Monster and Frozen Lake Decayed Monster
+410187	Contract 8: Cull the Lost Sentries
+410188	Contract 9: Sweep Frozen Garden and Snowy Plains
+410189	Contract 10: Lost Sentry and Castle Gate Soldier
+410190	Patrol: Snowy Plains
+410191	Patrol: Frozen Garden
+410192	Patrol: Sanctuary of Fortress
+410193	Elite Hunt: Crystal Lake Defender and South-West Post Scout
+410194	Elite Hunt: Pale Castle Gate Sentry Captain and Frozen Lake Rotten Monster
+410195	Wanted: Kuando
+410196	Wanted: Keeper of the Ice Castle
+410197	Wanted: Brukelt's Follower
+410198	Standing Bounty: Levels 41-50
+410199	Champion of the Sanctuary of Fortress
+410200	Contract 1: Wandering Enginery Soldier and Lost Guard
+410201	Contract 2: Cull the Wandering Enginery Soldiers
+410202	Contract 3: Sweep Ice Crystal Palace and Tower of Ruins
+410203	Contract 4: Frozen Waterfall Sentry and Wandering Enginery Soldier
+410204	Contract 5: Cull the Berthold Knights Soldiers
+410205	Contract 6: Sweep Ice Crystal Palace and Tower of Ruins
+410206	Contract 7: Berthold Knights Soldier and Crystal Tunnel Sentry
+410207	Contract 8: Cull the Frozen Waterfall Sentries
+410208	Contract 9: Sweep Tower of Ruins and Ice Crystal Palace
+410209	Contract 10: Sentry of the Eastern Ruins and Frozen Waterfall Sentry
+410210	Patrol: Frozen Garden
+410211	Patrol: Tower of Ruins
+410212	Patrol: Frozen Garden (II)
+410213	Elite Hunt: Berthold Knights Guard and Hate-Possessed Guard
+410214	Elite Hunt: Scout of the Eastern Ruins and Crystal Tunnel Defender
+410215	Wanted: Gallotin
+410216	Wanted: Rumelo the Crazy
+410217	Wanted: Master of the Castle
+410218	Standing Bounty: Levels 51-60
+410219	Champion of the Ice Crystal Palace
+410220	Contract 1: Proving Ground
+410221	Contract 2: Break the Leaders
+410222	Contract 3: Rank and File
+410223	Contract 4: Proving Ground
+410224	Contract 5: Break the Leaders
+410225	Contract 6: Rank and File
+410226	Contract 7: Proving Ground
+410227	Contract 8: Break the Leaders
+410228	Contract 9: Rank and File
+410229	Contract 10: Proving Ground
+410230	Patrol: Etherain Roads
+410231	Patrol: The Hard Places
+410232	Patrol: Beyond the Walls
+410233	Elite Hunt: Leaders of Level 62+
+410234	Elite Hunt: Leaders of Level 67+
+410235	Wanted: Ghost of Altheim
+410236	Wanted: Guardian Warrior of the Drake Knights
+410237	Wanted: Drake Brood Mother
+410238	Standing Bounty: Levels 61-70
+410239	Champion of the Proving Years
+410240	Contract 1: Proving Ground
+410241	Contract 2: Break the Leaders
+410242	Contract 3: Rank and File
+410243	Contract 4: Proving Ground
+410244	Contract 5: Break the Leaders
+410245	Contract 6: Rank and File
+410246	Contract 7: Proving Ground
+410247	Contract 8: Break the Leaders
+410248	Contract 9: Rank and File
+410249	Contract 10: Proving Ground
+410250	Patrol: The Ashen Trails
+410251	Patrol: The Deep Halls
+410252	Patrol: The Long Watch
+410253	Elite Hunt: Leaders of Level 72+
+410254	Elite Hunt: Leaders of Level 77+
+410255	Wanted: Suraky
+410256	Wanted: Death Dragon Volcano Knight
+410257	Wanted: Death Dragon Guardian
+410258	Standing Bounty: Levels 71-80
+410259	Champion of the Ash and Abyss
+410260	Contract 1: Corrupt Soldier and Dark Knight
+410261	Contract 2: Cull the Cursed Archers
+410262	Contract 3: Sweep Graveyard of Pain
+410263	Contract 4: Cursed Archer and Dark Knight
+410264	Contract 5: Cull the Cursed Archers
+410265	Contract 6: Sweep Graveyard of Pain and Castle Ruins
+410266	Contract 7: Corrupt Warrior and Cursed Archer
+410267	Contract 8: Cull the Corrupt Warriors
+410268	Contract 9: Sweep Heretical Basement Altar
+410269	Contract 10: The Forsaken and Returned Warrior
+410270	Patrol: Graveyard of Pain
+410271	Patrol: Heretical Basement Altar
+410272	Patrol: Castle Ruins
+410273	Elite Hunt: Cursed Mage and The Deathless
+410274	Elite Hunt: Iron Dark Warrior and Dark Bishop
+410275	Wanted: Death Dragon Master
+410276	Wanted: Bronze Dragon's Puppet
+410277	Wanted: Steel Death Dragon
+410278	Standing Bounty: Levels 81-90
+410279	Champion of the Graves of Aiolt
+410280	Contract 1: Contaminated Plant and Returned Warrior
+410281	Contract 2: Cull the Giant Crows
+410282	Contract 3: Sweep Heretical Basement Altar
+410283	Contract 4: Returned Warrior and Possessed Follower
+410284	Contract 5: Cull the Possessed Knights
+410285	Contract 6: Sweep Outside the Accursed Stone Chamber
+410286	Contract 7: Possessed Follower and Possessed Knight
+410287	Contract 8: Cull the Demon's Puppets
+410288	Contract 9: Sweep Outside the Accursed Stone Chamber
+410289	Contract 10: Demon's Puppet and Protector of the Stone Chamber
+410290	Patrol: Heretical Basement Altar
+410291	Patrol: Outside the Accursed Stone Chamber
+410292	Patrol: Heretical Basement Altar (II)
+410293	Elite Hunt: Hungry Contractor and Collector of Souls
+410294	Elite Hunt: Spite that Consumes and Fanatic
+410295	Wanted: Soul Taker
+410296	Wanted: Dark Bishop
+410297	Standing Bounty: Levels 91-100
+410298	Champion of the Accursed Stone Chamber
+410299	Contract 1: Materialized Darkness and Obsession that Rots
+410300	Contract 2: Cull: Obsession that Rots
+410301	Contract 3: Sweep Inside the Accursed Stone Chamber
+410302	Contract 4: Possessed Destroyer and Swamp Man-Eating Flower
+410303	Contract 5: Cull the Corrupt Knights
+410304	Contract 6: Sweep Nirvelle Swamp and Outside the Prison of Lost Souls
+410305	Contract 7: Black Ether Crocodile and Corrupt Knight
+410306	Contract 8: Cull: Monster Bird of Magic Barrier
+410307	Contract 9: Sweep Nirvelle Swamp and Outside the Prison of Lost Souls
+410308	Contract 10: Zombie Ether Crocodile and Hell's Dark Warrior
+410309	Patrol: Nirvelle Swamp
+410310	Patrol: Outside the Prison of Lost Souls
+410311	Patrol: Inside the Accursed Stone Chamber
+410312	Elite Hunt: Fight-Master of the Middle Realm and Rite-Master of the Middle Realm
+410313	Elite Hunt: Death Sorcerer and Black Ether Gorilla
+410314	Wanted: Returned Gladiator
+410315	Wanted: Bishop of the Blue Flame
+410316	Standing Bounty: Levels 101-110
+410317	Champion of the Middle Realm
+410318	Contract 1: Mutated Weredog and The Depraved
+410319	Contract 2: Cull: Monster Bird of Magic Barrier
+410320	Contract 3: Sweep Bronze Moon City and Inside the Prison of Lost Souls
+410321	Contract 4: Knight of Restraint and Dimension Creature
+410322	Contract 5: Cull the Rotten Guards
+410323	Contract 6: Sweep Lower Level
+410324	Contract 7: Helron Soldier and Greedy Helron's Dual Sword Soldier
+410325	Contract 8: Cull the Helron Spearmen
+410326	Contract 9: Sweep Lower Level
+410327	Contract 10: Helron Sorcerer and Cold Blooded Helron Armored Knight
+410328	Patrol: Bronze Moon City
+410329	Patrol: Lower Level
+410330	Patrol: Inside the Prison of Lost Souls
+410331	Elite Hunt: Blue Flame Warrior and Armed Mutated Weredog
+410332	Elite Hunt: Arrogant Helron Sorcerer and Greedy Helron's Dual Sword Warrior
+410333	Wanted: Dark Slaugher
+410334	Wanted: Galois
+410335	Wanted: Death Prophet
+410336	Standing Bounty: Levels 111-120
+410337	Champion of Helron's Gate
+410338	Contract 1: Lizard Shield Warrior and The Gardner
+410339	Contract 2: Cull: Watcher of the Study
+410340	Contract 3: Sweep Mid Level
+410341	Contract 4: Helron Escort Soldier and Black Scale Chasers
+410342	Contract 5: Cull: Fallen Sorcerer of Darkness
+410343	Contract 6: Sweep Upper Level
+410344	Contract 7: Strong Armored Foot Soldier and Fallen Sorcerer of Darkness
+410345	Contract 8: Cull the Helron Evil Sorcerers
+410346	Contract 9: Sweep Upper Level
+410347	Contract 10: Evil Dark Giant and Helron Evil Sorcerer
+410348	Patrol: Mid Level
+410349	Patrol: Upper Level
+410350	Patrol: 1st Floor
+410351	Elite Hunt: Helron Guard Knight and Helron Escort Knight
+410352	Elite Hunt: Obsidian Assassin and Cold Blooded Helron Evil Sorcerer
+410353	Wanted: Confined Swamp Monster
+410354	Wanted: Escort Captain Juracle
+410355	Wanted: Devil Sorcerer Herion
+410356	Standing Bounty: Levels 121-130
+410357	Champion of the Twisted Castle
+410358	Contract 1: Kortoq Coast Crayfish and Bitesaurus
+410359	Contract 2: Cull the Kortoq Coast Hermit Crabs
+410360	Contract 3: Sweep Kortoq Coastline
+410361	Contract 4: Golden Lizard Tribe Warrior and Jade Beetle Tribe Warrior
+410362	Contract 5: Cull the Pebble House Suaks
+410363	Contract 6: Sweep Galenoa Jungle
+410364	Contract 7: Mad Rhinosaurus and Golden Lizard Tribe Guardian
+410365	Contract 8: Cull the Golden Lizard Tribe Hunters
+410366	Contract 9: Sweep Galenoa Jungle
+410367	Contract 10: Bloody Nepenes and Golden Lizard Tribe Hunter
+410368	Patrol: Kortoq Coastline
+410369	Patrol: Galenoa Jungle
+410370	Patrol: Kortoq Coastline (II)
+410371	Elite Hunt: Rock House Suak and Golden Lizard Tribe Chaser
+410372	Elite Hunt: Bloody Fang Security and Bloody Fang Escort
+410373	Wanted: Seras
+410374	Wanted: Rex
+410375	Wanted: Great Chieftain Campeon
+410376	Standing Bounty: Levels 131-140
+410377	Champion of Kortoq and Galenoa
+410378	Contract 1: Scarlet Bat and Hungry Scarlet Centipede
+410379	Contract 2: Cull the Pillar Uaks
+410380	Contract 3: Sweep Noble Scarlet Cave
+410381	Contract 4: Thorn Climer and Giant Wasp
+410382	Contract 5: Cull the Red Queen Bee Hunters
+410383	Contract 6: Sweep Land of Eternal Castle and Noble Scarlet Cave
+410384	Contract 7: Eternal Muscul and Eternal Raptor
+410385	Contract 8: Cull the Virulent Wasps
+410386	Contract 9: Sweep Land of Eternal Castle
+410387	Contract 10: Red Beak Scout and Red Beak Hunter
+410388	Patrol: Noble Scarlet Cave
+410389	Patrol: Land of Eternal Castle
+410390	Patrol: Noble Scarlet Cave (II)
+410391	Elite Hunt: Red Queen Bee Guard and Stala Uak
+410392	Elite Hunt: Red Beak Elite Scout and Red Beak Elite Hunter
+410393	Wanted: Hydra
+410394	Wanted: Amumu
+410395	Wanted: Red Beak Kuzan
+410396	Standing Bounty: Levels 141-150
+410397	Champion of the Scarlet and Eternal
+410398	Contract 1: Withered Mandragora and Keen Wasp
+410399	Contract 2: Cull the Big Nail Raptors
+410400	Contract 3: Sweep Astorea Canyon and Resting Place of the Ancients
+410401	Contract 4: 101st Supply Corps Valkyrie Squadmate and 101st Supply Corps Berserker Squadmate
+410402	Contract 5: Cull the Poisoned Bats
+410403	Contract 6: Sweep Resting Place of the Ancients and Old Esmara
+410404	Contract 7: Temple Monster Bird and Hungry Berserk Squad
+410405	Contract 8: Cull the Faint Magic Seal Spirits
+410406	Contract 9: Sweep Old Esmara and Resting Place of the Ancients
+410407	Contract 10: Broken Guardian and Faint Magic Seal Spirit
+410408	Patrol: Astorea Canyon
+410409	Patrol: Resting Place of the Ancients
+410410	Patrol: Old Esmara
+410411	Elite Hunt: 101st Supply Corps Valkyrie Decurion and 101st Supply Corps Berserker Decurion
+410412	Elite Hunt: Wrath of Wraith and Fallen Forest Guardian
+410413	Wanted: Bensirut
+410414	Wanted: Negeul of Poison Sting
+410415	Wanted: Cobringya
+410416	Standing Bounty: Levels 151-160
+410417	Champion of the Canyon of Ruin
+410418	Contract 1: Fog Hill Swamp Crocodile and Cave Armor Spider
+410419	Contract 2: Cull the Long-tailed Highland Eagles
+410420	Contract 3: Sweep Ether Mist Ridge and Hills of Sky Path
+410421	Contract 4: Highland Wolf Spider and Bayaba Tribe Debilitating Warrior
+410422	Contract 5: Cull the Wandering Ice Golems
+410423	Contract 6: Sweep Hills of Sky Path
+410424	Contract 7: Fog Hill Bine and Wandering Ether Extract Monitors
+410425	Contract 8: Cull the Poison-Bill Hornbills Hunters
+410426	Contract 9: Sweep Ether Mist Ridge and Hills of Sky Path
+410427	Contract 10: Wandering Perform Aents and Poison-Bill Hornbills Hunter
+410428	Patrol: Ether Mist Ridge
+410429	Patrol: Hills of Sky Path
+410430	Patrol: Hills of Sky Path (II)
+410431	Elite Hunt: Released Olriphant and Variant Highland Wolf Spider
+410432	Elite Hunt: Abysmal Priests and Wandering Ether Extract Supervisor
+410433	Wanted: Steel Blades
+410434	Wanted: Eseuka
+410435	Wanted: Devil Sytry
+410436	Standing Bounty: Levels 161-170
+410437	Champion of the Sky Path
+410438	Contract 1: Sloth Ice Snail and Dangerous Ice Spores
+410439	Contract 2: Cull: Lower Demons
+410440	Contract 3: Sweep Gate of Heaven
+410441	Contract 4: Heaven Delegation Investigator and Lower Demons
+410442	Contract 5: Cull the Frost Claw Snowmen
+410443	Contract 6: Sweep Gate of Heaven
+410444	Patrol: Gate of Heaven
+410445	Patrol: Gate of Heaven (II)
+410446	Patrol: Gate of Heaven (III)
+410447	Elite Hunt: Devil Soldier and Heaven Delegation Fanatic
+410448	Elite Hunt: Lost Self P4 Helroid and Frost Claw Broiler
+410449	Wanted: Crimson Tooth
+410450	Wanted: Boss Brutal
+410451	Wanted: Descended Guardian of Dimension
+410452	Standing Bounty: Levels 171-176
+410453	Champion of the Gate of Heaven
+410000	Waymarker Contracts: Zapir Lake
+410001	Waymarker Contracts: Etherain Outskirts
+410002	Waymarker Contracts: White Silence
+410003	Waymarker Contracts: Valley of the Dragonkin
+410004	Waymarker Contracts: Sanctuary of Fortress
+410005	Waymarker Contracts: Ice Crystal Palace
+410006	Waymarker Contracts: Proving Years
+410007	Waymarker Contracts: Ash and Abyss
+410008	Waymarker Contracts: Graves of Aiolt
+410009	Waymarker Contracts: Accursed Stone Chamber
+410010	Waymarker Contracts: Middle Realm
+410011	Waymarker Contracts: Helron's Gate
+410012	Waymarker Contracts: Twisted Castle
+410013	Waymarker Contracts: Kortoq and Galenoa
+410014	Waymarker Contracts: Scarlet and Eternal
+410015	Waymarker Contracts: Canyon of Ruin
+410016	Waymarker Contracts: Sky Path
+410017	Waymarker Contracts: Gate of Heaven
+410500	Vigilante Orders: Demon's Puppets and Materialized Darkness (daily)
+410501	Vigilante Orders: Obsession that Rots and Possessed Destroyers (daily)
+410502	Vigilante Orders: Wicked Gladiators and Swamp Man-Eating Flowers (daily)
+410503	Vigilante Orders: Corrupt Knights and Monster Bird of Magic Barrier (daily)
+410504	Vigilante Orders: Pit Scouts and Zombie Ether Crocodiles (daily)
+410505	Mercenary Notice: Thin out the Demon's Puppets (daily)
+410506	Mercenary Notice: Thin out: Obsession that Rots (daily)
+410507	Mercenary Notice: Thin out the Possessed Destroyers (daily)
+410508	Mercenary Notice: Thin out the Corrupt Knights (daily)
+410509	Mercenary Notice: Thin out the Pit Scouts (daily)
+410510	Clan Patrol: Outside the Accursed Stone Chamber (daily)
+410511	Clan Patrol: Inside the Accursed Stone Chamber (daily)
+410512	Clan Patrol: Nirvelle Swamp (daily)
+410513	Clan Patrol: Outside the Prison of Lost Souls (daily)
+410514	Clan Patrol: Nirvelle Swamp (II) (daily)
+410515	Castle Record: Spite that Consumes (daily)
+410516	Castle Record: Fight-Master of the Middle Realm and Rite-Master of the Middle Realm (daily)
+410517	Castle Record: Death Sorcerers (daily)
+410518	Castle Record: Black Ether Gorillas and Returned Gladiators (daily)
+410519	Castle Record: Black Ether Gorillas (daily)
+410520	Wanted: Soul Taker (daily)
+410521	Wanted: the Black Ether Gorilla pack (daily)
+410522	Wanted: the Returned Gladiator pack (daily)
+410523	Wanted: the Death Sorcerer pack (daily)
+410524	Wanted: the Rite-Master of the Middle Realm pack (daily)
+410525	Vigilante Orders: Hell's Dark Warriors and Pit Scouts (daily)
+410526	Vigilante Orders: Mutated Weredogs and Dimension Creatures (daily)
+410527	Vigilante Orders: Knight of Restraint and Rotten Guards (daily)
+410528	Vigilante Orders: Helron Soldiers and Hungry Monster in the Castle (daily)
+410529	Vigilante Orders: Cold Blooded Helron Armored Knight and Helron Sorcerers (daily)
+410530	Mercenary Notice: Thin out the Hell's Dark Warriors (daily)
+410531	Mercenary Notice: Thin out the Mutated Weredogs (daily)
+410532	Mercenary Notice: Thin out: Knight of Restraint (daily)
+410533	Mercenary Notice: Thin out the Helron Soldiers (daily)
+410534	Mercenary Notice: Thin out: Cold Blooded Helron Armored Knight (daily)
+410535	Clan Patrol: Outside the Prison of Lost Souls (daily)
+410536	Clan Patrol: Bronze Moon City (daily)
+410537	Clan Patrol: Inside the Prison of Lost Souls (daily)
+410538	Clan Patrol: Lower Level (daily)
+410539	Clan Patrol: Nirvelle Swamp (daily)
+410540	Castle Record: Returned Gladiators (daily)
+410541	Castle Record: Hungry Ravagers and Armed Mutated Weredogs (daily)
+410542	Castle Record: Blue Flame Warriors (daily)
+410543	Castle Record: Helron Warriors and Fire Monster in the Castle (daily)
+410544	Castle Record: Arrogant Helron Sorcerers (daily)
+410545	Wanted: Bishop of the Blue Flame (daily)
+410546	Wanted: Dark Slaugher (daily)
+410547	Wanted: Galois (daily)
+410548	Wanted: Death Prophet (daily)
+410549	Wanted: the Arrogant Helron Sorcerer pack (daily)
+410550	Vigilante Orders: Helron Sorcerers and The Gardners (daily)
+410551	Vigilante Orders: Lizard Shield Warriors and Dark Security Guards (daily)
+410552	Vigilante Orders: Beastman Legion Sentries and Helron Guard Soldiers (daily)
+410553	Vigilante Orders: Evil Dark Giants and Strong Armored Foot Soldiers (daily)
+410554	Vigilante Orders: Helron Evil Sorcerers and Red Scale Securities (daily)
+410555	Mercenary Notice: Thin out the Helron Sorcerers (daily)
+410556	Mercenary Notice: Thin out the Lizard Shield Warriors (daily)
+410557	Mercenary Notice: Thin out the Beastman Legion Sentries (daily)
+410558	Mercenary Notice: Thin out the Red Scale Securities (daily)
+410559	Mercenary Notice: Thin out: Cunning Watcher of the Study (daily)
+410560	Clan Patrol: 1st Floor (daily)
+410561	Clan Patrol: Mid Level (daily)
+410562	Clan Patrol: Upper Level (daily)
+410563	Clan Patrol: Lower Level (daily)
+410564	Clan Patrol: Upper Level (II) (daily)
+410565	Castle Record: Arrogant Helron Sorcerers (daily)
+410566	Castle Record: Tough Helron Assault Vice Captain and Overseer of the Study (daily)
+410567	Castle Record: Helron Guard Knights (daily)
+410568	Castle Record: Evolved Proliferous Cells and Helron Escort Knights (daily)
+410569	Castle Record: Cunning Overseer of the Study (daily)
+410570	Wanted: Confined Swamp Monster (daily)
+410571	Wanted: Servant Artemis (daily)
+410572	Wanted: Escort Captain Schultz (daily)
+410573	Wanted: Counselor Gariz (daily)
+410574	Wanted: Devil Sorcerer Herion (daily)
+410575	Hunter's Call: Kortoq Coast Centipedes and Mutant Hook Worms (daily)
+410576	Hunter's Call: Kortoq Coast Hermit Crabs and Kortoq Coast Crayfish (daily)
+410577	Hunter's Call: Browning Nepenes and Golden Lizard Tribe Warriors (daily)
+410578	Hunter's Call: Mad Rhinosaurus and Arboreal Nepenes (daily)
+410579	Hunter's Call: Bloody Nepenes and Golden Lizard Tribe Guardians (daily)
+410580	Healer's Plea: Thin out the Mutant Hook Worms (daily)
+410581	Healer's Plea: Thin out the Kortoq Coast Hermit Crabs (daily)
+410582	Healer's Plea: Thin out: Browning Nepenes (daily)
+410583	Healer's Plea: Thin out: Mad Rhinosaurus (daily)
+410584	Healer's Plea: Thin out the Golden Lizard Tribe Guardians (daily)
+410585	Expedition Patrol: Kortoq Coastline (daily)
+410586	Expedition Patrol: Galenoa Jungle (daily)
+410587	Expedition Patrol: Kortoq Coastline (II) (daily)
+410588	Expedition Patrol: Galenoa Jungle (II) (daily)
+410589	Expedition Patrol: Galenoa Jungle (III) (daily)
+410590	Drake Knight's Challenge: Orange Tail Centipedes (daily)
+410591	Drake Knight's Challenge: Big Pincer Crayfish and Violent Bitesaurus (daily)
+410592	Drake Knight's Challenge: Rock House Suaks (daily)
+410593	Drake Knight's Challenge: Giant-strength Rhinosaurus and Cruel Hook Raptors (daily)
+410594	Drake Knight's Challenge: Bloody Fang Securities (daily)
+410595	Chieftain's Bounty: Seras (daily)
+410596	Chieftain's Bounty: Katan (daily)
+410597	Chieftain's Bounty: Spini (daily)
+410598	Chieftain's Bounty: Rex (daily)
+410599	Chieftain's Bounty: Liddell (daily)
+410600	Hunter's Call: Painful Capipus and Scarlet Bats (daily)
+410601	Hunter's Call: Venomous Fang Hooked Insects and Earth Echidnas (daily)
+410602	Hunter's Call: Red Queen Bee Hunters and Red Queen Bee Workers (daily)
+410603	Hunter's Call: Virulent Wasps and Eternal Echidnas (daily)
+410604	Hunter's Call: Red Beak Scouts and Red Beak Hunters (daily)
+410605	Healer's Plea: Thin out the Painful Capipus (daily)
+410606	Healer's Plea: Thin out the Venomous Fang Hooked Insects (daily)
+410607	Healer's Plea: Thin out the Earth Echidnas (daily)
+410608	Healer's Plea: Thin out the Virulent Wasps (daily)
+410609	Healer's Plea: Thin out the Red Beak Scouts (daily)
+410610	Expedition Patrol: Noble Scarlet Cave (daily)
+410611	Expedition Patrol: Land of Eternal Castle (daily)
+410612	Expedition Patrol: Galenoa Jungle (daily)
+410613	Expedition Patrol: Land of Eternal Castle (II) (daily)
+410614	Expedition Patrol: Noble Scarlet Cave (II) (daily)
+410615	Drake Knight's Challenge: Mad Capipus (daily)
+410616	Drake Knight's Challenge: Soldier Hooked Insects and Stala Uaks (daily)
+410617	Drake Knight's Challenge: Red Queen Bee Guards (daily)
+410618	Drake Knight's Challenge: Agile Virulent Wasps and Vicious Eternal Echidnas (daily)
+410619	Drake Knight's Challenge: Red Beak Elite Scouts (daily)
+410620	Chieftain's Bounty: Perna (daily)
+410621	Chieftain's Bounty: Hydra (daily)
+410622	Chieftain's Bounty: Red Queen Bee Escort (daily)
+410623	Chieftain's Bounty: Queen Beenabee (daily)
+410624	Chieftain's Bounty: Red Beak Kuzan (daily)
+410625	Collector's Request: Shattered Crystal of Ruin and Old Scoparius (daily)
+410626	Collector's Request: Keen Wasps and Keen-Eared Stone-Eaters (daily)
+410627	Collector's Request: Small Capipus and Aged Turtle Monsters (daily)
+410628	Collector's Request: Temple Monster Birds and Weary ValkyrieSquads (daily)
+410629	Collector's Request: Broken Guardians and Jade Beetle Slaves (daily)
+410630	Village Request: Thin out: Shattered Crystal of Ruin (daily)
+410631	Village Request: Thin out the Keen Wasps (daily)
+410632	Village Request: Thin out the Small Capipus (daily)
+410633	Village Request: Thin out the Temple Monster Birds (daily)
+410634	Village Request: Thin out the Broken Guardians (daily)
+410635	Supervisor's Patrol: Astorea Canyon (daily)
+410636	Supervisor's Patrol: Resting Place of the Ancients (daily)
+410637	Supervisor's Patrol: Old Esmara (daily)
+410638	Supervisor's Patrol: Land of Eternal Castle (daily)
+410639	Supervisor's Patrol: Old Esmara (II) (daily)
+410640	Recorder's Ledger: Shifting Crystal of Ruin (daily)
+410641	Recorder's Ledger: Sharp-Eared Stone-Eaters and Posionbag Raptors (daily)
+410642	Recorder's Ledger: 101st Supply Corps Valkyrie Decurion (daily)
+410643	Recorder's Ledger: Straggling Carnegi Shooters and Flaming Deathworms (daily)
+410644	Recorder's Ledger: Wrath of Wraith (daily)
+410645	Chief's Bounty: Skira (daily)
+410646	Chief's Bounty: Deadly Poison Viro (daily)
+410647	Chief's Bounty: Giant Turtle Riga (daily)
+410648	Chief's Bounty: Negeul of Poison Sting (daily)
+410649	Chief's Bounty: Assassin Scope (daily)
+410650	Collector's Request: Broken Guardians and Jade Beetle Slaves (daily)
+410651	Collector's Request: Long-tailed Highland Eagles and Highland Wolf Spiders (daily)
+410652	Collector's Request: Fog Hill Swamp Crocodiles and Cave Armor Spiders (daily)
+410653	Collector's Request: Ether Extract Monitors and Poison-Bill Hornbills Hunters (daily)
+410654	Collector's Request: Wandering Perform Aents and Fog Hill Bines (daily)
+410655	Village Request: Thin out the Broken Guardians (daily)
+410656	Village Request: Thin out the Long-tailed Highland Eagles (daily)
+410657	Village Request: Thin out the Fog Hill Swamp Crocodiles (daily)
+410658	Village Request: Thin out: Ether Extract Monitors (daily)
+410659	Village Request: Thin out: Wandering Perform Aents (daily)
+410660	Supervisor's Patrol: Old Esmara (daily)
+410661	Supervisor's Patrol: Ether Mist Ridge (daily)
+410662	Supervisor's Patrol: Hills of Sky Path (daily)
+410663	Supervisor's Patrol: Resting Place of the Ancients (daily)
+410664	Supervisor's Patrol: Ether Mist Ridge (II) (daily)
+410665	Recorder's Ledger: Heavy Blinds (daily)
+410666	Recorder's Ledger: Released Olriphants and Old Esmara Wraiths (daily)
+410667	Recorder's Ledger: Variant Highland Wolf Spiders (daily)
+410668	Recorder's Ledger: Fog Hill Tentacles and Wandering Hard Ice Golems (daily)
+410669	Recorder's Ledger: Ether Extract Supervisors (daily)
+410670	Chief's Bounty: Strong horn Klete (daily)
+410671	Chief's Bounty: Storm Herrme (daily)
+410672	Chief's Bounty: Golden Gecko Thief (daily)
+410673	Chief's Bounty: Ancient Warrior Brock (daily)
+410674	Chief's Bounty: Steel Blades (daily)
+410675	Collector's Request: Dulled Polar Spiders and Sloth Ice Snails (daily)
+410676	Collector's Request: Lower Demons and Gate of Heaven Ice Spirits (daily)
+410677	Collector's Request: Heaven Delegation Investigators and Frost Claw Snowmen (daily)
+410678	Collector's Request: Wraith Imbued Excavation Members and Dangerous Ice Spores (daily)
+410679	Collector's Request: Wandering Perform Aents and Ether Extract Monitors (daily)
+410680	Village Request: Thin out the Dulled Polar Spiders (daily)
+410681	Village Request: Thin out: Lower Demons (daily)
+410682	Village Request: Thin out the Heaven Delegation Investigators (daily)
+410683	Village Request: Thin out the Frost Claw Snowmen (daily)
+410684	Village Request: Thin out the Wraith Imbued Excavation Members (daily)
+410685	Supervisor's Patrol: Gate of Heaven (daily)
+410686	Supervisor's Patrol: Ether Mist Ridge (daily)
+410687	Supervisor's Patrol: Hills of Sky Path (daily)
+410688	Supervisor's Patrol: Gate of Heaven (II) (daily)
+410689	Supervisor's Patrol: Hills of Sky Path (II) (daily)
+410690	Recorder's Ledger: Spirits of the Forest (daily)
+410691	Recorder's Ledger: Highly toxic Ice Spores and Wild Snow Hoof Beasts (daily)
+410692	Recorder's Ledger: Devil Soldiers (daily)
+410693	Recorder's Ledger: Heaven Delegation Fanatics and Lost Self P4 Helroids (daily)
+410694	Recorder's Ledger: Drifting Ice Giants (daily)
+410695	Chief's Bounty: Crimson Tooth (daily)
+410696	Chief's Bounty: Tardi Oribooth (daily)
+410697	Chief's Bounty: Rock Fist GolfKeane (daily)
+410698	Chief's Bounty: Devil Sytry (daily)
+410699	Chief's Bounty: Descended Guardian of Dimension (daily)
+410480	Daily Quest: Aukra
+410481	Daily Quest: Kortoq
+410482	Daily Quest: Esmara Village
 end
 405110	The Spear of Dawn
 405111	Complete your class change-up. The Order of the Dawn will take you, and you may create a Paladin.
