@@ -4364,6 +4364,7 @@ start
 50120	Zapir Battlefield 10vs10
 50121	Zapir Battlefield 6vs6
 50122	Zapir Battlefield 1vs1
+409700	Zapir Battlefield 3vs3
 50123	Frost Battlefield 6vs6
 50124	Frost Battlefield
 50125	Frost Battlefield 1vs1

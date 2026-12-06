@@ -1,0 +1,15 @@
+	//카오스존트리														
+	// 클라전용														
+	//														
+	//대그룹	소그룹	순서	활성화여부	미션명	대그룹스트링코드	소그룹스트링코드	미션명스트링코드	툴팁스트링코드	맵코드	활성화색상	비활성화색상	마우스오버레이	선택색상	
+	LGroup	SGroup	Order	Blind	MName	LGroupStringCode	SGroupStringCode	MNameStringCode	ToolTipStringCode	MapCode	EnableColor	DisableColor	OverColor	SelectColor	FieldEnd
+	1	1	0	1	자피르호수6vs6	50119	50121	50121	50224	40050	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
+	1	2	0	0	서리격전지6vs6	50119	50123	50123	50227	40060	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
+//	1	3	0	1	서리격전지1vs1	50119	50125	50125	50224	40062	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
+	1	3	0	1	자피르호수3vs3	50119	409700	409700	50224	40052	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
+//	1	5	0	0	자피르호수1vs1	50119	50122	50122	50226	40053	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
+	2	2	0	1	자유전투실	0	0	0	0	40051	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
+	3	1	0	1	욕망의무덤6vs6	50126	50138	50138	50224	40063	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
+	3	2	0	1	욕망의무덤3vs3	50126	50139	50139	50224	40064	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
+//	3	3	0	1	욕망의무덤1vs1	50126	50140	50140	50224	40065	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
+//	4	1	0	1	소넨샤인_길드전	55059	55059	55059	55059	73	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
