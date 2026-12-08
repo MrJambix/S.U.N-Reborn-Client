@@ -36019,6 +36019,7 @@ start
 409702	Black Wings
 409703	Night-Hag's Wings
 409704	Immortality Wings
+409790	Starfall Greatsword (Weapon Skin)
 406848	Berserker Abyss Wings
 406849	Berserker Celestial Wings
 406850	Berserker Golden Feather Wings

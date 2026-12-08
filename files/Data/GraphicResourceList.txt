@@ -16962,6 +16962,8 @@ dwCode	szFileName	FieldEnd
 20584 Data\Weapon\Berserker\W034\w_ber_34_ax.wzu		
 20556 Data\Icon\Weapon\Berserker\W034\w_ber_34_ax.dds		
 20585 Data\Weapon\Berserker\W134\w_ber_34_sword.wzu		
+20600 Data\Weapon\Berserker\W140\w_ber_sf_sword.wzu		
+20601 Data\Icon\Weapon\Berserker\W140\w_ber_sf_sword.dds		
 20557 Data\Icon\Weapon\Berserker\W134\w_ber_34_sword.dds		
 20586 Data\Weapon\Dragon\W034\w_dra_34_sword.wzu		
 20558 Data\Icon\Weapon\Dragon\W034\w_dra_34_sword.dds		
