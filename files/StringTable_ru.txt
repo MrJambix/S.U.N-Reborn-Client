@@ -31883,7 +31883,7 @@ start
 3643	¢º%s was successful in "%s" +%s Awakening
 3644	¢º%s has obtained an "%s" at %s!
 3645	¢º%s was successful in making "%s"!
-3646	¢º%s was successful in "%s" +%s Evolution!
+3646	¢º%s was successful in "%s" Evolution!
 3647	¢º%s has obtained an "%s" from the Box!
 3648	¢º%s has obtained an "%s" from AC Reward
 3649	¢º%s has obtained an "%s" at %s!
