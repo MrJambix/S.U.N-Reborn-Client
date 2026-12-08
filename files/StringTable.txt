@@ -37457,6 +37457,8 @@ start
 59687	Shows over Elite gear only
 59688	Hide looks
 59689	No match for that search.
+59690	The Fashion Wardrobe is a Premium feature. With Premium you can wear every costume, wing, weapon and armour look for your class.
+59691	Open with Premium
 59692	Your Premium has ended, so your Fashion Wardrobe looks are hidden. They come back by themselves when Premium is active again.
 59693	Premium is active again. Your Fashion Wardrobe looks are back.
 408380	Otherwise: %s
