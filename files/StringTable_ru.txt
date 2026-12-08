@@ -38135,6 +38135,16 @@ start
 204995	[E-8 to E-8.5] Elite Evolution Additive
 204997	Guardian Crystal Lv.8.5
 204999	Destruction Crystal Lv.8.5
+409300	[E-9.5] Dark Peruna
+409301	[E-9.5] Dark Tiama
+409302	[E-9.5] Dark Kama
+409303	[E-9.5] Dark Eir
+409304	[E-9.5] Dark Morrigan
+409305	[E-9.5] Dark Hecate
+409306	[E-9.5] Dark Enki
+409307	[E-9.5] Dark Kali
+409308	[E-9.5] Dark Vasto
+409309	[E-9 ¡æ E-9.5] Elite Evolution Additive
 409701	White Wings
 409702	Black Wings
 409703	Night-Hag's Wings
