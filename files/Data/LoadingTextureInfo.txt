@@ -33,5 +33,7 @@ Data\Interface\Loading_EN_08.jpg
 Data\Interface\Loading_EN_09.jpg
 Data\Interface\Loading_EN_10.jpg
 Data\Interface\Loading_EN_11.jpg
+Data\Interface\Loading_EN_12.jpg
+Data\Interface\Loading_EN_13.jpg
 //	--- must stay last: the Tower map's forced image ---
 Data\Interface\Loading_Tower.jpg

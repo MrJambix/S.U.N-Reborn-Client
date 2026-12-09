@@ -1,0 +1,95 @@
+//로딩중도움말		
+//		
+Index	HelpString	FieldEnd
+	//단축키	
+2	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Press the M shortcut to view the full map.</sdwcolor></shadow></color>	
+3	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Press the menu button at the bottom right to check the basic menu and shortcut keys.</sdwcolor></shadow></color>	
+4	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] You can move by left-clicking the ground or using the W, S, Q and E shortcut keys.</sdwcolor></shadow></color>	
+5	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Right-click inside the inventory to equip gear or use consumable items.</sdwcolor></shadow></color>	
+6	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] You can assist a party member by right-clicking them in the party window.</sdwcolor></shadow></color>	
+7	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Quick slots can also be used with the shortcut keys 1 to 0 and Alt+1 to Alt+0.</sdwcolor></shadow></color>	
+8	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Press the Tab key to target the nearest monster.</sdwcolor></shadow></color>	
+9	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] While the inventory window is active, press the U shortcut to expand or shrink it.</sdwcolor></shadow></color>	
+10	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Press the right Alt key to see items dropped nearby.</sdwcolor></shadow></color>	//20151026수정
+11	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Press F1 to select yourself, and F2 to F10 to select party members.</sdwcolor></shadow></color>	
+12	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Press the PrintScreen key and a screenshot is saved automatically to the Screenshot folder in the game's install path.</sdwcolor></shadow></color>	
+	//NPC	
+14	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Use a storage NPC to keep your items and the game currency, Heim.</sdwcolor></shadow></color>	
+15	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] The private shop board lets you check the list of all private shops open on your current channel.</sdwcolor></shadow></color>	
+16	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] The level cap is 177 for every class. No class change quest stands in the way.</sdwcolor></shadow></color>	
+	//배틀존	
+17	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Use the Battle Zone (F11) to play together with other players.</sdwcolor></shadow></color>	
+18	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Use the Battle Zone entry reservation feature and you will be notified while playing when the mission room you want is created.</sdwcolor></shadow></color>	
+19	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Complete a mission map to the end to be rewarded with items, EXP and Heim.</sdwcolor></shadow></color>	
+20	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] The more party members there are, the stronger the monsters become and the more EXP you receive.</sdwcolor></shadow></color>	
+21	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Every party member in a Battle Zone room adds a little to the drops for everyone.</sdwcolor></shadow></color>	
+	//PK	
+22	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] In border zones, your Chaos value rises when you PK.</sdwcolor></shadow></color>	//20151026수정
+23	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] In conflict zones, your Chaos value does not rise even if you PK.</sdwcolor></shadow></color>	//20151026수정
+//24	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] 자유분쟁지역은 PK를 해도 카오 수치가 상승되지 않으며, 사망 시 아이템을 드랍합니다.</sdwcolor></shadow></color>	//20151026수정
+25	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] In free conflict zones you can force-attack (Ctrl + left click) even your own party or guild members.</sdwcolor></shadow></color>	
+	//캐릭터정보	
+27	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Leveling up earns you bonus stats and skill points.</sdwcolor></shadow></color>	
+28	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Bonus stats can be invested in Strength, Agility, Vitality, Intelligence, Spirit and Luck.</sdwcolor></shadow></color>	
+29	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Strength affects base attack power.</sdwcolor></shadow></color>	
+30	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Agility affects attack success rate, attack speed and critical rate.</sdwcolor></shadow></color>	//20151026수정
+31	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Vitality affects maximum HP, HP recovery, base defense and defense success rate.</sdwcolor></shadow></color>	//20151026수정
+32	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Intelligence affects skill power.</sdwcolor></shadow></color>	
+33	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Spirit affects maximum SP/MP, SP/MP recovery and the duration of debuffs you inflict.</sdwcolor></shadow></color>	//20151026수정
+34	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Every 20 skill points you spend in a skill tree open its next row. Spread them however you like.</sdwcolor></shadow></color>	
+35	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Raising a skill's level with skill points increases the skill's stats.</sdwcolor></shadow></color>	
+36	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Luck raises your critical hits, rare drops and the Heim you pick up.</sdwcolor></shadow></color>	
+85	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Every main stat feeds two substats. Hover a stat in your character window to see them.</sdwcolor></shadow></color>	
+86	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Strength feeds Penetration, which ignores part of the target's defence, and Cleave, which lets normal attacks hit nearby enemies.</sdwcolor></shadow></color>	
+87	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Agility feeds Double Strike, a chance to deal double damage, and Composure, which lowers enemies' critical chance against you.</sdwcolor></shadow></color>	
+88	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Vitality feeds Toughness, which cuts the damage you take, and Fortitude, which cuts the bonus damage of critical hits against you.</sdwcolor></shadow></color>	
+89	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Intelligence feeds Focus, which shortens skill cooldowns, and Efficiency, which lowers MP costs.</sdwcolor></shadow></color>	
+90	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Spirit feeds Tenacity, which resists stuns and crowd control, and Spirit Drain, which heals you for part of the damage you deal.</sdwcolor></shadow></color>	
+	//아이템강화	
+38	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] You can enchant weapons and armor through an enhancement merchant. Enchanted gear gains stronger stats.</sdwcolor></shadow></color>	
+39	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Failing a medium/high grade enchant can lower the enchant grade. A Blue Reagent prevents the enchant grade from dropping on failure.</sdwcolor></shadow></color>	
+40	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Failing a top grade enchant can destroy the equipment. A Red Reagent prevents equipment from being destroyed on failure.</sdwcolor></shadow></color>	
+41	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] If a weapon or armor has sockets, you can use Zards to grant it additional options.</sdwcolor></shadow></color>	
+42	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Bring 3 Zards of the same grade to an enhancement merchant and they can be fused into a higher grade Zard at a set chance.</sdwcolor></shadow></color>	
+43	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Adding a Zard Fusion Additive during Zard fusion increases the success rate.</sdwcolor></shadow></color>	
+44	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] The maximum Zards per item are 1 Best Zard, 2 High Grade Zards, 3 Medium Grade Zards and 5 Low Grade Zards.</sdwcolor></shadow></color>	
+48	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Synthesize All fuses a whole stack of Zards in one go instead of three at a time.</sdwcolor></shadow></color>	
+45	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Socket options total the points of each Zard and activate at 1P, 10P, 30P and 50P.</sdwcolor></shadow></color>	
+46	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Sockets can only be opened on weapons and armor. The maximum number of sockets is 5.</sdwcolor></shadow></color>	
+47	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] For items with unidentified sockets, use the 'Check Socket Grade' action to see the number of sockets.</sdwcolor></shadow></color>	
+	//펫	
+49	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] A pet cannot be summoned when its satiety reaches 0. It can still be summoned in town, however.</sdwcolor></shadow></color>	
+50	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] A pet's options are granted at different levels according to its loyalty.</sdwcolor></shadow></color>	
+51	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] A pet's satiety rises by using feed, or over time while waiting in town.</sdwcolor></shadow></color>	
+52	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] A pet's loyalty rises by using premium feed, or over time while summoned in the field or on missions.</sdwcolor></shadow></color>	
+	//커스텀 패시브	
+54	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Equip a Custom Passive and hunt monsters to accumulate passive EXP and raise its level.</sdwcolor></shadow></color>	
+55	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Equipping 2 or more Custom Passives of the same type incurs a penalty.</sdwcolor></shadow></color>	//20151026수정
+56	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Equipping duplicate Custom Passives of the same type does not change the rate at which passive EXP accumulates.</sdwcolor></shadow></color>	
+57	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] EXP obtained from quests is not counted toward Custom Passive EXP.</sdwcolor></shadow></color>	
+66	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Custom Passives are located on the middle tab of the skill window (K).</sdwcolor></shadow></color>	
+67	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Up to 4 Custom Passives can be equipped at once.</sdwcolor></shadow></color>	
+	//큐브	
+59	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] The cube's recent fusion list stores up to 15 entries, and the oldest entries are deleted first.</sdwcolor></shadow></color>	
+60	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Using the lock function on the cube's recent fusion list keeps that entry permanently.</sdwcolor></shadow></color>	
+61	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] You can break items down in the cube to obtain other material items.</sdwcolor></shadow></color>	
+	//기타	
+63	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] The red portion shown on your HP after taking a hit is the Recovery (auto-heal) section.</sdwcolor></shadow></color>	
+64	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Attach an Ether Discharge Device to a weapon to consume Ether/Maya rounds and deliver a powerful strike.</sdwcolor></shadow></color>	
+65	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Hold the left Ctrl key and hover the cursor over a gear item in your inventory to compare it with what you have equipped.</sdwcolor></shadow></color>	
+68	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Every town has a Crystal Pillar that grants a buff for a set time.</sdwcolor></shadow></color>	
+69	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Crystal Pillar buffs apply to characters of every level, from Lv1 to Lv177.</sdwcolor></shadow></color>	
+70	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] The Crystal Pillar buff lasts 30 minutes, or 2 hours for Premium players.</sdwcolor></shadow></color>	
+	//점령전	
+71	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] The Temple of Blood takeover runs every Saturday from 10:00 to 10:45 server time.</sdwcolor></shadow></color>	
+72	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] While the takeover runs, any guild can enter a Temple of Blood region and claim it.</sdwcolor></shadow></color>	
+73	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Between takeovers, only the guild that holds a Temple of Blood region can enter it.</sdwcolor></shadow></color>	
+74	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Regional takeover buffs do not stack. Only the highest buff of each applies.</sdwcolor></shadow></color>	
+	//Rebirth	
+78	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] At level 177, Aldric the Twice-Born in Etherain offers Rebirth: back to level 1, with rewards.</sdwcolor></shadow></color>	
+79	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Every rebirth adds 25 permanent bonus stat points. You can be reborn up to five times.</sdwcolor></shadow></color>	
+80	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] The first rebirth pays 10 Spirit Stones of Crimson and a U-1.5 weapon of your choice.</sdwcolor></shadow></color>	
+81	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] The second rebirth pays a full E-2.5 armour set and weapons for your class.</sdwcolor></shadow></color>	
+82	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Each rebirth earns a Reborn title with its own stats, and all of them stack.</sdwcolor></shadow></color>	
+83	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] Reborn characters can follow the Reborn Road questline from level 1 back to 177.</sdwcolor></shadow></color>	
+84	<color=ffffffff><shadow=1><sdwcolor=ffff4800>[Tip] R-Coin is earned by playing and from events. The Cash Shop takes both, spending W-Coin first.</sdwcolor></shadow></color>	
