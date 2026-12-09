@@ -38201,4 +38201,16 @@ start
 408764	Helroid Wings of Conviction
 408765	Witchblade Wings of Conviction
 408766	Paladin Wings of Conviction
+409750	Reborn Sunfire Wings
+409751	Reborn Corona Wings
+409752	Reborn Forged Wings
+409753	Reborn Dawn Wings
+409754	Reborn Zenith Wings
+409755	Reborn Dusk Wings
+409756	Reborn Eclipse Wings
+409757	Reborn Lunar Wings
+409758	Reborn Starfall Wings
+409759	Reborn Bloodmoon Wings
+409760	Reborn Sun Engine Wings
+409761	Reborn Solar Core Wings
 end
