@@ -38219,4 +38219,89 @@ start
 409759	Reborn Bloodmoon Wings
 409760	Reborn Sun Engine Wings
 409761	Reborn Solar Core Wings
+409320	Gigant Arm (Critical)
+409321	Gigant Arm of Precision
+409322	Gigant Arm (Defense)
+409323	Gigant Arm of the Bulwark
+409324	Gigant Arm (Dodge)
+409325	Gigant Arm of Evasion
+409326	Gigant Arm (Strength)
+409327	Gigant Arm of Might
+409328	Dark Twisted Gigant Arm of Might
+409329	Keen Wiseman's Black Crystal Gigant Arm
+409330	Bastion Wiseman's Black Crystal Gigant Arm
+409331	Fleet Wiseman's Black Crystal Gigant Arm
+409332	Mighty Wiseman's Black Crystal Gigant Arm
+409333	Dark Twisted Gigant Arm of Falcon - from Precision
+409334	Dark Twisted Gigant Arm of Guarding - from Bulwark
+409335	Dark Twisted Gigant Arm of Resolution - from Evasion
+409336	Dark Twisted Gigant Arm of Might - from Gigant Arm of the Glaciers
+409337	Draconic Claw (Critical)
+409338	Draconic Claw of Precision
+409339	Draconic Claw (Defense)
+409340	Draconic Claw of the Bulwark
+409341	Draconic Claw (Dodge)
+409342	Draconic Claw of Evasion
+409343	Draconic Claw (Strength)
+409344	Draconic Claw of Might
+409345	Dark Twisted Draconic Claw of Might
+409346	Keen Wiseman's Black Crystal Draconic Claw
+409347	Bastion Wiseman's Black Crystal Draconic Claw
+409348	Fleet Wiseman's Black Crystal Draconic Claw
+409349	Mighty Wiseman's Black Crystal Draconic Claw
+409350	Dark Twisted Draconic Claw of Falcon - from Precision
+409351	Dark Twisted Draconic Claw of Guarding - from Bulwark
+409352	Dark Twisted Draconic Claw of Resolution - from Evasion
+409353	Dark Twisted Draconic Claw of Might - from Draconic Claw of the Depths
+409354	Helron Crasher (Critical)
+409355	Helron Crasher of Precision
+409356	Helron Crasher (Defense)
+409357	Helron Crasher of the Bulwark
+409358	Helron Crasher (Dodge)
+409359	Helron Crasher of Evasion
+409360	Helron Crasher (Strength)
+409361	Helron Crasher of Might
+409362	Dark Twisted Helron Crasher of Might
+409363	Keen Wiseman's Black Crystal Helron Crasher
+409364	Bastion Wiseman's Black Crystal Helron Crasher
+409365	Fleet Wiseman's Black Crystal Helron Crasher
+409366	Mighty Wiseman's Black Crystal Helron Crasher
+409367	Dark Twisted Helron Crasher of Falcon - from Precision
+409368	Dark Twisted Helron Crasher of Guarding - from Bulwark
+409369	Dark Twisted Helron Crasher of Resolution - from Evasion
+409370	Dark Twisted Helron Crasher of Might - from Helron Crasher of the Laments
+409371	Solid Arm (Critical)
+409372	Solid Arm of Precision
+409373	Solid Arm (Defense)
+409374	Solid Arm of the Bulwark
+409375	Solid Arm (Dodge)
+409376	Solid Arm of Evasion
+409377	Solid Arm (Strength)
+409378	Solid Arm of Might
+409379	Dark Twisted Solid Arm of Might
+409380	Keen Wiseman's Black Crystal Solid Arm
+409381	Bastion Wiseman's Black Crystal Solid Arm
+409382	Fleet Wiseman's Black Crystal Solid Arm
+409383	Mighty Wiseman's Black Crystal Solid Arm
+409384	Dark Twisted Falcon's Solid Arm - from Precision
+409385	Dark Twisted Guarding's Solid Arm - from Bulwark
+409386	Dark Twisted Resolution's Solid Arm - from Evasion
+409387	Dark Twisted Solid Arm of Might - from Patient Solid Arm
+409388	Frost Nail (Critical) (P)
+409389	Frost Nail of Precision (P)
+409390	Frost Nail (Defense) (P)
+409391	Frost Nail of the Bulwark (P)
+409392	Frost Nail (Dodge) (P)
+409393	Frost Nail of Evasion (P)
+409394	Frost Nail (Strength) (P)
+409395	Frost Nail of Might (P)
+409396	Dark Twisted Frost Nail of Might (P)
+409397	Keen Wiseman's Black Crystal Frost Nail (P)
+409398	Bastion Wiseman's Black Crystal Frost Nail (P)
+409399	Fleet Wiseman's Black Crystal Frost Nail (P)
+409400	Mighty Wiseman's Black Crystal Frost Nail (P)
+409401	Dark Twisted Frost Nail of Falcon (P) - from Precision
+409402	Dark Twisted Frost Nail of Guarding (P) - from Bulwark
+409403	Dark Twisted Frost Nail of Resolution (P) - from Evasion
+409404	Dark Twisted Frost Nail of Might (P) - from Tempting Frost Nail
 end
