@@ -38366,4 +38366,8 @@ start
 409470	Dark Twisted Frost Nail of Guarding - from Bulwark
 409471	Dark Twisted Frost Nail of Resolution - from Evasion
 409472	Dark Twisted Frost Nail of Might - from Tempting Frost Nail
+408090	Reborn Seal (70 W-Coin)
+408091	Sold by the Seal Broker for W-Coin: 70 W-Coin per Reborn Seal, taken from your W-Coin balance. The Seals go straight into your bag.
+408092	Reborn Seal (90 R-Coin)
+408093	Sold by the Seal Broker for R-Coin: 90 R-Coin per Reborn Seal, taken from your R-Coin balance. The Seals go straight into your bag.
 end
