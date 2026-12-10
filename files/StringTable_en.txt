@@ -38298,4 +38298,72 @@ start
 409402	Dark Twisted Frost Nail of Guarding (P) - from Bulwark
 409403	Dark Twisted Frost Nail of Resolution (P) - from Evasion
 409404	Dark Twisted Frost Nail of Might (P) - from Tempting Frost Nail
+409405	Phantom Silhouette (Critical)
+409406	Phantom Silhouette of Precision
+409407	Phantom Silhouette (Defense)
+409408	Phantom Silhouette of the Bulwark
+409409	Phantom Silhouette (Dodge)
+409410	Phantom Silhouette of Evasion
+409411	Phantom Silhouette (Strength)
+409412	Phantom Silhouette of Might
+409413	Dark Twisted Phantom Silhouette of Might
+409414	Keen Wiseman's Black Crystal Phantom Silhouette
+409415	Bastion Wiseman's Black Crystal Phantom Silhouette
+409416	Fleet Wiseman's Black Crystal Phantom Silhouette
+409417	Mighty Wiseman's Black Crystal Phantom Silhouette
+409418	Dark Twisted Phantom Silhouette of Falcon - from Precision
+409419	Dark Twisted Phantom Silhouette of Guarding - from Bulwark
+409420	Dark Twisted Phantom Silhouette of Resolution - from Evasion
+409421	Dark Twisted Phantom Silhouette of Might - from Phantom Silhouette of Malediction
+409422	Empress of Ruin (Critical)
+409423	Empress of Ruin of Precision
+409424	Empress of Ruin (Defense)
+409425	Empress of Ruin of the Bulwark
+409426	Empress of Ruin (Dodge)
+409427	Empress of Ruin of Evasion
+409428	Empress of Ruin (Strength)
+409429	Empress of Ruin of Might
+409430	Dark Twisted Empress of Ruin of Might
+409431	Keen Wiseman's Black Crystal Empress of Ruin
+409432	Bastion Wiseman's Black Crystal Empress of Ruin
+409433	Fleet Wiseman's Black Crystal Empress of Ruin
+409434	Mighty Wiseman's Black Crystal Empress of Ruin
+409435	Dark Twisted Empress of Ruin of Falcon - from Precision
+409436	Dark Twisted Empress of Ruin of Guarding - from Bulwark
+409437	Dark Twisted Empress of Ruin of Resolution - from Evasion
+409438	Dark Twisted Empress of Ruin of Might - from Empress of Ruin and Oblivion
+409439	Crimson Trigger (Critical)
+409440	Crimson Trigger of Precision
+409441	Crimson Trigger (Defense)
+409442	Crimson Trigger of the Bulwark
+409443	Crimson Trigger (Dodge)
+409444	Crimson Trigger of Evasion
+409445	Crimson Trigger (Strength)
+409446	Crimson Trigger of Might
+409447	Dark Twisted Crimson Trigger of Might
+409448	Keen Wiseman's Black Crystal Crimson Trigger
+409449	Bastion Wiseman's Black Crystal Crimson Trigger
+409450	Fleet Wiseman's Black Crystal Crimson Trigger
+409451	Mighty Wiseman's Black Crystal Crimson Trigger
+409452	Dark Twisted Crimson Trigger of Falcons - from Precision
+409453	Dark Twisted Crimson Trigger of Protection - from Bulwark
+409454	Dark Twisted Crimson Trigger of Resolution - from Evasion
+409455	Dark Twisted Crimson Trigger of Might - from Mystifying Crimson Trigger
+409456	Frost Nail (Critical)
+409457	Frost Nail of Precision
+409458	Frost Nail (Defense)
+409459	Frost Nail of the Bulwark
+409460	Frost Nail (Dodge)
+409461	Frost Nail of Evasion
+409462	Frost Nail (Strength)
+409463	Frost Nail of Might
+409464	Dark Twisted Frost Nail of Might
+409465	Keen Wiseman's Black Crystal Frost Nail
+409466	Bastion Wiseman's Black Crystal Frost Nail
+409467	Fleet Wiseman's Black Crystal Frost Nail
+409468	Mighty Wiseman's Black Crystal Frost Nail
+409469	Dark Twisted Frost Nail of Falcon - from Precision
+409470	Dark Twisted Frost Nail of Guarding - from Bulwark
+409471	Dark Twisted Frost Nail of Resolution - from Evasion
+409472	Dark Twisted Frost Nail of Might - from Tempting Frost Nail
 end
