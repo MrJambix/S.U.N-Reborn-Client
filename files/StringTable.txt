@@ -35652,7 +35652,7 @@ start
 405131	A token of the season, dropped by monsters during the Christmas event. Trade it with Holly, the Christmas Keeper, in Aukra. It cannot be traded with other players.
 405140	Endless Harmony and Balance Set
 405141	5 Set Piece ring of endless power. Opens to five permanent rings that never expire: [High-grade] Ring of Protection, [High-grade] Ring of Onslaught, [High-grade] Ring of Rage, Ring of Storms and Ring of Harmony and Balance.\n\nSet Bonus (all 5 worn): Basic Damage +7%, All Elemental Damage +7%, Basic Defense +1.5%, Skill Damage +1.5%.\n\nThe 4th and 5th ring slots open with the Additional Cash Slot. The box and its rings cannot be traded. <Right-click to open>
-406755	Defense -%d%%   Resistances -%d
+406755	Defense -%d%%   Resistances -%d%%
 59525	Moving interface
 59526	Drag a frame to move it. Right-click a frame to reset it. Hold Shift to place it without snapping.
 59527	Reset all
