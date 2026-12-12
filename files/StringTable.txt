@@ -34896,6 +34896,8 @@ start
 406316	Leave at least one stat unlocked.
 406317	The stats on %s have been rerolled.
 406318	Locked
+406319	Fixed
+406320	Nothing to reroll: the unlocked lines can't change any further. Nothing was taken.
 406350	Campfire Warmth I
 406351	Campfire Warmth II
 406352	Campfire Warmth III
