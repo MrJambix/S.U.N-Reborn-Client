@@ -34878,6 +34878,30 @@ start
 405079	Opens to a random 30-day Paladin costume. Every costume in the box gives the same bonuses; only the look is a surprise. The 30 days start the first time it is worn. <Right-click to open>
 405080	Paladin Swimsuit Costume (30 Days)
 405081	Paladin Hot Spring Costume (30 Days)
+406220	Draught of the Elephant (30 min)
+406221	Draught of the Raven (30 min)
+406222	Draught of the Magpie (30 min)
+406223	Draught of the Beaver (30 min)
+406224	Draught of the Ox (30 min)
+406225	Draught of the Squirrel (30 min)
+406230	Monsters deal 10% less damage to you for 30 minutes. Damage from other players and their summons is not reduced.
+406231	Maximum MP/SP +30% for 30 minutes.
+406232	Enchanting costs 30% less Heim for 30 minutes.
+406233	Crafting costs 30% less Heim for 30 minutes.
+406234	Repairing equipment at a shop costs 50% less Heim for 30 minutes.
+406235	For 30 minutes, every failed craft has a 10% chance to keep its materials.
+406240	Draught of the Elephant
+406241	Draught of the Raven
+406242	Draught of the Magpie
+406243	Draught of the Beaver
+406244	Draught of the Ox
+406245	Draught of the Squirrel
+406250	Damage taken from monsters -10%.
+406251	Maximum MP/SP +30%.
+406252	Enchanting Heim cost -30%.
+406253	Crafting Heim cost -30%.
+406254	Shop repair Heim cost -50%.
+406255	Failed crafts: 10% chance to keep materials.
 406300	Stat Reroll Stone
 406301	Holds a moment of fate. Bring it to Israfil in Waldchen to reroll the stats on a piece of gear. Locking stats costs more stones and Heim.
 406303	I want to reroll the stats on my gear.
@@ -35693,6 +35717,74 @@ start
 406759	Wishing You Were Lucky
 406760	Keep it in your inventory and its blessing is always on and never expires. Every enchant succeeds, and even a failed one could never break or downgrade your gear. Every roll lands at its best: gear and weapon stats, the quality of weapons and armour that drop, and Skill Liberation. A failed craft keeps its materials, and monsters drop eleven times the Heim.
 406761	Perfect Rolls
+406801	Berserker School Uniform Costume (Unlimited)
+406802	Dragon Knight School Uniform Costume (Unlimited)
+406803	Shadow School Uniform Costume (Unlimited)
+406804	Valkyrie School Uniform Costume (Unlimited)
+406805	Elementalist School Uniform Costume (Unlimited)
+406806	Helroid School Uniform Costume (Unlimited)
+406807	Mystic School Uniform Costume (Unlimited)
+406808	Witchblade School Uniform Costume (Unlimited)
+406810	Berserker Frog Costume
+406811	Dragon Knight Frog Costume
+406812	Berserker Sweet Party Costume
+406813	Dragon Knight Sweet Party Costume
+406814	Valkyrie Sweet Party Costume
+406815	Elementalist Sweet Party Costume
+406816	Shadow Sweet Party Costume
+406817	Mystic Sweet Party Costume
+406818	Helroid Sweet Party Costume
+406819	Witchblade Sweet Party Costume
+406820	Berserker Chocolate Costume
+406821	Dragon Knight Chocolate Costume
+406822	Valkyrie Chocolate Costume
+406823	Elementalist Chocolate Costume
+406824	Shadow Chocolate Costume
+406825	Mystic Chocolate Costume
+406826	Berserker Blood-stained Aeshma-deva Costume
+406827	Dragon Knight Blood-stained Beelzebub Costume
+406828	Valkyrie Blood-stained Astaroth Costume
+406829	Elementalist Blood-stained Arz Costume
+406830	Shadow Blood-stained Lucifer Costume
+406831	Mystic Blood-stained Mephisto Costume
+406832	Helroid Blood-stained Asmodeus Costume
+406833	Witchblade Blood-stained Naheed Costume
+406835	Berserker Schutar Platinum-B Costume
+406836	Dragon Knight Phoenix Tail-A Costume
+406837	Valkyrie Nike-B Costume
+406838	Elementalist Brangloon-B Costume
+406839	Shadow Hermes-A Costume
+406840	Mystic Iris Costume
+406841	Helroid Nornen Costume
+406842	Witchblade Morrighu Costume
+406845	Berserker Leaf Umbrella
+406846	Berserker Pumpkin Hat
+406847	Dragon Knight Leaf Umbrella
+406865	Berserker Black Dragon Crest
+406866	Dragon Knight Black Dragon Crest
+406867	Valkyrie Black Dragon Crest
+406868	Elementalist Black Dragon Crest
+406869	Shadow Black Dragon Crest
+406870	Mystic Black Dragon Crest
+406871	Helroid Black Dragon Crest
+406872	Witchblade Black Dragon Crest
+406873	Holy Lancist Axe (Weapon Skin)
+406874	Holy Lancist Greatsword (Weapon Skin)
+406875	Holy Salaman Spear (Weapon Skin)
+406876	Tuna Axe (Weapon Skin)
+406877	Tuna Greatsword (Weapon Skin)
+406878	Saury Sword (Weapon Skin)
+406879	Tuna Spear (Weapon Skin)
+406880	Saury Crossbow (Weapon Skin)
+406881	Tuna Ether Weapon (Weapon Skin)
+406882	Saury Staff (Weapon Skin)
+406883	Tuna Orb (Weapon Skin)
+406884	Saury Dagger (Weapon Skin)
+406885	Saury Whip-Sword (Weapon Skin)
+406886	Saury Gauntlet (Weapon Skin)
+406887	Tuna Scythe (Weapon Skin)
+406888	Tuna Blaster (Weapon Skin)
+406889	Saury Arcblade (Weapon Skin)
 407600	Wishing You Were Me: Jackpot
 407601	Keep it in your inventory and its blessing is always on and never expires. Every box you open lands on its rarest prize: event boxes, Cash Shop boxes, random boxes and random reward picks alike. Enchanting, crafting and repairs cost no Heim, and HP and MP potions restore twice as much.
 407602	Lottery Luck
@@ -37139,6 +37231,370 @@ start
 408219	You wear the Hallowed Conqueror of Dragonkin Set
 408220	You wear the Hallowed Conqueror of Aiort Set
 408221	You wear the Hallowed Conqueror of Helron Set
+408607	Elementalist Frog Costume
+408608	Shadow Frog Costume
+408609	Mystic Frog Costume
+408610	Witchblade Frog Costume
+408611	Berserker Big Head Costume
+408612	Dragon Knight Big Head Costume
+408613	Valkyrie Big Head Costume
+408614	Elementalist Big Head Costume
+408615	Shadow Big Head Costume
+408616	Mystic Big Head Costume
+408617	Helroid Big Head Costume
+408618	Witchblade Big Head Costume
+408619	Berserker Rice Cake Helm
+408620	Berserker Santa Head
+408621	Berserker Rudolph Head
+408622	Berserker Christmas Hat
+408623	Dragon Knight Santa Head
+408624	Dragon Knight Rudolph Head
+408625	Dragon Knight Christmas Hat
+408626	Valkyrie Santa Head
+408627	Valkyrie Rudolph Head
+408628	Valkyrie Christmas Hat
+408629	Elementalist Santa Head
+408630	Elementalist Rudolph Head
+408631	Elementalist Christmas Hat
+408632	Shadow Santa Head
+408633	Shadow Rudolph Head
+408634	Shadow Christmas Hat
+408635	Mystic Santa Head
+408636	Mystic Rudolph Head
+408637	Mystic Christmas Hat
+408638	Helroid Santa Head
+408639	Helroid Rudolph Head
+408640	Helroid Christmas Hat
+408641	Witchblade Santa Head
+408642	Witchblade Rudolph Head
+408643	Witchblade Christmas Hat
+408644	Berserker Valentine Treats
+408645	Dragon Knight Valentine Treats
+408646	Valkyrie Valentine Treats
+408647	Elementalist Valentine Treats
+408648	Shadow Valentine Treats
+408649	Mystic Valentine Treats
+408650	Helroid Valentine Treats
+408651	Witchblade Valentine Treats
+408652	Berserker Shiba
+408653	Dragon Knight Shiba
+408654	Valkyrie Shiba
+408655	Elementalist Shiba
+408656	Shadow Shiba
+408657	Mystic Shiba
+408658	Helroid Shiba
+408659	Witchblade Shiba
+408660	Berserker Clear Sunbrella
+408661	Dragon Knight Clear Sunbrella
+408662	Valkyrie Clear Sunbrella
+408663	Elementalist Clear Sunbrella
+408664	Shadow Clear Sunbrella
+408665	Mystic Clear Sunbrella
+408666	Helroid Clear Sunbrella
+408667	Witchblade Clear Sunbrella
+408668	Berserker Rainbow Sunbrella
+408669	Dragon Knight Rainbow Sunbrella
+408670	Valkyrie Rainbow Sunbrella
+408671	Elementalist Rainbow Sunbrella
+408672	Shadow Rainbow Sunbrella
+408673	Mystic Rainbow Sunbrella
+408674	Helroid Rainbow Sunbrella
+408675	Witchblade Rainbow Sunbrella
+408676	Berserker Polka-Dot Sunbrella
+408677	Dragon Knight Polka-Dot Sunbrella
+408678	Valkyrie Polka-Dot Sunbrella
+408679	Elementalist Polka-Dot Sunbrella
+408680	Shadow Polka-Dot Sunbrella
+408681	Mystic Polka-Dot Sunbrella
+408682	Helroid Polka-Dot Sunbrella
+408683	Witchblade Polka-Dot Sunbrella
+408684	Dragon Knight Pumpkin Hat
+408685	Valkyrie Pumpkin Hat
+408686	Elementalist Pumpkin Hat
+408687	Shadow Pumpkin Hat
+408688	Mystic Pumpkin Hat
+408689	Helroid Pumpkin Hat
+408690	Witchblade Pumpkin Hat
+408691	Berserker Pumpkin Helm
+408692	Dragon Knight Pumpkin Helm
+408693	Valkyrie Pumpkin Helm
+408694	Elementalist Pumpkin Helm
+408695	Shadow Pumpkin Helm
+408696	Mystic Pumpkin Helm
+408697	Helroid Pumpkin Helm
+408698	Witchblade Pumpkin Helm
+408699	Berserker Black Warlord Flag
+408700	Dragon Knight Black Warlord Flag
+408701	Valkyrie Black Warlord Flag
+408702	Elementalist Black Warlord Flag
+408703	Shadow Black Warlord Flag
+408704	Mystic Black Warlord Flag
+408705	Helroid Black Warlord Flag
+408706	Witchblade Black Warlord Flag
+408707	Paladin Black Warlord Flag
+408708	Berserker Golden Warlord Flag
+408709	Dragon Knight Golden Warlord Flag
+408710	Valkyrie Golden Warlord Flag
+408711	Elementalist Golden Warlord Flag
+408712	Shadow Golden Warlord Flag
+408713	Mystic Golden Warlord Flag
+408714	Helroid Golden Warlord Flag
+408715	Witchblade Golden Warlord Flag
+408716	Paladin Golden Warlord Flag
+408717	Elementalist Leaf Umbrella
+408718	Shadow Leaf Umbrella
+408719	Mystic Leaf Umbrella
+408720	Helroid Leaf Umbrella
+408721	Witchblade Leaf Umbrella
+408722	Dragon Knight Rice Cake Helm
+408723	Valkyrie Rice Cake Helm
+408724	Elementalist Rice Cake Helm
+408725	Shadow Rice Cake Helm
+408726	Mystic Rice Cake Helm
+408727	Helroid Rice Cake Helm
+408728	Witchblade Rice Cake Helm
+408767	Ice Pop Axe (Weapon Skin)
+408768	Ice Pop Sword (Weapon Skin)
+408769	Ice Pop Dagger (Weapon Skin)
+408770	Ice Pop Crossbow (Weapon Skin)
+408771	Ice Pop Staff (Weapon Skin)
+408772	Ice Pop Scythe (Weapon Skin)
+408773	Ice Pop Blaster (Weapon Skin)
+408774	Ice Pop Arcblade (Weapon Skin)
+409100	Crystals
+409101	[E-6.5 ¡æ E-7] Elite Evolution Additive
+409102	[E-7 ¡æ E-7.5] Elite Evolution Additive
+409110	White Kalbus Klein
+409111	Summons White Kalbus Klein, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+409112	Puppy Cell Alpha
+409113	Summons Puppy Cell Alpha, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+409114	Growing Puppy I
+409115	Summons Growing Puppy I, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+409116	Growing Puppy II
+409117	Summons Growing Puppy II, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+409118	Growing Puppy III
+409119	Summons Growing Puppy III, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+409120	Growing Puppy IV
+409121	Summons Growing Puppy IV, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+409122	Growing Puppy V
+409123	Summons Growing Puppy V, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+409124	Growing Puppy VI
+409125	Summons Growing Puppy VI, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+409126	Orange Cell Alpha
+409127	Summons Orange Cell Alpha, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+409128	Chubby Cat
+409129	Summons Chubby Cat, a companion pet.
+409130	Pitbull Terrier
+409131	Summons Pitbull Terrier, a companion pet.
+409132	Fluffy Panda
+409133	Summons Fluffy Panda, a companion pet.
+409134	Big White Full Moon Rabbit
+409135	Summons Big White Full Moon Rabbit, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+409136	Big Black Full Moon Rabbit
+409137	Summons Big Black Full Moon Rabbit, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+409138	Big Gray Full Moon Rabbit
+409139	Summons Big Gray Full Moon Rabbit, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+409140	Jack-o-Lantern of Earth
+409141	Summons Jack-o-Lantern of Earth, a companion pet.
+409142	Jack-o-Lantern of Fire
+409143	Summons Jack-o-Lantern of Fire, a companion pet.
+409144	Jack-o-Lantern of Water
+409145	Summons Jack-o-Lantern of Water, a companion pet.
+409146	Jack-o-Lantern of Wind
+409147	Summons Jack-o-Lantern of Wind, a companion pet.
+409148	Jack-o-Lantern of Darkness
+409149	Summons Jack-o-Lantern of Darkness, a companion pet.
+412640	Target of target frame
+412641	Boss health bar at the top
+412642	Monster cast bar
+412643	Warn before long buffs end
+412644	Out-of-range skills shown red
+412645	Buffs on party frames
+412646	Personal combat log
+412647	Free slots on bag tabs
+412648	Offer Repair All at vendors
+412649	Sell Junk: highest grade sold
+412650	Hide ignored players everywhere
+412651	Party members on the map
+412652	Reborn-style tooltips
+412653	Patch notes after an update
+412654	Daily checklist
+412655	Event countdown
+412656	First-time tips
+412657	Pet care reminder
+412658	Mute while in the background
+412659	Low frame rate in the background
+412660	Interface sound volume
+412661	Skill sound volume
+412662	Ambience volume
+412663	Offer the crash file after a crash
+413200	Target's target
+413201	You
+413202	Interrupted
+413203	%s ends in %d s
+413204	Boss
+413205	Mid-boss
+413206	Casting
+413400	Combat Log
+413401	Your last 50 hits, dealt and taken
+413402	All
+413403	Dealt
+413404	Taken
+413405	Time
+413406	Skill
+413407	Target / Attacker
+413408	Amount
+413409	Clear
+413410	No hits yet.
+413411	The combat log is off. Turn it on in Extras (/extras).
+413412	Normal attack
+413413	CRIT
+413414	MISS
+413415	Unknown
+413416	Mount / Wings
+413417	You have no mount or wings you can use here.
+413418	Summon
+413419	You
+413420	Dealt in log: %s
+413421	Taken in log: %s
+413600	Off
+413601	Normal gear
+413602	Up to Divine
+413603	Up to Rare
+413604	Up to Elite
+413610	Sell Junk
+413611	Selling %d/%d
+413612	Sell %d items (%s) to the vendor for about %s Heim? Locked, enchanted, socketed and ranked items are kept.
+413613	Nothing to sell at this grade (%s). Locked, enchanted, socketed and ranked items are always kept.
+413614	Sold %d items for %s Heim.
+413615	Sell Junk stopped after %d of %d items.
+413620	Some of your worn gear is below 20%% durability. Repair everything for %s Heim?
+413640	Take All
+413641	Taking %d/%d
+413642	Took the attachments of %d letters.
+413643	No letters with attachments to take.
+413644	Take All stopped after %d letters.
+413820	Gear set %d (%d items): click to wear it. Shift+click or right-click saves what you wear now.
+413821	Gear set %d is empty. Shift+click or right-click saves what you wear now.
+413822	Gear set %d saved (%d items).
+413823	Gear set %d is empty. Shift+click its button on the Character window or type /gearset save %d.
+413824	Putting on gear set %d...
+413825	Gear set %d is on.
+413826	Gear set %d: %d of %d items are on.
+413827	Not in your bag: %s
+413828	Already changing gear, please wait.
+413829	Could not put on: %s
+413830	/gearset 1-5 wears a set, /gearset save 1-5 saves what you wear, /gearset clear 1-5 empties one, /gearset list shows them.
+413831	Gear set %d: %d items
+413832	Gear set %d cleared.
+413833	You are not wearing anything to save.
+413834	Gear set %d is already on.
+413835	Your bag is full, so %s could not be moved.
+413836	Gear cannot be changed right now.
+413837	Gear set %d: empty
+413840	Next enchant: +%d -> +%d
+413841	Already at the highest enchant level (+%d).
+413842	The next enchant does not change this item's attack, defence or options.
+413843	Values if the enchant succeeds.
+414000	No one has whispered you yet.
+414001	There is no room left in this line for an item link.
+414002	Ignore
+414003	Chat tabs
+414004	New custom tab
+414005	Custom 1
+414006	Custom 2
+414007	Edit %s
+414008	Remove this tab
+414010	Normal chat
+414011	Party
+414012	Guild
+414013	Whispers
+414014	Shouts
+414015	Global
+414016	Channel
+414017	System messages
+414018	Trade lines (WTS/WTB/WTT)
+414200	Find an NPC...
+414201	No NPC here matches
+414202	+%d more
+414203	Pin note (optional):
+414204	Map pin placed
+414205	Map pin removed
+414206	This map already has %d pins. Remove one first.
+414207	Map pin
+414208	%s - click: walk here, right-click: remove
+414209	Ctrl+click: place a pin    Right-click a pin: remove it
+414210	Favourites
+414211	Added to favourites: %s
+414212	Removed from favourites: %s
+414213	Click to walk to this objective
+414214	No location known for this objective
+414215	That is on another map: %s
+414216	You cannot walk there from here
+414400	Compared with ring %d:
+414401	Ring slot %d is empty
+414410	Set pieces (%d/%d equipped)
+414411	%s (equipped)
+414412	%s (in bag)
+414413	Set pieces: %d equipped, %d in bag, %d missing
+414600	Patch Notes
+414601	What changed in the latest client updates
+414602	New
+414603	No patch notes yet. They appear here after the launcher updates the game.
+414604	Update
+414605	Fix
+414606	Event
+414607	News
+414620	Daily Checklist
+414621	What you have done today
+414622	Today
+414623	Daily Log reward
+414624	Claimed
+414625	Waiting to be claimed
+414626	Not tracked
+414627	Daily quests
+414628	%d done, %d in progress
+414629	Guild daily quests
+414630	%d / %d done
+414631	Cursed Tower runs (this PC)
+414632	%d today
+414633	Bingo
+414634	Waymarker Contracts
+414635	Upcoming events
+414636	Open now, %s left
+414637	In %s
+414638	No events scheduled
+414639	Server time %s
+414650	Cursed Tower
+414651	Corrupted Temple
+414652	Temple of Blood
+414653	Crystal Pillar
+414654	Town Invasion
+414655	Battle of Mondschein
+414660	%s in %s
+414661	%s open - %s left
+414700	Tip: right-click an item in your bag to use or equip it.
+414701	Tip: drag a learned skill onto your action bar to use it.
+414702	Tip: the map marks quest givers, portals and where you are.
+414703	Tip: pick a quest and press Track to follow it on screen.
+414704	Tip: your stats and gear live here. Level-up points are spent here too.
+414705	Tip: keep your pet fed. A hungry pet can only be summoned in a village.
+414720	Your pet is hungry (food %d%%). Feed it soon.
+414721	Your pet is out of food. Feed it soon.
+414722	Your pet's loyalty is low (%d%%).
+414800	Key presets: /keys save [name], /keys load [name], /keys list, /keys folder
+414801	Key bindings saved as preset %s.
+414802	Could not save key preset %s.
+414803	Key preset %s loaded. Your key bindings are updated.
+414804	No key preset named %s. Type /keys list to see your presets.
+414805	%s is not a key preset file.
+414806	Preset names can use letters, numbers, - and _ (up to 32 characters).
+414807	Your key presets: %s
+414808	You have no key presets yet. Type /keys save [name] to make one.
+414809	Finish setting the key in the Key Settings window first.
+414810	Key bindings are not ready yet. Try again in a moment.
+414811	Opened the key preset folder. Copy preset files in or out of it to share them.
+414820	The game closed because of an error last time (%s). Open the folder with the crash report so you can attach it to a bug report?
 600410	[Enhancement] Polka Dot Sunbrella Costume
 600411	Victor's Golden Flag
 406809	Paladin Wedding Costume (Unlimited)
