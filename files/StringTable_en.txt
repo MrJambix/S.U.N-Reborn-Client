@@ -38109,6 +38109,24 @@ start
 26665	[E-7.5 to E-8] Elite Evolution Additive
 26667	Guardian Crystal Lv.8
 26669	Destruction Crystal Lv.8
+59800	Potion Bag
+59801	Potion Bag: 60 slots for potions only. Put them on the action bar and drink straight from here. Depositing and drinking need Premium.
+59802	Deposit All
+59803	Sort
+59804	Premium: deposit and drink
+59805	Without Premium you can only take potions out
+59806	Only potions can go in the Potion Bag.
+59807	The Potion Bag is full.
+59808	Putting potions in the Potion Bag or drinking from it needs Premium.
+59809	Potion Bag: %d stacks moved in, %d topped up.
+59810	Potion Bag: %d stacks moved in, %d topped up. %d did not fit.
+59811	There are no potions in your bag to move.
+59812	The Potion Bag is not available.
+59813	That item is in use and can't go in the Potion Bag.
+59814	You can't use the Potion Bag right now.
+59815	That didn't work. Try again.
+59816	Please wait a moment before trying that again.
+59817	Potions
 181974	[E-9] Peruna
 181975	[E-9] Tiama
 181976	[E-9] Kama
@@ -38370,4 +38388,170 @@ start
 408091	Sold by the Seal Broker for W-Coin: 70 W-Coin per Reborn Seal, taken from your W-Coin balance. The Seals go straight into your bag.
 408092	Reborn Seal (90 R-Coin)
 408093	Sold by the Seal Broker for R-Coin: 90 R-Coin per Reborn Seal, taken from your R-Coin balance. The Seals go straight into your bag.
+409200	Could not reach the server to delete the character. Please try again.
+409250	How many? (1 - %d)
+409251	Sell %s? Shift + right-click sells without asking.
+409252	Right-click a bag item to sell it (asks first). Shift + right-click sells at once.
+409253	Reset every option to its default? Nothing changes until you press Apply.
+409254	All options
+409255	This page
+409800	Battle Rotation
+409801	Skills it may use
+409802	never pressed
+409803	What it attacks when you have nothing selected
+409804	Heals and buffs party members in reach
+409805	Saved as you change it, not by Save
+409806	Area skills wait for this many enemies
+409980	Heal at HP
+409981	Defend at HP
+409982	Mana skill at MP
+409983	never
+409984	Area skills from
+409985	%d enemies
+409986	Picks targets
+409987	what hits me
+409988	what hits the party
+409989	anything in reach
+409990	Party heals / buffs
+409991	on
+409992	off
+410800	Compared with equipped:
+410801	Nothing equipped in this slot
+410802	Equipment Grade
+410803	No stat differences
+410804	...and %d more
+410805	%+dP
+410900	Search items
+410901	Search quests
+410902	Stopped tracking %s: up to %d quests can be tracked.
+410903	No quests match.
+411000	Session Stats
+411001	Loot, EXP and damage since you logged in.
+411002	Loot
+411003	Progress
+411004	Damage
+411005	Reset
+411006	Reset all
+411007	Heim
+411008	Time
+411009	Item
+411010	Count
+411011	Nothing picked up yet.
+411012	Heim this session
+411013	Heim per hour
+411014	Session time
+411015	EXP gained
+411016	EXP per hour
+411017	Next level in
+411018	Monsters killed
+411019	Levels gained
+411020	You
+411021	Summons
+411022	Total damage
+411023	DPS, current fight
+411024	DPS, last fight
+411025	Fight length
+411026	Biggest hit
+411027	Hits / critical hits
+411028	Normal attack
+411029	No damage dealt yet.
+411030	Reward
+411031	Quest
+411200	Zoom in (mouse wheel)
+411201	Zoom out (mouse wheel)
+411210	Dead
+411211	Offline
+411212	Out of range
+411213	Out of range (%s)
+411700	Death Recap
+411701	Last hits before you fell
+411702	Normal attack
+411703	Unknown
+411704	Total damage taken: %s
+411705	%d.%d s ago
+411800	Battle Rotation
+411801	Next: %s
+411802	Basic attack
+411803	Waiting for a target
+411804	Waiting while you move
+411805	Placing a ground skill
+411806	Nothing in reach
+411807	%s (your list)
+411808	Deciding...
+411810	Ready
+411811	Cooldown %ds
+411812	Out of range
+411813	Not enough MP
+411814	Needs a target
+411815	Switched off
+411816	Already transformed
+411817	Summon already out
+411818	Already on the target
+411819	Buff still active
+411820	Saving MP
+411821	Not needed now
+411822	Just cast
+411823	Cannot use right now
+411824	Saved for a tough fight
+412000	Locked: %s
+412001	Unlocked: %s
+412002	%s is locked. Alt + right-click it in your bag to unlock it.
+412003	This item cannot be locked.
+412004	You can lock up to %d items.
+412005	Expiring within 24 hours: %s
+412006	and %d more
+412007	%dh %02dm
+412008	%dm
+412009	Gear about to break
+412010	%s - %d/%d durability
+412011	Have it repaired before it breaks.
+412300	Trade
+412301	%s is online
+412302	%s went offline
+412303	%s (guild) is online
+412304	%s (guild) went offline
+412305	%s is not nearby. Inspect needs them in sight.
+412310	Whisper
+412311	Inspect
+412312	Invite to party
+412313	Add friend
+412500	Newer client features. Click a row to change it.
+412501	On
+412502	Off
+412503	Features
+412504	Character settings
+412505	Keeps window positions and chat size for each character.
+412506	Key bindings: use the per-character tick in Key Settings.
+412507	Copy settings from another character...
+412508	No other character on this PC has saved settings yet.
+412509	Copy
+412510	Click again to copy
+412511	Copied window positions and chat size from %s.
+412512	Could not copy the settings of %s.
+412513	Settings in use: %s
+412514	All characters share the same settings.
+412515	Your settings follow the character you play.
+412516	Turn on 'Save settings per character' first.
+412517	Window positions and chat size are now saved for %s.
+412600	Death recap after dying
+412601	Low HP warning
+412602	Low HP warning at %d%%
+412603	Low HP warning sound
+412604	Cooldown numbers on skill bar
+412605	Hide other players' damage numbers
+412606	Hide other players' skill effects
+412607	Merge multi-hit damage numbers
+412608	Highlight new items in bag
+412609	Colour ground items by grade
+412610	Light beam on rare drops
+412611	Warn about expiring items
+412612	Warn before gear breaks
+412613	Time on chat lines
+412614	Trade chat tab
+412615	Keep chat when changing map
+412616	Friend online notices
+412617	Guild online notices
+412618	Save settings per character
+412619	Battle Rotation status
+412630	Extras
 end
