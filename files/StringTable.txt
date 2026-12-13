@@ -18055,8 +18055,8 @@ start
 48653	A box containing skins for two kinds of weapons from Fallen Nornir.
 45605	Core of Light and Darkness
 46605	"Magical core that can be found in the West, the birthplace of the Corrupted Temple.\nTradable for Ancient Corrupt Weapons."
-46599	A particle of magic presumed to be a fragment of the source.\nTradable for Incomplete Corrupt Weapon.
-46600	A magic ingredient that possesses the powers of both creation and destruction.\nTradable for Corrupt Weapon.
+46599	A particle of magic presumed to be a fragment of the source.\nRight-click to deposit it as Light and Darkness currency (1 point).
+46600	A magic ingredient that possesses the powers of both creation and destruction.\nRight-click to deposit it as Light and Darkness currency (10 points).
 203328	・・!(The gladiator seems to have something to tell you.)
 203329	"・・ Every night, the Corrupted Temple waits for you...."
 203330	"・・ Every night, the Corrupted Temple waits for you...."
@@ -37361,6 +37361,8 @@ start
 408772	Ice Pop Scythe (Weapon Skin)
 408773	Ice Pop Blaster (Weapon Skin)
 408774	Ice Pop Arcblade (Weapon Skin)
+408780	Light and Darkness
+408781	Particles (1 point each) and Sources (10 points each) of Light and Darkness, deposited. Spent at the Corrupt Weapon and Chaos Eye exchanges and on crafting.
 409100	Crystals
 409101	[E-6.5 ≧ E-7] Elite Evolution Additive
 409102	[E-7 ≧ E-7.5] Elite Evolution Additive
@@ -37435,6 +37437,8 @@ start
 413204	Boss
 413205	Mid-boss
 413206	Casting
+413207	Boss health bar
+413208	Drag to move. Right-click to reset.
 413400	Combat Log
 413401	Your last 50 hits, dealt and taken
 413402	All
@@ -37595,6 +37599,208 @@ start
 414810	Key bindings are not ready yet. Try again in a moment.
 414811	Opened the key preset folder. Copy preset files in or out of it to share them.
 414820	The game closed because of an error last time (%s). Open the folder with the crash report so you can attach it to a bug report?
+415000	S.U.N Reborn Hub
+415001	Every Reborn window and tool in one place. Click a tile to open it.
+415002	The command on the right of each tile does the same in chat. Type /hub to open this window.
+415003	Click again to confirm.
+415010	Windows
+415011	Combat and progress
+415012	Quests
+415013	Travel and gear
+415014	Settings
+415015	Help and support
+415020	Fashion Wardrobe
+415021	Choose the looks your character shows. Premium.
+415022	Zard Bag
+415023	Keep your zards apart from your main bag.
+415024	Potion Bag
+415025	60 slots for potions, apart from your main bag. Premium.
+415026	Extras
+415027	Turn the newer client features on or off.
+415028	Session Stats
+415029	Loot, EXP and damage since you logged in.
+415030	Combat Log
+415031	Your last 50 hits dealt and taken.
+415032	Daily Checklist
+415033	What is left to do today.
+415034	Patch Notes
+415035	What changed in the latest update.
+415036	Next Quest
+415037	Tells you in chat what to do next and where.
+415038	Auto Questing
+415039	Auto-hunting follows your main and side quests. Needs the Full Auto-Hunting Scroll.
+415040	Mount / Wings
+415041	Mount or dismount, or spread or fold your wings.
+415042	Gear Sets
+415043	Wear a saved set, or save what you are wearing now.
+415044	Key Presets
+415045	Save your key bindings to a slot and load them back later.
+415046	Support Report
+415047	Writes a report file for support and copies a short summary.
+415048	File Check
+415049	Makes a list of your game files for support to check.
+415050	Problem Reports
+415051	A short report about one kind of problem, for support.
+415060	On
+415061	Off
+415062	Wear
+415063	Save
+415064	Load
+415065	List
+415066	Open folder
+415067	Movement
+415068	Skills
+415069	Connection
+415070	Performance
+415071	Looks
+415080	Snapping back or rubber-banding while moving.
+415081	Skills that will not cast or get refused.
+415082	Lag spikes, freezes or disconnects.
+415083	Low FPS, stutter or long loading.
+415084	Gear, costumes or wings that do not show.
+415085	Puts on this saved set.
+415086	Saves what you are wearing now into this set.
+415087	Lists your saved sets in chat.
+415088	Saves your current key bindings in this slot.
+415089	Loads the key bindings saved in this slot.
+415090	Lists your saved key presets in chat.
+415091	Opens the presets folder, to share them with friends.
+415092	Turns Auto Questing on for your auto-hunting.
+415093	Turns Auto Questing off.
+415400	Premium
+415401	Collected %d / %d
+415402	%dd %dh left
+415403	%dh %dm left
+415404	%dm left
+415405	Lv. %d
+415406	Costume
+415407	Weapon
+415408	Nothing picked. Choose a look from the list.
+415409	Nothing equipped here.
+415410	Hides your helmet. Only your look changes.
+415411	Hides your wings. Only your look changes.
+415412	Shows your gear instead of your costume.
+415413	Shows the weapon you really hold, without a weapon look or skin.
+415414	Collected shows the looks you own. All shows every look for your class.
+415415	Sort the list by name or by level.
+415416	Type to find a look by name.
+415417	Click to wear this outfit. Right-click to save what you wear now. Ctrl+right-click to clear it.
+415418	Pick a look in the list first.
+415419	You are already showing this look.
+415420	Nothing to remove here.
+415421	Shows the selected look on your character.
+415422	Takes the look off this slot. Your own gear shows again.
+415423	Switch to All to see every look for your class.
+415424	Choose which weapons or armour pieces the list shows.
+415425	Clear the search.
+415426	With Premium you can wear every look for your class.
+415427	Looks you have collected for this character's class, out of every look it can wear.
+415428	Showing
+415429	Clear the search to see every look.
+415600	Strength
+415601	Dexterity
+415602	Vitality
+415603	Intelligence
+415604	Spirit
+415606	Stat Points
+415607	Attack Power
+415609	Accuracy
+415610	Critical Chance
+415611	Critical Damage
+415612	Critical Damage Bonus
+415613	Attack Speed
+415614	Movement Speed
+415615	Defense
+415617	Evasion
+415618	Critical Chance Against You
+415620	Raises the basic damage of your attacks.
+415621	Raises your accuracy, attack speed and critical chance.
+415622	Raises your max HP, HP recovery, defense and evasion.
+415623	Raises your skill power and makes your skills cast faster.
+415624	Raises your max MP/SP, MP/SP recovery and how long your debuffs last on enemies.
+415625	Raises critical chance, critical damage, Heim found and your chance of better item rolls. High Luck also lowers your defense and resistances.
+415626	Points you can spend with the + buttons. Nothing changes until you press Apply.
+415627	The damage range of your normal attacks, before the target's defense.
+415628	Extra attack power from gear options and buffs.
+415629	Your chance to land a hit. The target's evasion works against it.
+415630	Your chance to land a critical hit.
+415631	Extra damage added to each critical hit.
+415632	How much harder your critical hits land, in percent.
+415633	How fast your normal attacks swing. Higher is faster.
+415634	How fast you move on foot. 100 is normal speed.
+415635	Lowers the physical damage you take.
+415636	Extra defense from gear options and buffs.
+415637	Your chance to avoid an enemy's attack.
+415638	Changes how often enemies land critical hits on you. Lower is better.
+415639	Extra elemental damage added to your attacks. The target's resistance to that element lowers it.
+415640	Lowers the damage you take from this element.
+415641	A score for the gear you wear. Better gear scores higher.
+415642	Add one point. Hold to keep adding.
+415643	Take back a point you have not applied yet.
+415644	Spends the points you added. This cannot be undone.
+415650	Current: %d   (base %d, gear and buffs %+d)
+415651	Current: %d%%   (base %d%%, gear and buffs %+d%%)
+415652	Current: %d
+415653	Current: %d%%
+415654	Current: %d to %d
+415655	Highest possible: %d
+415656	Highest possible: %d%%
+415657	Not applied yet: +%d
+415658	Also gives:
+415659	Points spent on Luck: %d of %d
+415660	Available: %d
+415661	Current: %s
+415662	You have reached the highest possible value.
+415663	Includes +%d%% from Luck
+415670	Milestones:
+415671	Fortune's Child (%d Luck): %d%% more Heim
+415672	Lady Luck (%d Luck): Lucky Chance doubled
+415673	Blessed by the Gods (%d Luck): Luck no longer lowers defense or resistances
+415680	Reborn Stats
+415681	Hover a row to see what it does
+415682	Penetration
+415683	Cleave
+415684	Double Strike
+415685	Composure
+415686	Toughness
+415687	Fortitude
+415688	Focus
+415689	Efficiency
+415690	Tenacity
+415691	Spirit Drain
+415692	Substats grow as their main stat goes up.
+415700	Skill Damage
+415701	Raises the damage of your skills, in percent.
+415702	Skill Power
+415703	Extra power added to your skills.
+415704	Buff Duration
+415705	Makes the buffs you cast last longer.
+415706	Debuffs on You
+415707	Shortens the debuffs enemies put on you.
+415708	Your Debuffs
+415709	Makes the debuffs you put on enemies last longer. Spirit raises it.
+415710	Crowd Control Resist
+415711	Chance to shrug off stuns, knockdowns and other crowd control. Tenacity from Spirit adds to it.
+415712	Max Damage Chance
+415713	Chance for a hit to deal the top of its damage range.
+415714	Crafting Bonus
+415715	Raises your success chance when crafting.
+415716	Heim Gain
+415717	Extra Heim from monsters.
+415718	EXP Gain
+415719	Extra experience from monsters.
+415800	Slots %d / %d
+415801	No event items right now.
+415802	Right-click or drag an item to move it to your bag.
+415803	Refresh
+416000	Search this shop
+416001	No wares here match your search.
+416002	%s %s
+416003	Not enough
+416010	Search this category
+416011	Click an item to try it on. Right-click adds it to your cart.
+416012	Nothing in this category matches your search.
+416200	Appearance: %s
 600410	[Enhancement] Polka Dot Sunbrella Costume
 600411	Victor's Golden Flag
 406809	Paladin Wedding Costume (Unlimited)
