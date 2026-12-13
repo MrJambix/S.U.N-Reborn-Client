@@ -37641,6 +37641,8 @@ start
 415049	Makes a list of your game files for support to check.
 415050	Problem Reports
 415051	A short report about one kind of problem, for support.
+415052	Field Bosses
+415053	Respawn times and maps of field bosses and lucky monsters.
 415060	On
 415061	Off
 415062	Wear
@@ -37801,6 +37803,23 @@ start
 416011	Click an item to try it on. Right-click adds it to your cart.
 416012	Nothing in this category matches your search.
 416200	Appearance: %s
+416400	Field Bosses
+416401	How long each field boss and lucky monster takes to come back, and where to find it.
+416402	The timer starts when the monster is defeated.
+416403	All
+416404	Bosses
+416405	Lucky Monsters
+416406	This Map
+416407	Monster
+416408	Location
+416409	Respawns every
+416410	Boss
+416411	Lucky
+416412	h
+416413	m
+416414	No field boss or lucky monster on this map.
+416415	Here
+416416	chance to appear
 600410	[Enhancement] Polka Dot Sunbrella Costume
 600411	Victor's Golden Flag
 406809	Paladin Wedding Costume (Unlimited)
