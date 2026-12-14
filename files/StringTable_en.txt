@@ -39237,4 +39237,6 @@ start
 412618	Save settings per character
 412619	Battle Rotation status
 412630	Extras
+417150	Fortune's Favor
+417151	Permanently increases Luck by %s.
 end
