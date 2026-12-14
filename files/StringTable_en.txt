@@ -37637,6 +37637,8 @@ start
 415051	A short report about one kind of problem, for support.
 415052	Field Bosses
 415053	Respawn times and maps of field bosses and lucky monsters.
+415054	Bestiary
+415055	What every monster drops, and the cube recipes.
 415060	On
 415061	Off
 415062	Wear
@@ -37814,6 +37816,38 @@ start
 416414	No field boss or lucky monster on this map.
 416415	Here
 416416	chance to appear
+416600	Bestiary
+416601	What every monster can drop, and what the cube can make.
+416602	Drops are shown by how often they turn up, not exact chances. Event bonuses are not included.
+416603	Monsters
+416604	Cube Recipes
+416605	Search monsters or items
+416606	Search recipes or items
+416607	All
+416608	Bosses
+416609	Lucky
+416610	This map
+416611	Common
+416612	Uncommon
+416613	Rare
+416614	Very rare
+416615	Lv.
+416616	Boss
+416617	Lucky
+416618	Elite
+416619	Found in:
+416620	No monsters match.
+416621	Pick a monster to see what it can drop.
+416622	Materials
+416623	Result
+416624	One of these
+416625	One of %d items
+416626	Any Low Grade Zard
+416627	No recipes match.
+416628	Pick a recipe to see what goes in and what comes out.
+416629	This monster drops nothing.
+416630	Leader
+416631	Captain
 600410	[Enhancement] Polka Dot Sunbrella Costume
 600411	Victor's Golden Flag
 406809	Paladin Wedding Costume (Unlimited)
