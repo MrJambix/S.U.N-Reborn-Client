@@ -39279,4 +39279,6 @@ start
 412630	Extras
 417150	Fortune's Favor
 417151	Permanently increases Luck by %s.
+417152	Effect: Fortune follows you on every hunt. Your Luck rises as this perk levels up.
+417153	Side effect: Extra copies of this perk add no more Luck.
 end
