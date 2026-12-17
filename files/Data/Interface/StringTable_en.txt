@@ -1362,8 +1362,8 @@ start
 200702	I...I sell quality items at reasonable prices.
 200703	I...I deal in all kinds of items.
 200704	Huk! Yes, yes! What's the matter?
-200705	Do… do you want to buy something?
-200706	We… welcome.
+200705	Do... do you want to buy something?
+200706	We... welcome.
 200707	Th...thank you.
 200708	Thank you.
 200709	Goodbye.
@@ -1510,7 +1510,7 @@ start
 160105	You deserve whatever pain I give you! 
 160106	I will release you from your worthless existence!
 160108	I have awaited this moment for such a long time. May my eyes never open again.
-160109	Ah! Death!  What a sweet lovely name it is… Thank you so much.
+160109	Ah! Death!  What a sweet lovely name it is... Thank you so much.
 160201	Glory to the emperor who has granted me my magic! 
 160202	I hate all living creatures! I'll never forgive those wretched humans who betrayed me.
 160203	Cursed Mana and horrid Ether. I cannot break the chain of this curse put upon me.
@@ -1592,7 +1592,7 @@ start
 180207	For the glory of the master!
 180208	"In all events, you cannot beat the Empire."
 180209	Oh! my master...
-180301	Krrr…I am tired of guarding the gate. I'm gonna go out and fight!
+180301	Krrr...I am tired of guarding the gate. I'm gonna go out and fight!
 180302	No enemies? I want to fight!
 180303	"Worthless human, weak! I'm big and strong!"
 180304	Battle! 
@@ -1621,7 +1621,7 @@ start
 180604	Are they the bastards from the Empire?!
 180605	"Come on, you Empire bastards!"
 180606	I am not afraid of you. Because I am a member of brave Siegel Knights! 
-180607	"Now I remember. I have been dead, haven't I? At last … I can rest for a while."
+180607	"Now I remember. I have been dead, haven't I? At last ... I can rest for a while."
 180608	"I see. It is not the first death, and it will not be the last one either."
 180701	Don't be afraid. We will definitely win. 
 180702	"We should trust Ermunt and follow him.  Although its end will be death, we, Siegel Knights, are one united body."
@@ -2144,7 +2144,7 @@ start
 181004	Leave here immediately!
 181006	Go back!
 181007	Feel the pain!
-181008	By a mere...human…
+181008	By a mere...human...
 181009	You will go through more pain in the ways ahead...
 181101	Alarm!
 181102	Invader!!
@@ -2168,7 +2168,7 @@ start
 181305	Feel the power of sealing!
 181306	In the name of my lord!
 181307	K..ak...ak....
-181308	You… broke the Seal...you will pay for it…
+181308	You... broke the Seal...you will pay for it...
 201801	"If we give up this forest as well, will it be forgotten?"
 201802	The dark force is growing faster and faster. Something must be done. 
 201803	"Nice to see you. You are the rumoured Rebel Army. Just look around, the dark force is growing faster and faster around the village."
@@ -2189,11 +2189,11 @@ start
 202103	Oh...Finally we made it here! It's so wonderful! This is the end of the forest. However... nobody returns alive once they go into that cave. 
 202104	You are going to Etherain? Every soldier who has entered that cave has not returned. What is in that cave?
 202105	"You have passed through that forest and may feel like a hero, but you must turn back. I have never seen anyone return alive from the cave in front. It is a pity... they were all outstanding soldiers..."
-202201	Uhh... uhh… help.
+202201	Uhh... uhh... help.
 202202	Please...sa...save my life.
 202203	"In front, there is their chief.  Be careful of him!"
 202204	"It, It is not a creature of this forest! Those are monsters created by the Empire! You must stay alive and tell this to my chief..."
-202205	Huge..Huge monster..Ahhh… must run away... 
+202205	Huge..Huge monster..Ahhh... must run away... 
 200401	"Hey, there! We got a lot of fine merchandise here. Don't  throw away your opportunity."
 200917	Tringel may be our first base of operation. But this is more strategic location for our purpose.
 200918	I heard it is actually a quiet village where there is little traffic.
@@ -2215,7 +2215,7 @@ start
 200934	The Emperor must be crazy. It is most tragic that such a crazy person has the most power.
 200935	"As a man, I will make a wonderful life. I will volunteer to join the Liberation Army. I will have great success in my life someday."
 200936	"Z-Z-Z, Oops, I wasn't sleeping. I..I was just thinking about something."
-200937	Hmm…this is not a rural district. You should be dressed better.
+200937	Hmm...this is not a rural district. You should be dressed better.
 200938	Etherain means the hope of Rochel. This place was founded by Altheim and Roshfelt migrants who were defeated by the Empire.
 200939	Our Etherain! How beautiful it is! Feel free to look around.
 200940	"Contaminated dark Ether from the Ether Plant is killing our land. However, the scholars have found a substitute material."
@@ -2236,7 +2236,7 @@ start
 200955	Your armor looks good. Where did you buy it? Let me know.
 200956	What is Ether plant? How can it destroy our continent like this...
 200957	"I pray this village, which means Rochel's hope, will be the hope of the entire Brakion Continent someday."
-200958	Hmm… It seems spies of the Empire are increasing these days. Well..you look suspicious.
+200958	Hmm... It seems spies of the Empire are increasing these days. Well..you look suspicious.
 200959	"z-z-z...No... Nothing to report!  Aha, you startled me!"
 200960	"I am on special alert duty. If you have any questions, ask other people."
 200961	Most merchants are senior members of this village. You better not do anything to get on their bad side.
@@ -2315,10 +2315,10 @@ start
 180204	"There you are. Somehow, I have smelled a skunk!"
 180305	I protect this place. I will kill you! 
 180307	Take this!
-180311	 …Did I ? Lose?...
+180311	 ...Did I ? Lose?...
 170102	There you are! I will get your soul and dedicate it to my master! 
 170107	"Very well, I can kill you now."
-160107	"Ah, peace. I am released from my undying curse? Thank you…"
+160107	"Ah, peace. I am released from my undying curse? Thank you..."
 180402	I really hate the Dragonkin! They make stink of their own.
 180404	Kihihihi...hihi!
 180406	Come on! Be with us! 
@@ -2494,7 +2494,7 @@ start
 8274	Numpad 8
 8275	Numpad 9
 8276	Numpad .
-8277	Arrow Key→
+8277	Arrow Key->
 8278	Arrow Key← 
 8279	Arrow Key↑ 
 8280	Arrow Key↓
@@ -2680,7 +2680,7 @@ start
 9839	"Current Restrictions  %s: %d, s%s: %d"
 9840	"Restrictions upon Success  %s: %d, %s: %d"
 9836	You have entered the party.  1:1 voice chat has ended.
-9833	You have invited %s to voice Chat.  Waiting for reply…
+9833	You have invited %s to voice Chat.  Waiting for reply...
 9831	Enter the player you wish to voice chat with.
 9832	You cannot request yourself for a voice Chat.
 9039	%s
@@ -3211,10 +3211,10 @@ start
 48605	"Crystal to block strong flames of Kalbus, the general of the Death Dragon."
 48606	"Strong horn that can reduce the magical powers of Rumanka, the general of the Demon army."
 48607	Spirit of the dead that can break the dark barriers of Schwarz.
-48608	A key to the sacred treasure of the Rochel Family. Keeping this might be a good idea…
-48609	A key to the sacred treasure of the Rochel Family. Keeping this might be a good idea…
-48610	A key to the sacred treasure of the Rochel Family. Keeping this might be a good idea…
-48611	A key to the sacred treasure of the Rochel Family. Keeping this might be a good idea…
+48608	A key to the sacred treasure of the Rochel Family. Keeping this might be a good idea...
+48609	A key to the sacred treasure of the Rochel Family. Keeping this might be a good idea...
+48610	A key to the sacred treasure of the Rochel Family. Keeping this might be a good idea...
+48611	A key to the sacred treasure of the Rochel Family. Keeping this might be a good idea...
 48613	A key to open up the treasure room in Helron castle.
 48614	The diary of Oswalt's past.
 48615	A letter addressed to Schwarz from a girl who wishes for peace.
@@ -3479,7 +3479,7 @@ start
 202602	All of us should truly understand nature and soul. 
 202603	Valkyrie are so proud of being with the great nature.
 202604	May the great nature bless you.
-202605	Prolless Natoora….Don't forget the other name of Valkyrie.
+202605	Prolless Natoora....Don't forget the other name of Valkyrie.
 202606	Remember our duty to protect nature from Ether.
 202701	Hi. What business do you have at the magic laboratory?
 202702	"Hello, magic is the power to make everything come true."
@@ -3581,7 +3581,7 @@ start
 350305	Good bye.
 350306	"Next time you come, I hope you'll send me a message in advance."
 350401	Waldchen and Tringel are historic villages that have existed for a long time.
-350402	"Well, it is right everyone yearns for city life…but the only way for true learning comes from nature and books."
+350402	"Well, it is right everyone yearns for city life...but the only way for true learning comes from nature and books."
 350403	"Ha-ha! It's good to see you! I haven't seen this young man for a while. Young men seldom come here, since they'd rather being under the sun than in a library."
 350404	I hope you'll come to the library anytime you want to learn more about our predecessors.
 350405	I'm always happy to talk to a youngster.
@@ -3592,7 +3592,7 @@ start
 350505	Repairing Axes and Swords is like the life of a Berserker.
 350506	Goodbye!
 350601	"Humans are beyond my understanding, no matter how much I might try."
-350602	I should mention the names of the honorable Dragon tribes once again…
+350602	I should mention the names of the honorable Dragon tribes once again...
 350603	I can't believe it. There are so many rude people.
 350604	You should feel proud to have talked with a Dragon.
 350605	A Dragon's existence is one that knows honor and pride.
@@ -3607,7 +3607,7 @@ start
 350802	All of us should truly understand nature and soul. 
 350803	Valkyrie are so proud of being with the great nature.
 350804	May the great nature bless you.
-350805	Prolless Natoora….Don't forget the other names of Valkyrie.
+350805	Prolless Natoora....Don't forget the other names of Valkyrie.
 350806	Remember our duty to protect nature from Ether.
 350901	Hi. What business do you have at the magic laboratory?
 350902	"Hello, there. Magic is indeed the power that can accomplish anything."
@@ -4255,7 +4255,7 @@ start
 200061	What is it?
 200062	Do you have some business with me?
 200063	It's great to chat with courageous young people.
-200064	I wonder when I will be able to get out of here…
+200064	I wonder when I will be able to get out of here...
 200065	We must do something before Etherain is filled with great evil.
 200066	We can't give up this land to the Empire.
 201021	This is a never ending maze!
@@ -4498,7 +4498,7 @@ start
 400086	Fisherman's Repayment (Blue Thornfish)
 202061	The Emperial Army is causing even the good tribes turn to evil.
 202062	Our tribe abhors the Empire.
-202063	Peace to the forest… Rest to the shining spirit…
+202063	Peace to the forest... Rest to the shining spirit...
 202064	Don't forget about the friendly tribes.
 202065	Always show justice to the forest and the spirit.
 202066	It would be great to meet you again.
@@ -5294,7 +5294,7 @@ start
 202035	Must save Rarrk 
 202036	Open this cell for me
 202037	I have been captured unjustly. Save me
-202038	"Ah…, I want to live"
+202038	"Ah..., I want to live"
 155001	Billma Falks
 155002	View Cash Store
 155003	View My Gift Box 
@@ -5681,7 +5681,7 @@ start
 155248	%d 
 155249	%d 
 155250	%d 
-5066	‘Proclamation of the Liberation Army' is required for the world shout.
+5066	'Proclamation of the Liberation Army' is required for the world shout.
 45131	Emerald Seal
 45132	Sapphire Seal
 45133	Ruby Seal
@@ -6077,11 +6077,11 @@ start
 202071	"Hi, Young soldier of the glorious guidance! You remind me of those times that I traveled around the continent, when I was young. I was young and fearce, and I wasn't afraid of anything. One day when I was traveling, I happened to find an amazing place. Although I was hot-blooded, I couldn't even approach it. But now, from you, I feel the same energy that I couldn't access. If you want, I will lead you to the place myself. But, if you aren't sure, you'd better give up now."
 5761	"I can't let you go alone, because it can be very dangerous. Gather some comrades and come back."
 5762	I want to talk with the leader of your group. Go back and bring your leader.
-5763	"One of your comrades looks incapable… Go back, if you don't want him to die."
-5764	Not all of us can go at the same time… Someone must stay…
+5763	"One of your comrades looks incapable... Go back, if you don't want him to die."
+5764	Not all of us can go at the same time... Someone must stay...
 5765	Do you want to challenge?
 5766	The transportation fee is %d Heim. Do you want to go?
-5767	I can't lead the way just for this… Get me more money.
+5767	I can't lead the way just for this... Get me more money.
 1261	Forest of Beasts (Recommended Level: 90 / People: 5)
 1262	Etherain Sewer (Recommended Level: 91 / People: 6)
 1263	Frozen Palace (Recommended Level: 92 / People: 7)
@@ -6155,7 +6155,7 @@ start
 45148	Introduction of Kolon
 45149	Torn letter to Yibet
 46148	Kolon's introduction on battle training
-46149	"Although it is hard to read the letter because it's torn, a close look will reveal a picture shaped like a heart and letters that say “to Yibet”."
+46149	"Although it is hard to read the letter because it's torn, a close look will reveal a picture shaped like a heart and letters that say "to Yibet"."
 35018	[Test] For beginner
 1178	I don't need training.
 1179	I need training.
@@ -6429,7 +6429,7 @@ start
 204082	We have to click everything marked with a lock sign.
 204083	"Clicking everything may bring out some trouble, though."
 204084	You're Liberation Army.
-204085	I want to fight too…
+204085	I want to fight too...
 204086	It's nice to meet you.
 204087	Glory to the Liberation Army!
 204088	Take care.
@@ -6455,7 +6455,7 @@ start
 159055	Randomly summons ten monsters from 20~40 level range (cannot be used in the village).
 158001	Pendant of Restraint (3 monsters)
 159001	Randomly summons three monsters from 20~40 level range (cannot be used in the village).
-400132	[Tutorial Mission] Into the new world…
+400132	[Tutorial Mission] Into the new world...
 203071	Use me if you want to move to the town.
 203072	I can take you to the other villages.
 203073	Where do you want to go?
@@ -6564,7 +6564,7 @@ start
 201302	My comrades had awakened from their rest to repeat the last battle with the Empire. You're just the Imperial Army to them. Please release my comrades from their terrible nightmare.
 201303	There are five seals of the Sorcerer. Four of them are here. Please break them so that we can rest again. Eternal death is what we hope for.
 201304	"The seal is protected by an evil power, and strange mechanical devices are attached to it. You'd better be prepared before you get closer to it."
-201602	(Sigh…) People make me hope again. You'd better watch out when you pass the stone statues in front. Our great knights are kept sealed.
+201602	(Sigh...) People make me hope again. You'd better watch out when you pass the stone statues in front. Our great knights are kept sealed.
 201603	"Memory is fading day by day. Now a magic seal of soul is the only thing left.  You've come a long way, and you're the only hope we have. Go underground."
 201604	"Please handle the evil trap of the Sorcerer, and kill the captain within the deep ruins. He probably wants it too."
 25718	Dragon's Claw
@@ -6760,7 +6760,7 @@ start
 3188	Level
 3189	Level
 3190	^Platoon
-1232	<color=ffc6b383><font=m212>Please enter the numbers marked in the back of the “Matrix Secured Card” issued to you as they appear.</font></color>
+1232	<color=ffc6b383><font=m212>Please enter the numbers marked in the back of the "Matrix Secured Card" issued to you as they appear.</font></color>
 5034	Failed to recover character.
 5035	The character was not deleted.
 5036	No character to recover.
@@ -6837,7 +6837,7 @@ start
 202091	[Dead bodies look like the Imperial Army]
 202092	(Pants)
 300132	Imperial Army's Order
-301132	‘Take the contaminated blood to the hidden passage and pass it to a soldier in ambush. When you deliver…' The rest of the order is torn out. The contaminated blood is no longer with the dead assassins.
+301132	'Take the contaminated blood to the hidden passage and pass it to a soldier in ambush. When you deliver...' The rest of the order is torn out. The contaminated blood is no longer with the dead assassins.
 400137	Egg and blood of monster
 202093	"If you want to go back to the village, go find Gluer."
 1812	%d
@@ -6845,7 +6845,7 @@ start
 170001	Nothing is sweeter than blood that is full of pain.
 170002	I wonder what your blood will taste like? I can't wait.
 170003	How dare you challenge the great Dragonkin! You shall die!
-170004	"Look at you, all trapped… ha-ha-ha."
+170004	"Look at you, all trapped... ha-ha-ha."
 170005	Don't think this is the end!
 170006	The blood of the Dragonkin is the source of my power.
 170007	Making me come out here... Impressive I must say.
@@ -6900,8 +6900,8 @@ start
 170057	"You're better than I expected. But, I wonder if you can make it back alive?"
 170058	Exposed yourself? Your carelessness will cost you your life!
 170059	I clearly see your heart burning.
-170060	Where are the soldiers to protect us? Oh my…
-170061	"To the highest, the King of Immortality…."
+170060	Where are the soldiers to protect us? Oh my...
+170061	"To the highest, the King of Immortality...."
 170062	I don't want to mess up with someone with a rusty sword. 
 170063	The Death Dragon will recover the honor of the ancient Dragonkin. 
 170064	Go to hell with the curse of the Dragonkin!
@@ -6911,7 +6911,7 @@ start
 170071	"Ha, Ha, "
 170073	We'll meet again by the time my clipped wings bud out.
 170074	You dare to rebel against the Emperor?
-170075	Rebellion…? Must be rabble.
+170075	Rebellion...? Must be rabble.
 170076	You'll take your last breath before you find a way out!
 170077	I'll be glad to kill you!
 170078	You dare to make it this far. I will appreciate your courage.
@@ -6944,13 +6944,13 @@ start
 170118	What place do you think this is for you to lay foot in!!
 170119	You can't move a step unless you beat me.
 170120	Hmm . . . fresh meat!!
-170121	"Oh, my…"
+170121	"Oh, my..."
 170122	Unhh . . . I'm bored . . . .
 170123	Sleepy . . . Why do I feel so tense?
 170124	kekeke
 170125	You have to beat me to get out of here.
 170126	Too late. Death is what awaits you.
-170127	Death by a weak soul like you…
+170127	Death by a weak soul like you...
 170128	Though I die now.. My Empire will never . . . .
 170084	Who could be stupid enough to go against the Beast units?
 45153	Drake's Essence
@@ -6982,8 +6982,8 @@ start
 159059	Gains additional 50% of EXP with hunting while equipped (can equip only one; can equip with the Great Commander's Baton).
 159062	Attack Speed increased by 35%
 5556	Password has been set. You can use the lock function.
-11193	Cancel lock function\n\nCan change the lock function to “Do not use.”
-5577	The lock function has been changed to “Do not use.”
+11193	Cancel lock function\n\nCan change the lock function to "Do not use."
+5577	The lock function has been changed to "Do not use."
 158065	Additional Storage Slot
 285	Search ID/PW
 400156	Track deserter
@@ -7104,7 +7104,7 @@ start
 6030	Using an unauthorized program may cause restriction on the use of the game.\nPlease visit http://www.sunonline.co.kr/customer/inquiry/ for inquiries.
 400173	Remove the Guardian Spirit of Holy Place
 350007	[Sprit staring at you curiously]
-350008	[Spirit chirps like a bird. You sense that the spirit is “smiling.”]
+350008	[Spirit chirps like a bird. You sense that the spirit is "smiling."]
 350009	"Hot, hot~"
 350010	I hate this heat and the reptiles in this town. But as long as there's a customer! Don't get personal! Don't you agree that it's the merchant's obligation to satisfy the customer's expectations in trade? Being a merchant is tougher than you think. 
 350011	Do you need anything? It's hard to come by a merchant in a place like this. Especially a very nice merchant like myself. It's your lucky day! 
@@ -7134,7 +7134,7 @@ start
 301138	"Evidence that the secret experiment of Carl was conducted in the frozen lake. ""There is a mark near the frozen lake on the incomplete map. Catching a contaminated monster near the frozen lake may gain another piece of the map for you."""
 301139	"An evidence that the secret experiment of Carl was conducted in the frozen lake. ""We can combine the two pieces into one map."""
 301140	"A map telling the location of Carl in the north-west of the frozen lake. ""The map indicates that there's a hidden place of Carl in the northwest of the frozen lake""."
-301141	Portrait of a woman contained in the case with a lid. “Portrait of Ilma Von Briga. The lady in the portrait looks like the Hermit Mellis”.
+301141	Portrait of a woman contained in the case with a lid. "Portrait of Ilma Von Briga. The lady in the portrait looks like the Hermit Mellis".
 2361	<color=fffffe7d><font=tt12>Report Bug</color></font><return=1/><return=1/><color=ffffffff>You can report bugs.</color>
 2362	<color=fffffe7d><font=tt12>Undesirable User</color></font><return=1/><return=1/><color=ffffffff>You can report an undesirable user.</color>
 2363	<color=fffffe7d><font=tt12>Game Inquiry</color></font><return=1/><return=1/><color=ffffffff>You can send an inquiry about the game.</color>
@@ -7548,12 +7548,12 @@ start
 170026	How long will you be able to stand?
 170027	Disappear! In front of the absolute power!
 170029	You have been blessed by the death god.
-170030	Is this really the end…?
+170030	Is this really the end...?
 170034	Now is the start of the nightmare!
 170039	The nightmare never ends...
 170035	Show respect to the king!
 170036	I shall freeze you right down to your soul!
-170037	"I'll be there, waiting for you…"
+170037	"I'll be there, waiting for you..."
 170038	Death isn't far away . . . .
 1641	Proficiency Reset
 1642	%d
@@ -9295,7 +9295,7 @@ start
 203170	Goodbye.
 203171	Well done for coming all the way here.
 203172	Press F to check your friends list.
-203173	"This place has gotten a lot better. When we first moved here long ago, it was a wild, barren place. In other words, a real wasteland. Our prospects seemed so bleak back then. With Ether in abundance now though, it's become a good place to live… But this land is also coveted by the Imperial Army, it seems."
+203173	"This place has gotten a lot better. When we first moved here long ago, it was a wild, barren place. In other words, a real wasteland. Our prospects seemed so bleak back then. With Ether in abundance now though, it's become a good place to live... But this land is also coveted by the Imperial Army, it seems."
 203174	Take care of yourself.
 203175	There's an old saying that you must always think once more before you speak or do something.
 203176	I hope You're the hero Leon has been looking for.
@@ -9313,8 +9313,8 @@ start
 203188	I hope you value your life.
 203189	What do you want?
 203190	Recovery is as important as attacking.
-203191	May you be protected by Ether…
-203192	May the Ether be with you on the path you wish to walk…
+203191	May you be protected by Ether...
+203192	May the Ether be with you on the path you wish to walk...
 203193	You can get more EXP from playing as a group than from playing alone.
 203194	Welcome. Have a look at our wares.
 203195	Good bye~!
@@ -9500,7 +9500,7 @@ start
 //2008-06-20	
 158043	Proclamation of the Liberation Army (Time)
 158115	Proclamation of the Liberation Army (Number)
-159115	Shout server-wide with the ‘@@ message' command. This will consume one Proclamation of the Liberation Army.
+159115	Shout server-wide with the '@@ message' command. This will consume one Proclamation of the Liberation Army.
 //2008-06-23	
 25023	Ether Spirit
 //2008-06-24	
@@ -11920,7 +11920,7 @@ start
 303222	I found a rather cute pair of earrings from a flame sorcerer by luck today. It was when I was
 303223	heading to Crater of Blood to brag about my findings to Tina who digs accessories
 303224	"that I saw this guy. Sweet heavens! He is the most handsome guy I have ever seen! That worn up hair, those thick"
-303225	"eyebrows… those sexy lips that make me crave for a kiss… Darn, I should have asked his name… Ah!! Tina might know his name. I will ask Tina tomorrow. Oh.. I am totally lucky if I can sleep tonight…"
+303225	"eyebrows... those sexy lips that make me crave for a kiss... Darn, I should have asked his name... Ah!! Tina might know his name. I will ask Tina tomorrow. Oh.. I am totally lucky if I can sleep tonight..."
 303226	A weapon Arios was using. It is severely damaged and of no use now.
 303227	Arios' letter requesting a shipment of weapons from an Etherian merchant named Obis.
 303228	The new weapon for Arios that Obis had been contracted to craft. Anyone would kill for this weapon.
@@ -11955,10 +11955,10 @@ start
 400765	Waypoint Maintenance Work 2
 400766	Hungry Nomer
 400767	An egg that doesn't look so tasty.
-400768	That Crappy Look…(one-handed crossbow)
-400769	That Crappy Look…(one-handed crossbow)
-400770	That Crappy Look…(Ether weapon)
-400771	That Crappy Look…(Ether weapon)
+400768	That Crappy Look...(one-handed crossbow)
+400769	That Crappy Look...(one-handed crossbow)
+400770	That Crappy Look...(Ether weapon)
+400771	That Crappy Look...(Ether weapon)
 400772	Disgrace of Dragonkin! (one-handed sword)
 400773	Disgrace of Dragonkin! (one-handed sword)
 400774	Disgrace of Dragonkin! (spear)
@@ -11987,7 +11987,7 @@ start
 400797	Andre Walchen
 400885	Brewing Poison
 400886	Poisoning Turncoat
-400887	Failed Enterprise… And the Consequence
+400887	Failed Enterprise... And the Consequence
 400888	Collecting Scale
 400889	Collecting Medium
 400890	Collecting Additional Medium
@@ -12217,7 +12217,7 @@ start
 47973	Heim Box
 48973	A box full of Heims <Right-click to use>.
 158120	[Limited Edition] Spirit of the Liberator
-159120	Gains additional 50% EXP when hunting while equipped (can equip only one; can equip with the Great Commander’s Baton). 
+159120	Gains additional 50% EXP when hunting while equipped (can equip only one; can equip with the Great Commander's Baton). 
 48175	A mechanical device for projecting Ether ammunition. It can be mounted on any weapon <Double click to use>.
 41180	Adds superior bonus to weapon or armor <Double click to use>.
 7049	Failed enlist request.
@@ -12307,7 +12307,7 @@ start
 400998	Blocked Road
 400999	Scout Daniel
 401000	Thawing Ice
-401001	To Frozen Garden…
+401001	To Frozen Garden...
 401002	Escape from Trap 1
 401003	Escape from Trap 2
 401004	Escape from Trap 3
@@ -12328,7 +12328,7 @@ start
 401020	Ceaseless Chase
 401021	End of Chase
 401022	the Dragon Chieftain's Whereabouts
-401023	Into the Volcanic Mist…
+401023	Into the Volcanic Mist...
 401024	Dangerous Portal
 401025	Enemy Behind Door
 401026	Breakthrough
@@ -12549,7 +12549,7 @@ start
 303283	A cursed demonic ring.
 303284	A cursed demon spirit.
 303285	A spirit summoning orb.
-303286	Schwartz… please.. let my soul go…' The rest of it is illegible.
+303286	Schwartz... please.. let my soul go...' The rest of it is illegible.
 //퀘스트_탐색임무	
 401164	Exploring Conflict Area.
 401165	Locate the missing messenger!
@@ -14321,7 +14321,7 @@ start
 //오후 12:15 2010-04-28	
 158420	New Will of Liberators
 158421	New Ether Ring
-159420	Gains additional EXP when hunting while equipped (can equip only one; can equip with the Great Commander’s Baton). Only one Will of Liberators may be worn at a time.
+159420	Gains additional EXP when hunting while equipped (can equip only one; can equip with the Great Commander's Baton). Only one Will of Liberators may be worn at a time.
 159421	Maximum MP/SP and recovery amount increased (max 1 equipped)
 //오후 7:32 2010-04-28	
 401374	Helron Warrior
@@ -17616,7 +17616,7 @@ start
 158635	Vigor of the Coyote (12 hours)
 158636	Vigor of the Coyote (24 hours)
 //오후 3:12 2011-03-09	
-203327	…….(The gladiator's face is in the darkness under the helmet's shadow.)
+203327	.......(The gladiator's face is in the darkness under the helmet's shadow.)
 //오후 4:02 2011-03-09	
 203338	Only I can move the Flying Vessel.
 203339	Do you want to fly to Serient?
@@ -18055,15 +18055,15 @@ start
 46605	"Magical core that can be found in the West, the birthplace of the Corrupted Temple.\nTradable for Ancient Corrupt Weapons."
 46599	A particle of magic presumed to be a fragment of the source.\nTradable for Incomplete Corrupt Weapon.
 46600	A magic ingredient that possesses the powers of both creation and destruction.\nTradable for Corrupt Weapon.
-203328	……!(The gladiator seems to have something to tell you.)
-203329	"…… Every night, the Corrupted Temple waits for you...."
-203330	"…… Every night, the Corrupted Temple waits for you...."
-203331	……. (Eyes in the helmet are gazing at you in the dark.)
-203332	…… A traveler in Etherain Square....
-203333	…… A traveler in Etherain Square....
-203334	……. (Eyes in the helmet are gazing at you in the dark.)
-203335	…… Do you need an invitation from the temple?
-203336	…… Aren't you tired of hunting by now...?
+203328	......!(The gladiator seems to have something to tell you.)
+203329	"...... Every night, the Corrupted Temple waits for you...."
+203330	"...... Every night, the Corrupted Temple waits for you...."
+203331	....... (Eyes in the helmet are gazing at you in the dark.)
+203332	...... A traveler in Etherain Square....
+203333	...... A traveler in Etherain Square....
+203334	....... (Eyes in the helmet are gazing at you in the dark.)
+203335	...... Do you need an invitation from the temple?
+203336	...... Aren't you tired of hunting by now...?
 203560	Have you seen the Corrupted Temple? It's a battlefield of madness where humans and evil fight each other.
 203561	Bring me the Source of Light and Darkness and I'll give you Corrupt Fighters' Weapon in return. Prove to me your strength and patience.
 203562	More and more young soldiers are joining the Corrupted Temple night after night.
@@ -18464,11 +18464,11 @@ start
 300481	Jewel of Darkness 
 300482	Gift from the Cursed Tower
 300483	Soldier's Gift 1
-300484	Aiort’s Jewel 
+300484	Aiort's Jewel 
 300485	Soldier's Gift 2
-300486	Shiny Aiort’s Jewel 
+300486	Shiny Aiort's Jewel 
 300487	Soldier's Gift 3
-300488	Aiort’s Relic 
+300488	Aiort's Relic 
 300489	Pledge of Helron Lv.1
 300490	Pledge of Helron Lv. 2
 300491	Pledge of Helron Lv. 3
@@ -18512,19 +18512,19 @@ start
 301480	A box containing the Jewel of Darkness
 301481	Jewel with cursed energy
 301482	A special box containing the Priest's Seal
-301483	A gift box containing Aiort’s Jewel
+301483	A gift box containing Aiort's Jewel
 301484	A special jewel that can be found only in Aiort
-301485	A gift box containing Aiort’s Jewel
+301485	A gift box containing Aiort's Jewel
 301486	A special jewel that can be found only in Aiort
-301487	A gift box containing Aiort’s Relic
+301487	A gift box containing Aiort's Relic
 301488	A special artifact that can be found only in Aiort
 301489	Proof given to those who completed the Tainted Shrine mission
 301490	Proof given to those who completed the Identity of Black Ether mission
 301491	Proof given to those who completed the Desperate Resurrection Ritual mission
 301492	Proof given to those who completed Helron's Castle main mission
-301493	A gift box containing Aukra’s Jewel
+301493	A gift box containing Aukra's Jewel
 301494	The best jewel that can be found only in Helron's Castle
-301495	A gift box containing Aukra’s Jewel
+301495	A gift box containing Aukra's Jewel
 301496	The best jewel that can be found only in Helron's Castle
 301497	A gift box containing Artifacts of Helron
 301498	An artifact that can be found only in Helron's Castle
@@ -18818,8 +18818,8 @@ start
 401804	Evil of the Altar (Repeat)
 401805	Resurrected Evil (Repeat)
 401806	Evil in the Hall of Darkness (Repeat)
-401807	Aiort’s Jewel
-401808	More Aiort’s Jewels
+401807	Aiort's Jewel
+401808	More Aiort's Jewels
 401809	Power of Jewels
 401810	Evil of the Altar 2 (Repeat)
 401811	Resurrected Evil 2 (Repeat)
@@ -18834,7 +18834,7 @@ start
 401820	Evil in the Hall of Darkness 3 (Repeat)
 401821	Evil of the Altar of Darkness 3 (Repeat)
 401822	Rite-Master of Darkness (Repeat)
-401823	Aiort’s Relic
+401823	Aiort's Relic
 401824	More Artifacts of Aiort
 401825	Power of Artifacts
 401826	My treasure!
@@ -23964,9 +23964,9 @@ start
 300840	[Fortune for Today] Ask the Stars
 300841	[Latest] Imperial Army Activity Report
 300842	Mursa
-300843	Old Helron’s Sword
-300844	Old Helron’s Jewel
-300845	Old Helron’s Coin 
+300843	Old Helron's Sword
+300844	Old Helron's Jewel
+300845	Old Helron's Coin 
 300846	Elixir of Truth
 300847	Suspicious Helron Relics
 300848	Appraised Helron Relics
@@ -23984,9 +23984,9 @@ start
 301840	The [Fortune for Today] service launched to raise activity funds from the Followers of the Star.\nEven skeptics subscribe to it for its spookily accurate fortune-telling.
 301841	Labimora's report with the details of the latest activities of the Imperial Army.
 301842	A health supplement [Mursa] which can only be crafted by Dr. MD. Some even say it can bring a dead bear back to life.
-301843	"An [Old Helron’s Sword] discovered in the lower level of Helron's Castle.\nThis sword was made with an ancient, intricate technology that holds a power beyond imagination. They probably don't need it anymore."
-301844	"An [Old Helron’s Jewel] discovered in the middle level of Helron's Castle.\nThis jewel is so elaborately refined, its beauty is intoxicating. They probably don't need it anymore."
-301845	"An [Old Helron’s Coin] discovered in the upper level of Helron's Castle.\nIt looks a little worn, but you can still see an exquisite carving of a human face on it. You feel like you have seen this somewhere before. They probably don't need it anymore."
+301843	"An [Old Helron's Sword] discovered in the lower level of Helron's Castle.\nThis sword was made with an ancient, intricate technology that holds a power beyond imagination. They probably don't need it anymore."
+301844	"An [Old Helron's Jewel] discovered in the middle level of Helron's Castle.\nThis jewel is so elaborately refined, its beauty is intoxicating. They probably don't need it anymore."
+301845	"An [Old Helron's Coin] discovered in the upper level of Helron's Castle.\nIt looks a little worn, but you can still see an exquisite carving of a human face on it. You feel like you have seen this somewhere before. They probably don't need it anymore."
 301846	A mysterious potion that enables you to see through objects.
 301847	"One of the relics found in Helron's Castle. The possession of it creates some strange energy.\nSellas is said to sell the Potion of Appraisal, so put them together in the cube for combination and appraisal."
 301848	Helron's appraised relics. You'll probably need to open it to see the result. <Right-click to open>
@@ -30243,7 +30243,7 @@ start
 24265	[Rising Force] is activating.
 24266	The effect of damage increase by FP rise.
 12110	FP Charge :
-12115	per %sseconds → FP %sunits Consumption
+12115	per %sseconds -> FP %sunits Consumption
 //오후 6:03 2014-10-14
 43172	Berserker Nun Costume
 43173	[Enhancement] Berserker Nun Costume
@@ -31204,7 +31204,7 @@ start
 3983	Additives items vary depending on the equipment quantity needed to Awakening rating.
 3972	<COLOR=FFE36C0A><align=4>Equipment can reach the highest level of <RETURN=1/>Awakening can evolve into a higher-grade items.</align></COLOR>
 3975	<COLOR=FFFF0000><align=4>※주 의※<RETURN=1/>진화 시 장비의 소켓은 초기화 됩니다.<RETURN=1/>주요한 쟈드 아이템은 미리 제거를 해 주세요.</align></COLOR>
-3974	<align=4>Enchant numbers of Item will change as follows when evolution.<RETURN=1/>0 ~ 7 Enchant  →  0 Enchant<RETURN=1/>8 ~ 12 Enchant  →  7 Enchant<RETURN=1/>13 Enchant  →  11 Enchant<RETURN=1/>14 Enchant  →  12 Enchant<RETURN=1/>15 Enchant  →  13 Enchant</align>
+3974	<align=4>Enchant numbers of Item will change as follows when evolution.<RETURN=1/>0 ~ 7 Enchant  ->  0 Enchant<RETURN=1/>8 ~ 12 Enchant  ->  7 Enchant<RETURN=1/>13 Enchant  ->  11 Enchant<RETURN=1/>14 Enchant  ->  12 Enchant<RETURN=1/>15 Enchant  ->  13 Enchant</align>
 3998	Place your equipment to be strengthened through Awakening.
 3991	Right-click or drag the equipment can be Equip / Unequip
 3997	(Awakening Success Rates : 100%)
@@ -31524,11 +31524,11 @@ start
 48110	Banana Milk
 48112	Luxury Flannel
 48114	Aroma Oil
-48116	Spa Ticekt<6hours>
-48117	Spa Ticekt<12hours>
-48119	Spa Ticekt<24hours>
-48120	Spa Ticekt<48hours>
-48121	Spa Ticekt<96hours>
+48116	Spa Ticket<6hours>
+48117	Spa Ticket<12hours>
+48119	Spa Ticket<24hours>
+48120	Spa Ticket<48hours>
+48121	Spa Ticket<96hours>
 48122	Envelopes containing a ticket that can be used freely General spa for 6 hours. <Right-click to open>
 48123	Envelopes containing a ticket that can be used freely General spa for 12 hours. <Right-click to open>
 48124	Envelopes containing a ticket that can be used freely General spa for 24 hours. <Right-click to open>
@@ -32461,18 +32461,18 @@ start
 90180	키메라 알케믹 13호
 92180	키메라 알케믹 13호를 소환합니다.(소환시 옵션 부여, 친밀도 60%, 친밀도 100% 달성시 추가 옵션 부여)
 //오후 2:18 2015-07-06
-43703	[W-1 → W-2] Gladiator's Elite Evolution Additive
-43704	[W-2 → W-3] Gladiator's Elite Evolution Additive
-43705	[U-1 → U-1.5] Unique Evolution Additive
-43706	[U-1.5 → U-2] Unique Evolution Additive
-43707	[U-2 → U-2.5] Unique Evolution Additive
-43708	[E-1 → E1.5] Elite Evolution Additive
-43709	[E-1.5 → E-2] Elite Evolution Additive
-43710	[E-2 → E-2.5] Elite Evolution Additive
-43711	[E-2.5 → E-3] Elite Evolution Additive
-43712	[E-3 → E-3.5] Elite Evolution Additive
-43713	[E-3.5 → E-4] Elite Evolution Additive
-43714	[E-4 → E-4.5] Elite Evolution Additive
+43703	[W-1 -> W-2] Gladiator's Elite Evolution Additive
+43704	[W-2 -> W-3] Gladiator's Elite Evolution Additive
+43705	[U-1 -> U-1.5] Unique Evolution Additive
+43706	[U-1.5 -> U-2] Unique Evolution Additive
+43707	[U-2 -> U-2.5] Unique Evolution Additive
+43708	[E-1 -> E1.5] Elite Evolution Additive
+43709	[E-1.5 -> E-2] Elite Evolution Additive
+43710	[E-2 -> E-2.5] Elite Evolution Additive
+43711	[E-2.5 -> E-3] Elite Evolution Additive
+43712	[E-3 -> E-3.5] Elite Evolution Additive
+43713	[E-3.5 -> E-4] Elite Evolution Additive
+43714	[E-4 -> E-4.5] Elite Evolution Additive
 3639	·
 //오후 10:50 2015-07-08
 10361	비치 아이템
@@ -35999,7 +35999,7 @@ start
 409306	[E-9.5] Dark Enki
 409307	[E-9.5] Dark Kali
 409308	[E-9.5] Dark Vasto
-409309	[E-9 → E-9.5] Elite Evolution Additive
+409309	[E-9 -> E-9.5] Elite Evolution Additive
 409701	White Wings
 409702	Black Wings
 409703	Night-Hag's Wings

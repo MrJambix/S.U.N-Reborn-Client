@@ -647,7 +647,7 @@ start
 85192	Server Connection lost. [%d] \n Game has been terminated by GM.
 85193	Server Connection lost. [%d] \n Incorrect Authentication Key.
 85194	Server Connection lost. [%d] \n Duplicate Login.
-85195	Server Connection lost. [%d] \n You can¡¯t play the game any longer because you have no more pre-purchased time to play in the Premium Service.
+85195	Server Connection lost. [%d] \n You can't play the game any longer because you have no more pre-purchased time to play in the Premium Service.
 85196	Server Connection lost. [%d] \n Terminated upon request of the authentication server.
 85197	Requesting purchase
 85198	No item selected
@@ -658,9 +658,9 @@ start
 85203	Select an item.
 85204	[%s purchase failed]
 85205	Item shop: Failed
-85206	You can¡¯t use the item shop in the field.
-85207	You can¡¯t use the item shop in the battle zone.
-85208	You can¡¯t use the item shop now.
+85206	You can't use the item shop in the field.
+85207	You can't use the item shop in the battle zone.
+85208	You can't use the item shop now.
 85209	Item shop: The item is not for sale.
 85210	Item shop: The item price is not valid.
 85211	Item information has been modified.\n Please try again\nafter closing the item shop.

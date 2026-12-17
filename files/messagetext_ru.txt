@@ -150,7 +150,7 @@ StrCode	Str	FieldEnd
 417	"Бойцы армии демонов — Кровавые морозные демоны и Демоны ледяного клинка —#положили свою гордость на оборону Замёрзшего дворца. #И бреши для прорыва не было, а взять замок казалось невозможным."
 418	Но Ведущие не раз обращали невозможное в возможное,#и потому шли вперёд без страха — к новой чудесной победе.
 //070126_їлБ·SM1_іЄ·ЎАМјЗ	
-431	The Liberation Army, with a critical mission to collect information on the #Imperial ArmyЎЇs recent route heading to the Volcano and the whereabouts of the Dragonkins, is heading for the Valley of the Dragonkin where tremendous danger awaits.
+431	The Liberation Army, with a critical mission to collect information on the #Imperial Army's recent route heading to the Volcano and the whereabouts of the Dragonkins, is heading for the Valley of the Dragonkin where tremendous danger awaits.
 //070126_їлБ·SM2_іЄ·ЎАМјЗ	
 435	После первой поисковой операции в Долине драконьего рода#подозрения в отношении валькирий в Освободительной армии усилились.#Клан валькирий пытается найти источник слухов, чтобы доказать свою невиновность.
 436	Члену клана Генезии, которую охраняют Ведущие,#поручено выяснить правду об этих пугающих словах и проследить за духами.#И Генезия, чувствуя великую силу духов у подножия холма драконьего рода,#просит исследовать глубины долины.
@@ -378,7 +378,7 @@ StrCode	Str	FieldEnd
 2045	До включения тревоги мостом с энергией эфира осталась 1 секунда.
 2046	Защищено привратником.
 2047	На дереве начинают появляться трещины.
-2048	[Frozen Palace Priest: Those who chase the Ether PlantЎ¦ Such foolishness... I'll show you the Ether's power!]
+2048	[Frozen Palace Priest: Those who chase the Ether Plant... Such foolishness... I'll show you the Ether's power!]
 2049	Статуя начинает таять.
 2050	До включения сторожевой башней тревоги осталось 5 секунд.
 //061020_јіїшSM1_F1_јцБ¤	
@@ -392,13 +392,13 @@ StrCode	Str	FieldEnd
 1012	[Временный портал] магов Этерейна включён!#Теперь можно отправиться на [Снежные равнины].
 1013	Вход во [Временный портал] заперт жизнью [Капитана штурмового отряда]!
 1014	Путь перекрыт деревянной оградой и замёрзшими камнями.
-1015	The area behind the Snowflower Tree ClanЎЇs sentry looks cloudy.#It appears to be some kind of Magic Barrier.
+1015	The area behind the Snowflower Tree Clan's sentry looks cloudy.#It appears to be some kind of Magic Barrier.
 1016	Перед магическим барьером вы чувствуете вихрь ледяного сквозняка!#
-1017	The Snowflower Tree ClanЎЇs High Elementalist has appeared! You can sense the similar force as the Cliff's Magic Barrier from him.
+1017	The Snowflower Tree Clan's High Elementalist has appeared! You can sense the similar force as the Cliff's Magic Barrier from him.
 1018	Путь перекрыт замёрзшим столпом.#Столп сделан из магического вещества, и обычным образом его не разрушить.
 1019	Когда вы подходите к устройству переноса, появляются затаившиеся враги!
 1020	Замёрзший столп падает, и из него выходит дух льда!
-1021	The frozen pillar rises to block the path! It looks like weЎЇre trapped.
+1021	The frozen pillar rises to block the path! It looks like we're trapped.
 //060810јіїшSM1_F2	
 1022	Временный портал лишился силы. #Найдите способ снова включить устройство, чтобы вернуться в деревню.
 1023	Блок ворот замка замёрз, и сдвинуть его нельзя.
@@ -427,7 +427,7 @@ StrCode	Str	FieldEnd
 1045	Портал приходит в движение! Теперь можно отправиться на [Снежные равнины].
 1046	Магия Империи блокирует портал.#Чтобы перенестись, нужно включить [Временное портальное устройство] мага Этерейна!
 //061001БцЗПјц·ОSM3	
-3001	YouЎЇve explored the sewer.
+3001	You've explored the sewer.
 3002	Враг обнаружил вас и прибудет через минуту.
 3003	Враги в погоне!
 3004	Где-то слышно, как падает стена. Теперь можно пройти.
@@ -444,7 +444,7 @@ StrCode	Str	FieldEnd
 3015	Вы находите обрывок карты (3/5).
 3016	Вы находите обрывок карты (4/5).
 3017	Вы находите обрывок карты (5/5).
-3018	CanЎЇt open the seal to the portal. It seems the seal is related to a torch or a Dark Knight.
+3018	Can't open the seal to the portal. It seems the seal is related to a torch or a Dark Knight.
 3019	Чтобы включить рычаг, нужно убить искателя.
 3020	Теперь рычаг можно включить.
 3021	Печать портала сломана. Теперь можно перейти в следующую область.
@@ -458,7 +458,7 @@ StrCode	Str	FieldEnd
 3029	Осталось 2 секунды.
 3030	Стена обрушилась. Теперь можно пройти.
 3031	Осталась 1 секунда.
-3032	YouЎЇve explored the sewer. A door has been opened somewhere.
+3032	You've explored the sewer. A door has been opened somewhere.
 //20060914_јіїшј­єк№МјЗ2	
 2061	[Обмороженный демон-привратник: Во славу Обмороженного демона!]
 2062	[Демон-привратник Ледяного клинка: Во славу Демона ледяного клинка!]
@@ -484,7 +484,7 @@ StrCode	Str	FieldEnd
 2082	[Гюнтер: Шевелись! Ты, в углу, не говори, что это всё, на что ты способен!]
 2083	[Гюнтер: Хех, а неплохо. Тронь вон тот камень — откроется путь в подвал.]
 2084	[Гюнтер: Ещё раз объяснить?! Просто открой дверь, вот и всё...]
-2085	[Gunther: Heh, thanks for helping me check out this place. Maybe we'll see each other again, if you are alive until then that isЎ¦ Hehehe]
+2085	[Gunther: Heh, thanks for helping me check out this place. Maybe we'll see each other again, if you are alive until then that is... Hehehe]
 2086	[Штурмовик пал!!!!]
 2087	[Солдат-раб демонов: Чужак!!]
 2088	[Капитан Ледяного клинка Кирьен: Через эти врата никто не пройдёт.]
@@ -493,18 +493,18 @@ StrCode	Str	FieldEnd
 2091	[Обмороженный капитан Гюнтер: На этот раз я покажу вам, как надо драться!]
 2092	[Обмороженный капитан Гюнтер: Ваши прошлые бои были довольно занятны.]
 //070209_Ж©ЕНё®ѕу№МјЗ°ь·ГёЮЅГБц	
-2093	Listen. #Among the four gates, only one will lead you out.#If you choose the wrong gate, youЎЇll be caught by a horrible monster. Good luck.
+2093	Listen. #Among the four gates, only one will lead you out.#If you choose the wrong gate, you'll be caught by a horrible monster. Good luck.
 2094	Это ловушка.
-2095	Congratulations! YouЎЇve found a way out.#You can get out through the portal.#Mission completed.
+2095	Congratulations! You've found a way out.#You can get out through the portal.#Mission completed.
 2096	Мост соединён.
 //061024_јіїшSM1_F1_ГЯ°Ў	
 1047	Ледяной столп раскололся. Теперь можно пройти.
 1048	Дальше по дороге не пройти. Путь завален ледяными камнями и столпами.
 1049	Холодный ветер проносится сквозь ветви деревьев!
 //070126_їлБ·АЗ°и°оS1	
-1551	"I am Vashahart, a Mage of the Liberation Army. The recent activities of Volcano Imperial Army appear suspicious.#So, go and get information on them. YouЎЇd better be careful, because security here is very tight."
-1552	Our mission is to get secret information on the Volcano Imperial Army!#You have to get it, because you canЎЇt go back if you donЎЇt complete the mission.
-1553	YouЎЇll have to meet Vashahart first in order to move to the Volcano area.
+1551	"I am Vashahart, a Mage of the Liberation Army. The recent activities of Volcano Imperial Army appear suspicious.#So, go and get information on them. You'd better be careful, because security here is very tight."
+1552	Our mission is to get secret information on the Volcano Imperial Army!#You have to get it, because you can't go back if you don't complete the mission.
+1553	You'll have to meet Vashahart first in order to move to the Volcano area.
 1554	Блок с шумом начинает вращаться, и мост у входа поднимается.
 1555	Переходя мост, вы чувствуете что-то злое.
 1556	Мост соединён.
@@ -515,7 +515,7 @@ StrCode	Str	FieldEnd
 1562	Если опустить рычаг, мост на той стороне придёт в движение.#Однако рычаг, похоже, вскоре вернётся, и его придётся опустить снова.
 1563	Прошло слишком много времени, и мост снова поднимается.
 1564	Мост закреплён.
-1565	You canЎЇt go farther because of the dark smoke and unknown Magic Barrier.#You feel something evil over the hill right next to you.
+1565	You can't go farther because of the dark smoke and unknown Magic Barrier.#You feel something evil over the hill right next to you.
 1566	В тёмном дыму чувствуется подозрительное движение.
 1567	Когда [Стражники Лавовой долины] убиты, у прежде закрытого входа появляются враги.
 1568	Когда [Рыцарь-хранитель рыцарей-дрейков] убит, тёмный дым и магический барьер исчезают, открывая дорогу.
@@ -523,18 +523,18 @@ StrCode	Str	FieldEnd
 1571	Тёмный дым снова преграждает путь.
 1572	Мост приходит в движение.
 1573	Приближаются дрейки!! Из-за плохой видимости это опасно.
-1574	The pillar made of Dragon bone is blocking the road, and you canЎЇt go back.
+1574	The pillar made of Dragon bone is blocking the road, and you can't go back.
 1575	Столп из драконьей кости связан с драконьим родом и печатью жизни.#Другого способа, кроме как убить их, нет.
 1576	Когда [Драконий род Лавовой долины] убит, столп из драконьей кости рушится.
 1577	Вижу, вы не из здешних.#Меня схватили за то, что я отвернулся от Драконов Смерти, и уже собирались отправить в Империю. Спасибо.
-1578	I am Rotools. I was a member of the Death Dragons,#but I couldnЎЇt stand the EmpireЎЇs vicious behavior against our tribe and so betrayed the Empire...#There's no need for the hostility.
-1579	I can eliminate that dragon-bone pillar over there now that the Dragonkin guard is gone.#Still, be careful since itЎЇs certain that the security outside has become tighter.
-1580	And IЎЇll tell you one thing in return for your help.#ThereЎЇs a rumor that the [Valkyrie] have recently contacted the [Death Dragon]. Of course, itЎЇs not confirmed yet...#The rumor says the [Valkyrie] know about the power of the [Spirits of the Valley of the Dragonkin].
+1578	I am Rotools. I was a member of the Death Dragons,#but I couldn't stand the Empire's vicious behavior against our tribe and so betrayed the Empire...#There's no need for the hostility.
+1579	I can eliminate that dragon-bone pillar over there now that the Dragonkin guard is gone.#Still, be careful since it's certain that the security outside has become tighter.
+1580	And I'll tell you one thing in return for your help.#There's a rumor that the [Valkyrie] have recently contacted the [Death Dragon]. Of course, it's not confirmed yet...#The rumor says the [Valkyrie] know about the power of the [Spirits of the Valley of the Dragonkin].
 1581	Это всё, что я знаю. Остальное выясняйте сами. Берегите себя.
-1582	The bridge isnЎЇt moving, and you feel something evil foreboding.
+1582	The bridge isn't moving, and you feel something evil foreboding.
 1583	Вы чувствуете недоброе предзнаменование.
-1584	While you were collecting information, the Magic Barrier of the Volcano has been formed.#This is why the previous explorers were locked in. We canЎЇt all get out of here this way.
-1585	I feel the power of the Magic Barrier somewhere.#There should be a mage that created the Magic Barrier in the inner valley.#YouЎЇll have to find a way to kill him and get out of here.#I feel the power of the Magic Barrier on the northbound road. Please be careful.
+1584	While you were collecting information, the Magic Barrier of the Volcano has been formed.#This is why the previous explorers were locked in. We can't all get out of here this way.
+1585	I feel the power of the Magic Barrier somewhere.#There should be a mage that created the Magic Barrier in the inner valley.#You'll have to find a way to kill him and get out of here.#I feel the power of the Magic Barrier on the northbound road. Please be careful.
 1586	Местность за северным мостом кажется искажённой.#Вашахарт создал пространство переноса.
 1587	Нужно передать Вашахарту собранные сведения.
 1588	Враги напали на нас во главе с [Помощником привратника Лавовой долины].
@@ -544,7 +544,7 @@ StrCode	Str	FieldEnd
 1592	От прикосновения к [Каменной статуе дракона] тёмный магический барьер исчезает в небе.
 1593	Появились враги, охраняющие [Каменную статую дракона с магическим барьером].
 1594	Касаясь [Каменной статуи дракона с магическим барьером], вы чувствуете силу тёмного барьера, как и от этой статуи.#Похоже, поблизости есть ещё одна нераскрытая [Каменная статуя дракона].
-1595	YouЎЇve found the [Dragon's Stone Statue of Magic Barrier].
+1595	You've found the [Dragon's Stone Statue of Magic Barrier].
 1596	Когда все тёмные магические барьеры сломаны, мост соединяется.
 1597	Каменный мост движется странно.
 1598	Когда печать сломана, сила тёмной магии ощущается ещё сильнее.
@@ -555,7 +555,7 @@ StrCode	Str	FieldEnd
 1752	Появилась [Каменная статуя дракона с магическим барьером].#Печать нужно сломать быстро.
 1753	Слишком поздно. [Каменная статуя дракона с магическим барьером] призвала чудовище.
 1754	Когда маг убит, сила магического барьера исчезает.
-1755	Good job. Now youЎЇre ready to go home, but you must leave now before the enemies arrive.
+1755	Good job. Now you're ready to go home, but you must leave now before the enemies arrive.
 1756	Прибыл цербер.
 1757	После гибели [Помощника гонца рыцарей-дрейков] рядом с черепом дракона обнаруживается свиток.
 1758	В свитке сказано, что всё готово, чтобы покарать предателя Драконов Смерти в назидание другим.#Третья часть сведений получена.
@@ -567,13 +567,13 @@ StrCode	Str	FieldEnd
 1764	Когда враги убиты, каменный мост соединяется.
 1765	На рычаг наложен магический барьер, так что им может пользоваться лишь [Гонец рыцарей-дрейков].#Нужно найти и убить двух [Гонцов рыцарей-дрейков], ведь барьеров наложено два.
 1766	Вокруг чувствуется что-то странное.
-1767	YouЎЇve found the [Dragon's Stone Statue of Magic Barrier], and from it you can feel the power of the Magic Barrier.
+1767	You've found the [Dragon's Stone Statue of Magic Barrier], and from it you can feel the power of the Magic Barrier.
 1768	Гибель [Воина-хранителя рыцарей-дрейков] соединила мост.
 1769	Появился [Гонец рыцарей-дрейков].
 1770	Через некоторое время после гибели всех [Гонцов рыцарей-дрейков] печать с рычага спадает.
 1771	Приблизились [Стражники Лавовой долины].
-1772	The enemyЎЇs backups have arrived.
-1774	Due to the time delay, the enemyЎЇs backup has arrived.
+1772	The enemy's backups have arrived.
+1774	Due to the time delay, the enemy's backup has arrived.
 1775	Гибель [Огненного цербера] развеяла весь тёмный дым и открыла дорогу.
 1776	Мост рушится. Похоже на ловушку.
 1777	Прибыл цербер.
@@ -585,7 +585,7 @@ StrCode	Str	FieldEnd
 1783	Приблизился [Привратник рыцарей-дрейков].
 1784	Враги разъединили мост, чтобы отрезать путь к отступлению. Нужно спешить и найти Вашахарта.
 1785	Враги напали на нас!#Нужно спешить, пока охрану не усилили.
-1786	It appears that the enemyЎЇs backup is soon to arrive. You must kill the [Drake Knight Vice-Messenger] now.
+1786	It appears that the enemy's backup is soon to arrive. You must kill the [Drake Knight Vice-Messenger] now.
 1787	Гибель [Помощника привратника Лавовой долины] открывает ворота.
 1788	По всей округе чувствуется тёмная сила магического барьера. Нужно найти его источник.
 1789	Враги явились словно из ниоткуда.
@@ -599,11 +599,11 @@ StrCode	Str	FieldEnd
 1797	Враги напали на нас, а впереди — [Огненный цербер].#Чтобы идти дальше, нужно убить [Огненного цербера].
 1798	После того как рычаг опущен, появились враги. Но мост совсем не двигается.
 1799	Скоро здесь будут враги невероятной силы. Нужно уходить отсюда немедленно.
-1800	[Drake Knight Chasers] appeared. Since there is no chance of defeating them, youЎЇll have to run . . . and hurry.
+1800	[Drake Knight Chasers] appeared. Since there is no chance of defeating them, you'll have to run . . . and hurry.
 //070126_їлБ·АЗ°и°оS1ГЯ°Ў2	
 1801	Когда вы подходите к рычагу, появляются воины, что его охраняют.
 1802	По ту сторону моста слишком тихо. Что-то подозрительно.
-1803	The enemies awaiting in ambush have shown up. YouЎЇll have to maintain your position.
+1803	The enemies awaiting in ambush have shown up. You'll have to maintain your position.
 1804	Нападение дрейков!
 1805	За мостом виден рычаг. Похоже, именно он соединяет мост.
 1806	Охрана усилена.
@@ -612,9 +612,9 @@ StrCode	Str	FieldEnd
 1651	Засада врага. Похоже, она связана с каменным мостом.
 1652	Решётка исчезла. Теперь можно пройти.
 1653	С обрыва с оглушительным грохотом падают камни.
-1654	You canЎЇt cross the bridge. There must be a switch around here, somewhere.
+1654	You can't cross the bridge. There must be a switch around here, somewhere.
 1655	Мост движется. Теперь его можно перейти.
-1656	You see stone statues of the DragonЎЇs head around you.
+1656	You see stone statues of the Dragon's head around you.
 1657	От другой каменной статуи вы чувствуете что-то странное.
 1658	Ничего не произошло.
 1659	Вы смутно ощущаете Дракона Смерти.
@@ -622,12 +622,12 @@ StrCode	Str	FieldEnd
 1661	Нужно призвать стража Дракона Смерти. Похоже, дело в них.
 1662	Появился страж Дракона Смерти.
 1663	За дверью слышен странный звук.
-1664	You canЎЇt cross the bridge, because it's collapsed. It seems to be fixed due to power of the Death Dragon.
-1665	The bridge is collapsing. You canЎЇt cross it.
+1664	You can't cross the bridge, because it's collapsed. It seems to be fixed due to power of the Death Dragon.
+1665	The bridge is collapsing. You can't cross it.
 1666	Засада врага.
 1667	Вы чувствуете, как образуются врата измерения, ведущие куда-то.
 1668	Наружу идёт жар. На стене виден рычаг.
-1669	You feel something dangerous. YouЎЇd better watch out.
+1669	You feel something dangerous. You'd better watch out.
 1670	Это ловушка.
 1671	Первый рычаг сработал.
 1672	Второй рычаг сработал.
@@ -646,8 +646,8 @@ StrCode	Str	FieldEnd
 1685	Когда вы подходите к старейшине драконьего рода, появляются Драконы Смерти.
 1686	Драконы Смерти идут за нами.
 1687	Нужно убить Вулканического рыцаря Дракона Смерти.
-1688	You canЎЇt cross it. The faint, unidentifiable sound is getting closer.
-1689	YouЎЇre surrounded by the dark smoke of the volcano.
+1688	You can't cross it. The faint, unidentifiable sound is getting closer.
+1689	You're surrounded by the dark smoke of the volcano.
 1690	Извергается лава.
 1691	Из неё что-то вышло.
 //°жАпЗеЖГёКГЯ°ЎБцїЄён	
@@ -661,7 +661,7 @@ StrCode	Str	FieldEnd
 1156	Гуль силой алтаря поднимается в ярком столпе света!
 1157	Дверь наглухо заперта мощной силой. Возможно, стоит осмотреть алтарь.
 1158	Когда Гуль алтаря убит, из коридора с завесой духов доносится странный звук.
-1159	As you remove the spiritsЎЇ grudge, the curtain disappears to reveal a way out.
+1159	As you remove the spirits' grudge, the curtain disappears to reveal a way out.
 1160	Зал мёртвых#Злой свет призывает мертвецов.
 1161	Мертвецы пробуждаются силой магического барьера!#Чтобы уничтожить силу барьера, нужно от них избавиться.
 1162	Когда вы забираете часть Мертвецов кости, один из барьеров, призывавших мертвецов, исчезает.
@@ -690,14 +690,14 @@ StrCode	Str	FieldEnd
 1185	Со дна стоков поднимается ядовитый газ!
 1186	Путь рыцаря#Сломанная печать и алтарь пробуждают рыцарей.
 1187	Когда вы доходите до конца пути, разносится возмущённый голос#[Это ты сломал печать и помешал моим изысканиям?!]
-1188	"[IЎЇll kill you and make you into one of my death slaves!]"
+1188	"[I'll kill you and make you into one of my death slaves!]"
 1189	[Ты сильнее, чем я ожидал. Но даже могучие рыцари Сигеля не одолели мой эфир смерти.]
 1190	[Если посмеешь — одолей рыцарей из каменных статуй и приходи за мной.]
 1191	После гибели рыцарей появляется портал.
 1192	Стоки Этерейна#Зал воскрешения
 1193	[Ты! Ты разрушил мою иллюзию?...]#Когда вы убиваете Мага эфира смерти, сила эфира начинает стекаться к центру зала!
-1194	[Do you have any idea how long it took for me to finally obtain the Siegel Knights? You canЎЇt stop me now!]
-1195	[...The last seal is guarded by the strongest guard. You can never beat him...#HeЎЇll bring you to me, even when I die...]
+1194	[Do you have any idea how long it took for me to finally obtain the Siegel Knights? You can't stop me now!]
+1195	[...The last seal is guarded by the strongest guard. You can never beat him...#He'll bring you to me, even when I die...]
 1196	Когда вы убираете столп воскрешения, мертвецы, принявшие его силу, начинают подниматься!
 1197	Когда вы убиваете воскрешённого Гуля, поднимаются ещё двое!
 1198	От прикосновения к алтарю сила эфира исчезает, открывая портал.
@@ -706,12 +706,12 @@ StrCode	Str	FieldEnd
 4001	В этом зале есть сила, что блокирует портал. Чтобы выбраться, её нужно уничтожить.
 4002	Этот алтарь защищён силой чёрного эфира. Чтобы им управлять, нужно уничтожить её источник.
 //070312_µе·Ў°піЄАМЖ®ДщЅєЖ®№МјЗ_ГЯ°Ў_3033~3038	
-3033	You hear aggressive words in the language of the Dragonkin. You canЎЇt approach it.
+3033	You hear aggressive words in the language of the Dragonkin. You can't approach it.
 3034	Нужно вернуться.
 3035	Стена рушится, и вы что-то видите.
 3036	Вы чувствуете, как могучая сила исчезает.
 3037	Каменный столп дрожит.
-3038	YouЎЇre surrounded by chilly air.
+3038	You're surrounded by chilly air.
 3039	Вы чувствуете, как что-то шевелится.
 3040	Чудовище перед вами не издаёт ни звука, но тело дрожит, а разум наполняет страх!
 3041	Наконец долгий путь драконьего рода подошёл к концу.
@@ -741,7 +741,7 @@ StrCode	Str	FieldEnd
 1061	Наружу хлещет злая аура красного цвета!
 1062	Когда магическая сила слабеет, дверь открывается.
 1063	Крики боли драконьего рода становятся громче.
-1064	The door is sealed with the Magic Barrier, so you canЎЇt open it.#YouЎЇll have to remove the Magic Stones that comprise the Magic Barrier.
+1064	The door is sealed with the Magic Barrier, so you can't open it.#You'll have to remove the Magic Stones that comprise the Magic Barrier.
 1065	Вы видите камень и чувствуете исходящую от него силу магического барьера.#Возможно, он нужен, чтобы открыть дверь.
 1066	Вокруг стоит мерзкая, зловещая энергия.#Накатывает дурное предчувствие.
 1067	Прямо за стеной слышен крик драконьего рода.#Возможно, вы найдёте его сразу за дверью.
@@ -788,12 +788,12 @@ StrCode	Str	FieldEnd
 1108	Яйца драконьего рода спасены.#Однако присутствие завода Эфира всё ещё ощущается.
 1109	Где-то слышно, как открывается дверь.
 1110	Яйца драконьего рода спасены. #Нужно рассказать всем Ведущим о заговоре, что творится здесь.
-1111	You see a portal to the village at the other side of the room.#Someone has to get out of here and tell the others about the risk to the Dragonkin and the EmpireЎЇs conspiracy.
+1111	You see a portal to the village at the other side of the room.#Someone has to get out of here and tell the others about the risk to the Dragonkin and the Empire's conspiracy.
 1112	Похоже, здесь какое-то устройство.#Вас охватывает внезапный ужас. Нужно убираться отсюда, быстро!
 1113	Здесь установлена магическая бомба!!#Нужно уходить, немедленно!!
 1114	Бомба взорвалась.
-1115	The wriggling Ether Plant is making warriors from the DragonЎЇs bones.
-1116	Warriors made of DragonЎЇs bones grow in numbers.
+1115	The wriggling Ether Plant is making warriors from the Dragon's bones.
+1116	Warriors made of Dragon's bones grow in numbers.
 1117	Гробница вот-вот взорвётся от силы завода Эфира.
 1118	Наконец гробница взорвалась.
 1119	"[Спасибо, что даровали покой моей душе...#Прошу, убейте Мениче. Он мучил своих же сородичей и рыл им могилы.]"
@@ -801,7 +801,7 @@ StrCode	Str	FieldEnd
 1121	[Зал жертвоприношения]
 1122	Видно, как Прайя сосредотачивает силу.#Если уничтожить магический камень и Прайю, можно вернуться к своим.
 1123	У фонтана возник портал, который вернёт вас к своим#.
-1124	You sense the energy of the DragonkinЎЇs eggs and the Ether Plant somewhere nearby.#The energy of the DragonkinЎЇs eggs is growing weaker, little by little. You have to save the eggs before theyЎЇre broken.
+1124	You sense the energy of the Dragonkin's eggs and the Ether Plant somewhere nearby.#The energy of the Dragonkin's eggs is growing weaker, little by little. You have to save the eggs before they're broken.
 1125	Магическая бомба на заводе Эфира активирована!#У вас минута, чтобы её обезвредить.
 1126	Чтобы спасти Ларка, нужно убить надзирателя Хельфреда.
 1127	Вы успешно спасли Ларка.
@@ -820,17 +820,17 @@ StrCode	Str	FieldEnd
 1140	Вы чувствуете силу завода Эфира, исходящую от Прайи.#Похоже, это запал магической бомбы барьера.
 //їлБ·АЗ°и°оSM2	
 1601	Это место звали Пещерой духов, но Драконы Смерти сделали из него убежище.#А после исчезновения древнего дракона Диорасиса местонахождение Драконов Смерти тоже стало загадкой.
-1602	IЎЇll eliminate the Magic Barrier of dark smoke.#And now you must locate and kill the Death Dragon in order to prove the innocence of our Valkyrie Clan.
+1602	I'll eliminate the Magic Barrier of dark smoke.#And now you must locate and kill the Death Dragon in order to prove the innocence of our Valkyrie Clan.
 1603	Тёмный дым рассеялся. Теперь можно пройти.
 1604	Каменная статуя рушится, источая неведомую силу.
-1605	A stone statue that emanates an unidentifiable power is blocking the path. YouЎЇll have to find an alternative route.
+1605	A stone statue that emanates an unidentifiable power is blocking the path. You'll have to find an alternative route.
 1606	Вы чувствуете лёгкую дрожь и понимаете, что где-то вот-вот что-то изменится.
 1607	Когда все каменные статуи разбиты и вспыхнул свет, статуя, преграждавшая дорогу, рухнула.
 1608	Когда вы подходите к огромной каменной статуе, от неё веет странной мощной силой.
 1609	Появился Дракон Смерти.
-1610	YouЎЇve killed the Death Dragons, which had been missing.
+1610	You've killed the Death Dragons, which had been missing.
 1611	Что это было?!
-1612	N.. N..o,  m..o..r..e: You hear a voice from somewhere, but itЎЇs unclear.
+1612	N.. N..o,  m..o..r..e: You hear a voice from somewhere, but it's unclear.
 1613	Прибыли враги, охраняющие вход.
 1614	Прибыли враги, охраняющие мост.
 1615	Прибыло подкрепление врага — [Копейщики Лавовой долины]. Чтобы перейти мост, их нужно убить.
@@ -844,34 +844,34 @@ StrCode	Str	FieldEnd
 1623	Когда вы убили [Воина-хранителя рыцарей-дрейков], мост соединился.
 1624	Враги, сидевшие в засаде, показались.
 1625	Поскольку [Кровавый гладиатор Дракона Смерти] убит, можно перейти в следующую область.
-1626	The gate is tightly closed. YouЎЇll have to find another way to open it.
+1626	The gate is tightly closed. You'll have to find another way to open it.
 1627	У рычага возникло неясное повреждение, и прибыли враги.
 1628	Со временем наглухо закрытые ворота медленно открываются.
-1629	YouЎЇre trapped.
+1629	You're trapped.
 1630	От прикосновения к каменной статуе дрейков сила чёрного эфира крепнет.
 1631	Прибыли [Вожаки дрейков]. Чтобы выбраться из ловушки, нужно убить их всех.
 1632	Когда вы убили всех [Вожаков дрейков], каменная статуя падает и открывает наглухо закрытые ворота.
 1633	От прикосновения к [Каменной статуе духа] вас ранила неведомая сила. Но ничего не изменилось.
 1634	Когда все [Каменные статуи духа] уничтожены, вы ощущаете неведомую силу.
-1635	ItЎЇs a trap.
+1635	It's a trap.
 1636	Нужно найти настоящую каменную статую, от которой веет силой чёрного эфира. Похоже, здесь скрытая ловушка.
 1637	Появились [Забытые духи]. Чтобы узнать, как перейти мост, их нужно убить.
 1638	После гибели всех [Забытых духов] у моста появилась [Каменная статуя духа].
 1639	Когда все [Каменные статуи духа] уничтожены, мост соединился.
 1640	Из [Каменной статуи духа] вышла энергия чёрного эфира.
-1641	Kill.. theЎ¦ Dark... Ether... : You hear that unclear voice again.
+1641	Kill.. the... Dark... Ether... : You hear that unclear voice again.
 1642	Каменный мост соединён неведомой силой.
-1643	ItЎЇs an ambush by the [Death Dragon].
+1643	It's an ambush by the [Death Dragon].
 1644	Гибель всех [Колдунов Дракона Смерти] соединила каменный мост.
 1645	Когда вы подходите к [Каменной статуе духа], вы чувствуете мощную силу чёрного эфира.
 1646	Появились духи, охраняющие [Каменную статую духа].
-1647	Soul of the Spirit: Once the Death Dragon took the Ancient Dragon, Diorasis, we, the spirits#, were enslaved by the power of the Black Ether. IЎЇll never forget the help you gave.#I will open the closed door of the Death Dragon for you. I will repay you for thisЎ¦
+1647	Soul of the Spirit: Once the Death Dragon took the Ancient Dragon, Diorasis, we, the spirits#, were enslaved by the power of the Black Ether. I'll never forget the help you gave.#I will open the closed door of the Death Dragon for you. I will repay you for this...
 1648	Душа духа: Если спешите к закрытой двери — ступайте через тот проход.#Если хотите убить оставшегося в долине Дракона Смерти — идите прямо к нему.
-1649	You canЎЇt go any farther due to the lava. YouЎЇll have to find an alternative route.
+1649	You can't go any farther due to the lava. You'll have to find an alternative route.
 1650	Спасибо вам, люди.
 //їлБ·АЗ°и°оSM2ГЯ°Ў	
 1811	За взметнувшейся лавой виден [Древний дракон Диорасис].
-1812	ItЎЇs an amush by the [Death Dragon]. You have to kill all of them  in order to pass.
+1812	It's an amush by the [Death Dragon]. You have to kill all of them  in order to pass.
 1813	Из-за задержки [Древний дракон Диорасис] ушёл вместе с врагами.
 1814	Появился [Монарх Дракона Смерти].
 1815	Из глубины пещеры исходит сила чёрного эфира.
@@ -1028,7 +1028,7 @@ StrCode	Str	FieldEnd
 2657	"Goltmor Heidel, the master of the Heidel Family, the great warriors who ruled the continent under their swords, finally rests his sword here.#His body is no longer, but his soul will live forever in the name of his family.]"
 2658	"Sternen Richt, the Knight of Stars. Finished a life of 32 years like a morning star, and is now resting by the grace of God.#'Oh, the precious, I offer my sword to you, who will remain on this land.#May the power of protection remaining with the sword keep you safe from the war your lives are.' - Sternen.] "
 2659	"[Bink, the self-proclaimed lover of all Aiort women, sleeps here at last.#You asked me to make ten fake coffins to avoid their husbands, but my friend, you left only ten heims.#It's okay, the husbands must have forgotten about you by now.' - Your good friend.]"
-2660	"[As the Dark King descends upon the remains of Aiort to breathe the new life of death into it, Aiort will be ruled by the ghosts of heretical religion once again.#The lantern held by a female Demon will arrive here, at which timeЎ¦the rest is illegible . . . .]"
+2660	"[As the Dark King descends upon the remains of Aiort to breathe the new life of death into it, Aiort will be ruled by the ghosts of heretical religion once again.#The lantern held by a female Demon will arrive here, at which time...the rest is illegible . . . .]"
 2661	[Let me tell you a secret: The wine here turns into a wound-healing medicine once in a while. Isn't that curious? - Debunker K.]
 2662	"[The average final resting place of Moose, an extremely happy man#who was born into an average family, grew up normally, married an average woman, had an average son, got old normally and died a normal death.]"
 2663	Blank
@@ -1070,7 +1070,7 @@ StrCode	Str	FieldEnd
 4052	This wine barrel is empty.
 4053	[Sacrifice the dead who were buried here.]
 4054	[Those who represent each class]
-4055	The words can barely be read.#[The social positionЎ¦Knight SterneneЎ¦MageЎ¦]
+4055	The words can barely be read.#[The social position...Knight Sternene...Mage...]
 4056	"[When the Blood of God soaks the dead, the power of achievement will be demonstrated.]"
 4057	You've offered the sacrifices in the correct order.#You've lost the [Skull of the Nameless].
 4058	You've offered the sacrifices in the correct order.#You've lost the [Mage's Skull].
@@ -1102,7 +1102,7 @@ StrCode	Str	FieldEnd
 4084	A portal leading to somewhere has appeared. It may lead to where the Great Priest is.
 4085	"The Necromancer standing in front of the crystal shouts at you.#[How dare you come in here! Stop him/her! We can't let anyone disturb the Great Priest!]"
 4086	The piercing voice of an old man is heard over the sound of shattering crystal.#[What? How dare you disturb me! I need more time to finish collecting the power of Ether!]
-4087	[I don't have time to waste on a worthless infidel like you. I need to focus on collecting more Ether in order to do *the job*Ў¦]#The Great Priest has disappeared, but he'll be back. He just ran away because he got tired, but you'll face him again soon enough.
+4087	[I don't have time to waste on a worthless infidel like you. I need to focus on collecting more Ether in order to do *the job*...]#The Great Priest has disappeared, but he'll be back. He just ran away because he got tired, but you'll face him again soon enough.
 4088	You found a rusty piece of steel in the arms of the corpse. Upon closer inspection it looks like the handle of a sword.#You've found the [Old Sword Handle].
 4089	The knights who protect the blade piece are here!
 //080131_4ѕЖАМїГЖ® ј­єк2_БцїЄёнјцБ¤	
@@ -1126,7 +1126,7 @@ StrCode	Str	FieldEnd
 2615	You see small Ether crystals growing.#These must be the source of energy that protects the large crystal upstairs.
 2616	When you break the crystals full of Ether, lumps of energy leap out of the crystals!
 2617	You have destroyed all the crystals along the path.#The liquid form of Ether energy is rushing toward the exit!
-2618	Under the human skeleton lies a tattered notebook. The handwriting is hardly legible.#[Ў¦panels in orderЎ¦wine?...first human to ruleЎ¦make the bull to till the fieldЎ¦treeЎ¦] 
+2618	Under the human skeleton lies a tattered notebook. The handwriting is hardly legible.#[...panels in order...wine?...first human to rule...make the bull to till the field...tree...] 
 2619	The door is securely locked by some device.
 2620	You pressed the stone plate in the wrong order!
 2621	You pressed the stone plate in the correct order.
@@ -1172,7 +1172,7 @@ StrCode	Str	FieldEnd
 4097	The moment you touch the energy which newly appeared in the altar, a portal comes into existence in the last room of the altar. 
 4098	A strong power is moving around everywhere. Uncontrollable flow of power is felt. #The source of that power seems to be somewhere beyond the hallway.
 4099	You humans, ignorant of your own place. #If you want death so much, I shall personally bring death down upon you. 
-4100	Ў¦.You guys don't know anything. The truth of the world . . . .
+4100	....You guys don't know anything. The truth of the world . . . .
 4101	As Alpendu vanishes, the strong power also disappears. #The portal to Aukra has opened up.
 //080321_1ѕЖАМїГЖ® ј­єк 1 БцїЄён	
 240	Aiort Graveyard#Street of Plague
@@ -1180,7 +1180,7 @@ StrCode	Str	FieldEnd
 242	Aiort Graveyard#Altar of Sorcery
 243	Aiort Graveyard#Anonymous Shelter
 //080321_1ѕЖАМїГЖ® ј­єк 1 іЄ·№АМјЗ	
-329	In their close pursuit of the Helrons, #the Liberation Army came upon a perverse ritual taking place inside the Aiort Palace, #in which innocent people were being sacrificed to power the EmpireЎЇs Ether Plant and thus amplify their source of Dark Ether.
+329	In their close pursuit of the Helrons, #the Liberation Army came upon a perverse ritual taking place inside the Aiort Palace, #in which innocent people were being sacrificed to power the Empire's Ether Plant and thus amplify their source of Dark Ether.
 330	Ignis immediately dispatched a group of warriors to the ruins of Aiort #to further investigate the atrocious sorcery of the Helrons.
 //080321_1ѕЖАМїГЖ® ј­єк 1 ґл»з	
 4102	The sinister spirit emitting from monsters have completely vanished#, and the gate blocking the way has opened wide.
@@ -1258,14 +1258,14 @@ StrCode	Str	FieldEnd
 4166	[3 seconds left in the time limit.]
 4167	[2 seconds left in the time limit.]
 4168	[1 second left in the time limit.]
-4169	[The time limitЎЇs expired.#Moving to the next map.]
+4169	[The time limit's expired.#Moving to the next map.]
 4170	When you defeated all the monsters, the barrier blocking the path disappeared.
 4171	[All the monsters in the area have been defeated.#Moving to the next map in 10 seconds.]
 4172	The portal gate was a trap. Monsters have launched a surprise attack!
-4173	A new batch appeared when all the monsters were defeated.#ItЎЇs their reinforcements!
+4173	A new batch appeared when all the monsters were defeated.#It's their reinforcements!
 4174	A mysterious force is blocking the path to the next level.#The path will open when all monsters are defeated.
 4175	A mysterious force is blocking the path to the next level.
-4176	An ominous space without any sense of other presences.#ThereЎЇs a portal leading to the village in the middle of it.
+4176	An ominous space without any sense of other presences.#There's a portal leading to the village in the middle of it.
 4177	A Dark Warrior appears, reverberating with enormous power!
 4178	[All monsters in the Floor of Condemnation have been defeated.#Portal to the town appears.]
 //ЅЕ±Ф Ж©Едё®ѕу БцїЄён	
@@ -1274,30 +1274,30 @@ StrCode	Str	FieldEnd
 261	Tutorial#Movement and Battle
 262	Tutorial#Basic Battle
 //ГјАОБцѕч ДщЅєЖ® ГЯ°Ў ЕШЅєЖ®	
-4198	You can see a green light on the middle of the altar. itЎЇs a portal to another dimension.
+4198	You can see a green light on the middle of the altar. it's a portal to another dimension.
 4199	There are four portals on the altar that radiate evil energy.#Most of them are shrouded by a fog-like magical force.
 //ЅЕ±Ф Ж©Едё®ѕу ґл»з	
-4179	Welcome to the world of S.U.N Reborn.#LetЎЇs start with the basic controls.
+4179	Welcome to the world of S.U.N Reborn.#Let's start with the basic controls.
 4180	Move to the shining structure in front of you. Select your destination#with the mouse cursor and left-click to move.
 4181	"Well done. You can also move with the W,A,S,D keys or#the Arrow keys."
 4182	Jump by pressing the [spacebar].#Press W and the Spacebar together to jump over the fog.
 4183	Good. When you run into obstacles,#you can get through like that.
-4184	Good.#Now youЎЇll learn basic combat controls.
+4184	Good.#Now you'll learn basic combat controls.
 4185	When you mouse over a target, the icon changes to a sword.#You can then attack that target by clicking the left mouse button. 
 4186	Summoning monster on the flame formation.#Try attacking the monster.
 //4187	Shift between targets with the [TAB] key.
 4188	To learn or improve your skills, open your Skills Window with [K].#Skills marked with a + are learnable now.
 4189	You can then place your skills in the Quick Slots at the bottom of the screen by dragging them with the mouse.#Skills placed in Quick Slots can be activated by pressing their designated number keys.
-4190	LetЎЇs enter Esod now by crossing the bridge.#You can open closed doors by left-clicking them.
+4190	Let's enter Esod now by crossing the bridge.#You can open closed doors by left-clicking them.
 4191	Well done. Some objects in the game change the cursor into a padlock.#These objects may be opened right away, or unlocked only after certain conditions are met.
 4192	"You can view the Map by pressing [M].#The Map shows the locations of NPCs and quests."
 4193	A golden scroll icon indicates an NPC with a quest.#They appear as exclamation marks on the map. Try talking to the Quest NPCs.
 //4194	The door to Esod is closed.#You can only enter after opening the door. Left-click it to do so.
 4195	Good.
 4196	The bridge is broken!#Use the device next to the bridge to repair it.
-4197	You can jump across spaces where thereЎЇre no fooholds.#Press [W] and the [Spacebar] together to jump.
+4197	You can jump across spaces where there're no fooholds.#Press [W] and the [Spacebar] together to jump.
 //ЅЕ±Ф Ж©Едё®ѕу ГЯ°Ў ґл»з	
-4200	The enemyЎЇs reinforcements are already nearby.#Their camp is located in front of the lake on the right.
+4200	The enemy's reinforcements are already nearby.#Their camp is located in front of the lake on the right.
 4201	The reinforcements will arrive in 60 seconds.
 4202	The reinforcements will arrive in 50 seconds.
 4203	The reinforcements will arrive in 40 seconds.
@@ -1313,16 +1313,16 @@ StrCode	Str	FieldEnd
 4213	The reinforcements will arrive in 3 seconds.
 4214	The reinforcements will arrive in 2 seconds.
 4215	The reinforcements will arrive in 1 second.
-4216	The enemyЎЇs reinforcements have arrived! Some of them seem to be heading toward Esod.
+4216	The enemy's reinforcements have arrived! Some of them seem to be heading toward Esod.
 4217	All the enemies have been defeated, but the town may still be in danger. Report back to Leon.
 //4218	A portal leading to Esod has opened. You can now return to town through the portal.
-4219	You smell the sharp tang of blood in the air.#You donЎЇt have a good feeling about this.
-4220	The Imperial Army has already completely destroyed the town... ThereЎЇs not a living soul to be seenЎ¦
+4219	You smell the sharp tang of blood in the air.#You don't have a good feeling about this.
+4220	The Imperial Army has already completely destroyed the town... There's not a living soul to be seen...
 4221	Destroy them all and punish them for their crimes.
 4222	All your trials are now ended.#Return to the altar through the portal and report to Leinia.
 //4223	The door is firmly closed.
 4224	Monsters attacked the town just as you were about to leave!#Defeat the monsters to protect the town.
-4225	The enemyЎЇs reinforcements are here!
+4225	The enemy's reinforcements are here!
 4226	There are monsters lined up near the ferry,#You must defeat every single one of them.
 4227	The Beast Sentry is calling for reinforcements.#Monsters are attacking!
 4228	Monsters are at the town entrance.#Destroy them and take their tails.
@@ -1336,7 +1336,7 @@ StrCode	Str	FieldEnd
 //4237	When the map appears, click the [Create Battle Zone] button in the lower right corner again.
 //4238	You can start the mission by clicking the #[Start Game] button in the lower right corner of the created Mission Battle Zone window.
 //4239	Click the [Start Game] button.
-4240	First, letЎЇs equip some gear.#Press [I] to open your Inventory.
+4240	First, let's equip some gear.#Press [I] to open your Inventory.
 4241	Move the cursor over to the weapon in your inventory and#right-click to equip it.
 4242	Select and equip the two basic weapons and cash items, now.
 //4243	When monsters die, they drop items.
@@ -1360,18 +1360,18 @@ StrCode	Str	FieldEnd
 //4261	YouЎЇll recover damage inflicted by monsters when you sit down to rest with the [Sit Action] (default shortcut [=]) or by consuming #healing items.
 //4262	Great! You have completed the Tutorial. Talk with NPC Gluer to move to town. #Berserkers and Elementalists, go to [Tringel],#Dragon Knights and Valkyries, to [Waldchen].
 //4263	Berserkers and Elementalists, go to [Tringel],#Dragon Knights and Valkyries, to [Waldchen].
-4264	ThatЎЇs not the right direction...
+4264	That's not the right direction...
 //4265	If you talk with NPC Gluer, you can finish the Tutorial and move to [Tringel] or [Waldchen].
 //4266	But remember that once you leave for town, you canЎЇt return to do the tutorial again.
 //4267	Move to the same map as your party members.
-4268	ItЎЇs very dangerous to fight monsters with your bare hands.
+4268	It's very dangerous to fight monsters with your bare hands.
 4269	To hunt monsters easily, you should equip yourself well and practice your #Attack skills.
 4270	If you have equipped a weapon, go to the [Statue of Dragon God] at the end of the room and click it.
 4271	Put basic skills in the quick slots.
-4272	If youЎЇve finished sorting out your skills, click the [Statue of Dragon God] once again.
+4272	If you've finished sorting out your skills, click the [Statue of Dragon God] once again.
 4273	Summons monsters in a flame battle formation.
-4274	Now, you can move to Esod through the Portal located at the end of the room.#Use the Portal if youЎЇre ready.
-4275	Esod is peaceful and beautiful,#but recently itЎЇs suffering frequent invasions from the Imperial Army recently.
+4274	Now, you can move to Esod through the Portal located at the end of the room.#Use the Portal if you're ready.
+4275	Esod is peaceful and beautiful,#but recently it's suffering frequent invasions from the Imperial Army recently.
 //єП°ж їГёІЗИ БцїЄён	
 224	Thanksgiving#Monster Rush
 //єП°ж їГёІЗИ ґл»з	
@@ -2133,8 +2133,8 @@ StrCode	Str	FieldEnd
 5014	The gate to the central hall is closed.#A powerful force is keeping it shut.
 5016	Eliminated the monster and obtained Red Gem!
 5017	Eliminated the monster and obtained Blue Gem!
-5018	"I never expected you to make it this far..#Hahaha.. Good. If death is what you desireЎ¦ I shall grant that wish!"
-5019	Whatever you do, you can never stop the rituaЎ¦
+5018	"I never expected you to make it this far..#Hahaha.. Good. If death is what you desire... I shall grant that wish!"
+5019	Whatever you do, you can never stop the ritua...
 5020	As the enemy disappeared, you began to hear a faraway door opening.
 5021	You cannot get past the iron gate.
 5022	As you touch the mysterious statue, magic power can be felt from the orb.#Something might happen once the statue is activated.
@@ -2333,7 +2333,7 @@ StrCode	Str	FieldEnd
 //090209_1Ж©Едё®ѕу ё®ґєѕу јцБ¤	
 5244	As you approach the Imperial Army camp, the enemies have realized your presence.
 5245	When the monster was defeated, the gate to the camp opened.#You can now get inside.
-5246	You smell the sharp tang of blood in the air.#You donЎЇt have a good feeling about this.
+5246	You smell the sharp tang of blood in the air.#You don't have a good feeling about this.
 5247	After defeating all the monsters, the door leading outside opened.
 5248	A portal appeared. You can now travel to Waldchen.
 //090209_1ЕёАУ¶уАО ё®ґєѕу	
@@ -2360,7 +2360,7 @@ StrCode	Str	FieldEnd
 331	There, the Liberators learned the secret of the Great Ritual led by the Dark Bishop.#It was part of the Empire's plan to charge the Ether plant with bio-energy produced from humans.#While this horrible plan infuriated most of the people, the leader of the Liberators, Ignis,#saw it as an opportunity to discover the secrets behind the Ether plants.
 4230	The place we arrived at was a calm but unsettling forest.
 //090309_Зп·РАЗ јє ј­єк1 ґл»з	
-5252	This can't beЎ¦ I lost to these weaklingsЎ¦?!
+5252	This can't be... I lost to these weaklings...?!
 5253	As Artemis was defeated, the dark aura surrounding the marsh disappeared.
 5255	Arrogant fools.. Don't be hopeful that you defeated me just yet!
 5256	Made aware of Ignis' army crossing Neville's Marsh,#the King ordered his faithful servant Artemis to guard the entrance to the Bronze Moon City.
@@ -2369,12 +2369,12 @@ StrCode	Str	FieldEnd
 5259	To weaken Artemis,#his source of power, the four seal stones, must be destroyed.
 5260	The four NPCs around the marsh will reveal to you#vital clues to destroying the seal stones.
 5261	I don't want to talk right now.
-5262	I'm sorry, butЎ¦ Could you come back later?
-5263	Hm.. So if I input these values to this particular equationЎ¦
+5262	I'm sorry, but... Could you come back later?
+5263	Hm.. So if I input these values to this particular equation...
 5264	A dark aura is covering this entire marsh.
 5265	You folks sure don't belong here, do you?#My name's Jeva. I research magic around here. Who are you?
 5266	The Liberation Army explained to Jeba why they were here.
-5267	How to weaken Servant ArtemisЎ¦#Well, it's not difficult, so I'll help.
+5267	How to weaken Servant Artemis...#Well, it's not difficult, so I'll help.
 5268	But I won't do it for free. If you bring me#Titan Gorilla's Leather, I'll cooperate.
 5269	How do you get Titan Gorilla's Leather?#You see, Titan Gorillas love the smell of forget-me-nots near the marsh.
 5270	They'll be where the forget-me-nots are.
@@ -2392,7 +2392,7 @@ StrCode	Str	FieldEnd
 5281	[Is anybody there? I'm right here!]
 5282	[Help me! I can't move!]
 5283	"[Here, help!]"
-5284	[SomebodyЎ¦ Help me!]
+5284	[Somebody... Help me!]
 //090609_Ж©Едё®ѕу і»їлГЯ°Ў	
 5285	The door will open once all the intruders are dead.
 //090609_°­Г¶ѕЯјцєОБ·АЗ АЅёр і»їлГЯ°Ў	
@@ -2566,7 +2566,7 @@ StrCode	Str	FieldEnd
 5557	I can feel an awful poison.
 //Зп·РАЗ јє ёЮАО_ГЦИДАЗ АьЕх	
 5558	Helron's Castle#Last Battle
-339	Ў°Schwartz PrammeЎ± has plunged this world into a maelstrom of tribulation and chaos.#Ignis decides to aid the Liberation Army in sealing Schwartz, the King of Immortality, away in an artifact.
+339	"Schwartz Pramme" has plunged this world into a maelstrom of tribulation and chaos.#Ignis decides to aid the Liberation Army in sealing Schwartz, the King of Immortality, away in an artifact.
 5559	You feel the onset of a dreary aura.#It seems you need to eliminate the traitors first in order to destroy the power device of the Gigantic Brain.
 5560	The Liberation Army is trying to destroy the power device! Stop them!
 5561	You've dispatched the enemies guarding the power device. Now you can destroy the power device.
@@ -2958,14 +2958,14 @@ StrCode	Str	FieldEnd
 5971	Supply Advisor Haren: Please move the supply material to Old Esmara. I'll take care of the rest here.
 5972	Merchant of Death Hassan is packing the supply material. He will run away with the material within 10 minutes.#Open the Sleeping Statue and kill Haren within 10 minutes. Then chase the Merchant of Death Hassan.
 5973	Supply Advisor Haren: Welcome to the Battlefield of Blood. This place will become your tomb.
-5974	You are so weakЎ¦ Can you even find me?
+5974	You are so weak... Can you even find me?
 5975	Supply Advisor Haren: I will take care of you myself. Now, come on!
 5976	A catapult has been installed in the Access Road to Old Esmara.
 5977	Merchant of Death Hassan ran away with the supply material. Your mission has failed.
 5978	Merchant of Death Hassan: You followed me all the way down here. You don't give you, do you? If death is your wish, be my guest!
-5979	Merchant of Death Hassan: AckЎ¦ How could I die like thisЎ¦
+5979	Merchant of Death Hassan: Ack... How could I die like this...
 5980	Astorea Canyon#Forked Road at the Canyon
-5981	Supply Advisor Haren: Well, I was off my guardЎ¦ Squad Captain! Retreat with me and organize the battle line.
+5981	Supply Advisor Haren: Well, I was off my guard... Squad Captain! Retreat with me and organize the battle line.
 5982	Supply Advisor Haren: There is no place we can retreat. We must stop them from crossing the castle gate.
 5983	You destroyed the supply cart of the Karnatus Army.
 5984	You obtained the catapult.

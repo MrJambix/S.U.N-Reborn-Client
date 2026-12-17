@@ -177,7 +177,7 @@ start
 16033	Flesh Seal
 16034	Soul Seal
 16035	Magic Seal of Soul
-16036	Keeper¡¯s Stone Statue
+16036	Keeper's Stone Statue
 16037	Vice-Captain Vern
 16038	Vice-Captain Selena
 16039	Captain Ermunt
@@ -440,7 +440,7 @@ start
 50113	Fertile soil blessed by both the God of the Winds and the Goddess of the Earth#untill the respected monarch turned his back on the gods#and fell to evil influence.
 50114	"Now, the land of heretics who admire destruction and death, #it will be hard to see the glory of the past again.#The Lord of Castle who posseses the heart of Ether and#owes their resurection to the Emperor, #devastated this land with more evil forces."
 50115	"In order to recover the fertile land,#the one who caused the destruction must be defeated."
-50116	"Rumanka, a faithful subject of the Emperor and her clan, Helron¡¯s Castle. #Rumanka, who had the heart of Ether transplanted from the Emperor,#established a huge Ether plant here and#exercised strong power over the Demons."
+50116	"Rumanka, a faithful subject of the Emperor and her clan, Helron's Castle. #Rumanka, who had the heart of Ether transplanted from the Emperor,#established a huge Ether plant here and#exercised strong power over the Demons."
 50117	"In Helron's Castle, there have been studies #to strengthen their power using the Ether."
 50118	"In order to assure the breakdown of the Empire spirit,#you should consider this place, the sanctuary and fortress of Helrons, #to be your strategic priority."
 52003	Grave of the Siegel Knights
@@ -720,7 +720,7 @@ start
 15286	Hate-Possessed Guard
 15287	Violent Guard Spirit
 15288	Black Ether Magic Seal
-15289	Behilit¡¯s Shard
+15289	Behilit's Shard
 15290	Snowflower Tree Woodman
 15291	Kaornish
 15292	Old Underground Scout
@@ -1719,7 +1719,7 @@ start
 17148	Possessed Follower
 17149	Spite that Consumes
 17150	Protector of the Stone Chamber
-17151	Demon¡¯s Puppet
+17151	Demon's Puppet
 17152	Materialized Darkness
 17153	Obsession that Rots
 17154	Fight-Master of the Middle Realm
@@ -1728,7 +1728,7 @@ start
 17157	Wicked Gladiator
 17158	Corrupt Knight
 17159	Death Sorcerer
-17160	Hell¡¯s Dark Warrior
+17160	Hell's Dark Warrior
 17161	Pit Scout
 17162	Bishop of the Blue Flame
 //¿ÀÈÄ 3:29 2008-10-14	
@@ -1921,7 +1921,7 @@ start
 20374	Captured Liberator
 20375	Dragon Knights Manhunter Captain Arios
 20376	Valkyrie Clan Manhunter Captain Tina
-20377	Drake Knight Captain¡¯s Spirit
+20377	Drake Knight Captain's Spirit
 20378	Sealer of Reason
 20379	Sealer of Memory
 20380	Drake Knight Captain Kaos
@@ -1942,8 +1942,8 @@ start
 20395	Liberation Army's Confidential Document
 20396	Liberation Army Relay Neville
 20397	Candle the Examiner
-20398	Heretics¡¯ Sacrifice
-20399	Heretics¡¯ Sacrifice
+20398	Heretics' Sacrifice
+20399	Heretics' Sacrifice
 20400	Liberation Army Manhunter Cooper
 20401	Liberation Army Manhunter Hans
 20402	Liberation Army Charge Vice-Captain Gross
@@ -1958,7 +1958,7 @@ start
 20411	Sacrifice for the Great Ritual 
 20412	Sacrifice for the Great Ritual 
 20413	Scout Cargha
-20414	Manhunter¡¯s Corpse
+20414	Manhunter's Corpse
 20419	Watchman of Memory
 20420	Watchman of Reason
 20421	Returned Cadaver

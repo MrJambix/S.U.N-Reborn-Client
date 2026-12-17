@@ -647,7 +647,7 @@ start
 85192	Соединение с сервером потеряно. [%d] \n Игра завершена ГМ.
 85193	Соединение с сервером потеряно. [%d] \n Неверный ключ авторизации.
 85194	Соединение с сервером потеряно. [%d] \n Повторный вход.
-85195	Server Connection lost. [%d] \n You canЎЇt play the game any longer because you have no more pre-purchased time to play in the Premium Service.
+85195	Server Connection lost. [%d] \n You can't play the game any longer because you have no more pre-purchased time to play in the Premium Service.
 85196	Соединение с сервером потеряно. [%d] \n Отключено по запросу сервера авторизации.
 85197	Запрос покупки
 85198	Предмет не выбран
@@ -658,9 +658,9 @@ start
 85203	Выберите предмет.
 85204	[Покупка %s не удалась]
 85205	Магазин: ошибка
-85206	You canЎЇt use the item shop in the field.
-85207	You canЎЇt use the item shop in the battle zone.
-85208	You canЎЇt use the item shop now.
+85206	You can't use the item shop in the field.
+85207	You can't use the item shop in the battle zone.
+85208	You can't use the item shop now.
 85209	Магазин: предмет не продаётся.
 85210	Магазин: недопустимая цена предмета.
 85211	Данные предмета изменены.\n Попробуйте снова\nпосле закрытия магазина.

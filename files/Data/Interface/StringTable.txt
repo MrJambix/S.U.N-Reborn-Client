@@ -36014,7 +36014,7 @@ start
 409306	[E-9.5] Dark Enki
 409307	[E-9.5] Dark Kali
 409308	[E-9.5] Dark Vasto
-409309	[E-9 ¡æ E-9.5] Elite Evolution Additive
+409309	[E-9 -> E-9.5] Elite Evolution Additive
 409701	White Wings
 409702	Black Wings
 409703	Night-Hag's Wings
