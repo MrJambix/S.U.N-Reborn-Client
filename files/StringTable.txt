@@ -39281,4 +39281,14 @@ start
 417151	Permanently increases Luck by %s.
 417152	Effect: Fortune follows you on every hunt. Your Luck rises as this perk levels up.
 417153	Side effect: When used in duplication, Max HP is decreased.
+417160	1,500 SUN CHIPs!!
+417161	2,000 SUN CHIPs!!
+417162	3,000 SUN CHIPs!!
+417163	4,000 SUN CHIPs!!
+417164	5,000 SUN CHIPs!!
+417165	7,500 SUN CHIPs!!
+417166	10,000 SUN CHIPs!!
+417167	15,000 SUN CHIPs!!
+417168	20,000 SUN CHIPs!!
+417169	30,000 SUN CHIPs!!
 end
