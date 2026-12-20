@@ -9896,6 +9896,10 @@ StrCode	Str
 42330	<COLOR=FFE36C0A>[Badge Man]<RETURN=1/></COLOR>Well? Say the word and the badge is yours, <heroname/>.
 42331	<COLOR=FFE36C0A>[Badge Man]<RETURN=1/></COLOR>There you go. Right-click it and the world will know who was here first.<RETURN=1/><RETURN=1/>Thank you for testing S.U.N Reborn.
 42332	Speak to the Badge Man in Waldchen to claim your Beta Tester Badge. One per character.
+42333	<COLOR=FFE36C0A>[Badge Man]<RETURN=1/></COLOR>The first beta is over, <heroname/>, and Beta Phase II has begun.<RETURN=1/><RETURN=1/>The Beta Badges went to the ones who were here before the gates opened. This time I have something for everyone who answers the call: the Vanguard Sigil.<RETURN=1/><RETURN=1/>You don't wear it. Keep it in your bag and it works on its own.
+42334	<COLOR=FFE36C0A>[Badge Man]<RETURN=1/></COLOR>Ready, <heroname/>? Say the word and the Sigil is yours.
+42335	<COLOR=FFE36C0A>[Badge Man]<RETURN=1/></COLOR>There you go. Keep it in your bag and its power is yours, always.<RETURN=1/><RETURN=1/>Thank you for testing Beta Phase II of S.U.N Reborn.
+42336	Speak to the Badge Man in Waldchen to claim your Beta Phase II Vanguard Sigil. One per character.
 42400	<COLOR=FFE36C0A>[Quest Start - Archivist Vela]<RETURN=1/></COLOR>You are the one who was at Helron's Castle. Good. Then you can settle something for me and I will not have to write to the Senate about it.<RETURN=1/><RETURN=1/>The Hall of Knowledge holds four copies of the Altheim survey Shuzet recovered. Three agree. The fourth was copied out sixty years earlier than the others and it has a paragraph the other three do not. Someone removed that paragraph on purpose, and did it well enough that it took me eleven years to notice.<RETURN=1/><RETURN=1/>I need more of the early copies before I put my name to that. The Imperial clerks in the sewer carried ledger leaves. They were paid in paper, of all things. Go and take some off them. <RETURN=1/> <RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Clear 12 monsters of Lv.140 or above in the Etherain Sewer.
 42401	The ledger leaves are on the Imperial clerks in the Etherain Sewer.
 42402	<COLOR=FFE36C0A>[Quest End - Archivist Vela]<RETURN=1/></COLOR>Yes. These are the older hand. Thank you.<RETURN=1/>Now let me show you what the three clean copies do not say.
@@ -12447,6 +12451,86 @@ StrCode	Str
 43401	Defeat 1 Drifting Ice Giants and 1 Drifting P4 Giant Machine in the Gate of Heaven, then return to Aldric the Twice-Born in Etherain.
 43402	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>You walked it all again. Every mark, every fight, every level. I knew you would. Rest, Reborn. When you are ready, the road will be waiting.
 43403	Reborn Road, The Gate of Heaven (level 176): defeat 1 Drifting Ice Giants and 1 Drifting P4 Giant Machine for Waymarker Evander.
+46000	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>You want to be something other than what you are, <heroname/>. I know that look. I wore it once.<RETURN=1/><RETURN=1/>The road is five steps long, and every step is a fight. Start with the common beasts of the far lands: 200 normal monsters of level 150 or higher.
+46001	Defeat 200 normal monsters of level 150 or higher.
+46002	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Keep this Mark. You will need it for the next step.
+46003	Class Change, step 1 of 5: defeat 200 normal monsters of level 150 or higher, then return to Aldric the Twice-Born in Etherain.
+46004	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>Good. You kept your Mark. Now the road gets harder: 100 elite monsters of level 150 or higher.
+46005	Defeat 100 elite monsters of level 150 or higher.
+46006	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Keep this Mark. You will need it for the next step.
+46007	Class Change, step 2 of 5: defeat 100 elite monsters of level 150 or higher, then return to Aldric the Twice-Born in Etherain. Needs the Twice-Born Mark I, which is handed in.
+46008	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>Good. You kept your Mark. Now the road gets harder: 30 captains of level 150 or higher.
+46009	Defeat 30 captains of level 150 or higher.
+46010	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Keep this Mark. You will need it for the next step.
+46011	Class Change, step 3 of 5: defeat 30 captains of level 150 or higher, then return to Aldric the Twice-Born in Etherain. Needs the Twice-Born Mark II, which is handed in.
+46012	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>Good. You kept your Mark. Now the road gets harder: 10 mid-bosses of level 150 or higher.
+46013	Defeat 10 mid-bosses of level 150 or higher.
+46014	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Keep this Mark. You will need it for the next step.
+46015	Class Change, step 4 of 5: defeat 10 mid-bosses of level 150 or higher, then return to Aldric the Twice-Born in Etherain. Needs the Twice-Born Mark III, which is handed in.
+46016	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>One step left. The kings of the far lands: 3 bosses of level 150 or higher.<RETURN=1/><RETURN=1/>Bring me that, and you choose what you become.
+46017	Defeat 3 bosses of level 150 or higher.
+46018	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>It is done. Take this Seal. When you are ready, tell me which class you will become, and with which weapon.
+46019	Class Change, step 5 of 5: defeat 3 bosses of level 150 or higher, then return to Aldric the Twice-Born in Etherain. Needs the Twice-Born Mark IV, which is handed in.
+46020	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>A Berserker, then? With an Axe?<RETURN=1/><RETURN=1/>Give me the Seal and I will write your Writ. Use it in a town when you are ready. When it is done you will be logged out, and you will wake up as a Berserker.
+46021	Hand the Twice-Born Seal to Aldric the Twice-Born in Etherain.
+46022	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Here is your Writ. Make room in your bag before you use it: whatever a Berserker can't wear goes there.
+46023	Trade the Twice-Born Seal for a Twice-Born Writ: Berserker (Axe). Using the Writ changes your class and converts your equipped Elite and W gear. One class change per month.
+46024	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>A Berserker, then? With a Two-Handed Sword?<RETURN=1/><RETURN=1/>Give me the Seal and I will write your Writ. Use it in a town when you are ready. When it is done you will be logged out, and you will wake up as a Berserker.
+46025	Hand the Twice-Born Seal to Aldric the Twice-Born in Etherain.
+46026	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Here is your Writ. Make room in your bag before you use it: whatever a Berserker can't wear goes there.
+46027	Trade the Twice-Born Seal for a Twice-Born Writ: Berserker (Two-Handed Sword). Using the Writ changes your class and converts your equipped Elite and W gear. One class change per month.
+46028	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>A Dragon Knight, then? With a One-Handed Sword?<RETURN=1/><RETURN=1/>Give me the Seal and I will write your Writ. Use it in a town when you are ready. When it is done you will be logged out, and you will wake up as a Dragon Knight.
+46029	Hand the Twice-Born Seal to Aldric the Twice-Born in Etherain.
+46030	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Here is your Writ. Make room in your bag before you use it: whatever a Dragon Knight can't wear goes there.
+46031	Trade the Twice-Born Seal for a Twice-Born Writ: Dragon Knight (One-Handed Sword). Using the Writ changes your class and converts your equipped Elite and W gear. One class change per month.
+46032	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>A Dragon Knight, then? With a Spear?<RETURN=1/><RETURN=1/>Give me the Seal and I will write your Writ. Use it in a town when you are ready. When it is done you will be logged out, and you will wake up as a Dragon Knight.
+46033	Hand the Twice-Born Seal to Aldric the Twice-Born in Etherain.
+46034	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Here is your Writ. Make room in your bag before you use it: whatever a Dragon Knight can't wear goes there.
+46035	Trade the Twice-Born Seal for a Twice-Born Writ: Dragon Knight (Spear). Using the Writ changes your class and converts your equipped Elite and W gear. One class change per month.
+46036	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>A Shadow, then? With a Dagger?<RETURN=1/><RETURN=1/>Give me the Seal and I will write your Writ. Use it in a town when you are ready. When it is done you will be logged out, and you will wake up as a Shadow.
+46037	Hand the Twice-Born Seal to Aldric the Twice-Born in Etherain.
+46038	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Here is your Writ. Make room in your bag before you use it: whatever a Shadow can't wear goes there.
+46039	Trade the Twice-Born Seal for a Twice-Born Writ: Shadow (Dagger). Using the Writ changes your class and converts your equipped Elite and W gear. One class change per month.
+46040	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>A Shadow, then? With a Whip?<RETURN=1/><RETURN=1/>Give me the Seal and I will write your Writ. Use it in a town when you are ready. When it is done you will be logged out, and you will wake up as a Shadow.
+46041	Hand the Twice-Born Seal to Aldric the Twice-Born in Etherain.
+46042	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Here is your Writ. Make room in your bag before you use it: whatever a Shadow can't wear goes there.
+46043	Trade the Twice-Born Seal for a Twice-Born Writ: Shadow (Whip). Using the Writ changes your class and converts your equipped Elite and W gear. One class change per month.
+46044	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>A Valkyrie, then? With a Crossbow?<RETURN=1/><RETURN=1/>Give me the Seal and I will write your Writ. Use it in a town when you are ready. When it is done you will be logged out, and you will wake up as a Valkyrie.
+46045	Hand the Twice-Born Seal to Aldric the Twice-Born in Etherain.
+46046	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Here is your Writ. Make room in your bag before you use it: whatever a Valkyrie can't wear goes there.
+46047	Trade the Twice-Born Seal for a Twice-Born Writ: Valkyrie (Crossbow). Using the Writ changes your class and converts your equipped Elite and W gear. One class change per month.
+46048	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>A Valkyrie, then? With an Ether Weapon?<RETURN=1/><RETURN=1/>Give me the Seal and I will write your Writ. Use it in a town when you are ready. When it is done you will be logged out, and you will wake up as a Valkyrie.
+46049	Hand the Twice-Born Seal to Aldric the Twice-Born in Etherain.
+46050	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Here is your Writ. Make room in your bag before you use it: whatever a Valkyrie can't wear goes there.
+46051	Trade the Twice-Born Seal for a Twice-Born Writ: Valkyrie (Ether Weapon). Using the Writ changes your class and converts your equipped Elite and W gear. One class change per month.
+46052	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>An Elementalist, then? With a Staff?<RETURN=1/><RETURN=1/>Give me the Seal and I will write your Writ. Use it in a town when you are ready. When it is done you will be logged out, and you will wake up as an Elementalist.
+46053	Hand the Twice-Born Seal to Aldric the Twice-Born in Etherain.
+46054	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Here is your Writ. Make room in your bag before you use it: whatever an Elementalist can't wear goes there.
+46055	Trade the Twice-Born Seal for a Twice-Born Writ: Elementalist (Staff). Using the Writ changes your class and converts your equipped Elite and W gear. One class change per month.
+46056	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>An Elementalist, then? With an Orb?<RETURN=1/><RETURN=1/>Give me the Seal and I will write your Writ. Use it in a town when you are ready. When it is done you will be logged out, and you will wake up as an Elementalist.
+46057	Hand the Twice-Born Seal to Aldric the Twice-Born in Etherain.
+46058	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Here is your Writ. Make room in your bag before you use it: whatever an Elementalist can't wear goes there.
+46059	Trade the Twice-Born Seal for a Twice-Born Writ: Elementalist (Orb). Using the Writ changes your class and converts your equipped Elite and W gear. One class change per month.
+46060	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>A Mystic, then? With a Gauntlet?<RETURN=1/><RETURN=1/>Give me the Seal and I will write your Writ. Use it in a town when you are ready. When it is done you will be logged out, and you will wake up as a Mystic.
+46061	Hand the Twice-Born Seal to Aldric the Twice-Born in Etherain.
+46062	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Here is your Writ. Make room in your bag before you use it: whatever a Mystic can't wear goes there.
+46063	Trade the Twice-Born Seal for a Twice-Born Writ: Mystic (Gauntlet). Using the Writ changes your class and converts your equipped Elite and W gear. One class change per month.
+46064	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>A Mystic, then? With a Polearm?<RETURN=1/><RETURN=1/>Give me the Seal and I will write your Writ. Use it in a town when you are ready. When it is done you will be logged out, and you will wake up as a Mystic.
+46065	Hand the Twice-Born Seal to Aldric the Twice-Born in Etherain.
+46066	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Here is your Writ. Make room in your bag before you use it: whatever a Mystic can't wear goes there.
+46067	Trade the Twice-Born Seal for a Twice-Born Writ: Mystic (Polearm). Using the Writ changes your class and converts your equipped Elite and W gear. One class change per month.
+46068	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>A Hellroid, then? With a Hellroid Weapon?<RETURN=1/><RETURN=1/>Give me the Seal and I will write your Writ. Use it in a town when you are ready. When it is done you will be logged out, and you will wake up as a Hellroid.
+46069	Hand the Twice-Born Seal to Aldric the Twice-Born in Etherain.
+46070	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Here is your Writ. Make room in your bag before you use it: whatever a Hellroid can't wear goes there.
+46071	Trade the Twice-Born Seal for a Twice-Born Writ: Hellroid (Hellroid Weapon). Using the Writ changes your class and converts your equipped Elite and W gear. One class change per month.
+46072	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>A Witchblade, then? With an Arcblade?<RETURN=1/><RETURN=1/>Give me the Seal and I will write your Writ. Use it in a town when you are ready. When it is done you will be logged out, and you will wake up as a Witchblade.
+46073	Hand the Twice-Born Seal to Aldric the Twice-Born in Etherain.
+46074	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Here is your Writ. Make room in your bag before you use it: whatever a Witchblade can't wear goes there.
+46075	Trade the Twice-Born Seal for a Twice-Born Writ: Witchblade (Arcblade). Using the Writ changes your class and converts your equipped Elite and W gear. One class change per month.
+46076	<COLOR=FFE36C0A>[Quest Start - Aldric the Twice-Born]<RETURN=1/></COLOR>A Paladin, then? With a Lance?<RETURN=1/><RETURN=1/>Give me the Seal and I will write your Writ. Use it in a town when you are ready. When it is done you will be logged out, and you will wake up as a Paladin.
+46077	Hand the Twice-Born Seal to Aldric the Twice-Born in Etherain.
+46078	<COLOR=FFE36C0A>[Quest End - Aldric the Twice-Born]<RETURN=1/></COLOR>Here is your Writ. Make room in your bag before you use it: whatever a Paladin can't wear goes there.
+46079	Trade the Twice-Born Seal for a Twice-Born Writ: Paladin (Lance). Using the Writ changes your class and converts your equipped Elite and W gear. One class change per month.
 52000	<COLOR=FFE36C0A>[Quest Start - Waymarker Liesel]<RETURN=1/></COLOR>Welcome to my stretch of the road, traveller. I keep the contracts for Zapir Lake and the Forest Entrance. Start with this one; when it is done, there will be another.<RETURN=1/><RETURN=1/><COLOR=FFE36C0A>[Task]<RETURN=1/></COLOR>Defeat 6 Beastman Sentries and 6 Thornwood Sentries in Zapir Lake, then return to Waymarker Liesel.
 52001	Defeat 6 Beastman Sentries and 6 Thornwood Sentries in Zapir Lake, then return to Waymarker Liesel.
 52002	<COLOR=FFE36C0A>[Quest End - Waymarker Liesel]<RETURN=1/></COLOR>Good. Travellers will thank you, even if they never learn your name.

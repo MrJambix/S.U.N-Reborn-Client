@@ -34508,6 +34508,8 @@ start
 407602	Lottery Luck
 405090	Vault Expansion
 405091	Unlocks the next tab of your Cash Vault - tabs 6 to 10, one tab per use - for your whole ACCOUNT.\nIf the vault is open, the new tab appears straight away.
+405092	Storage Expansion
+405093	Unlocks the next tab of your Storage - tabs 6 to 50, one tab per use - for your whole ACCOUNT.\nIf the Storage is open, the new tab appears straight away.
 405130	Reborn Christmas Token
 405131	A token of the season, dropped by monsters during the Christmas event. Trade it with Holly, the Christmas Keeper, in Aukra. It cannot be traded with other players.
 405140	Endless Harmony and Balance Set

@@ -35797,7 +35797,12 @@ start
 59562	This player's equipment is private. You can see it because you are a GM.
 405090	Vault Expansion
 405091	Unlocks the next tab of your Cash Vault - tabs 6 to 10, one tab per use - for your whole ACCOUNT.\nIf the vault is open, the new tab appears straight away.
+405092	Storage Expansion
+405093	Unlocks the next tab of your Storage - tabs 6 to 50, one tab per use - for your whole ACCOUNT.\nIf the Storage is open, the new tab appears straight away.
 59356	Tab %d of your Cash Vault is locked. Each Vault Expansion from the Item Shop unlocks the next tab.
+59357	Tab %d of your Storage is locked. Each Storage Expansion unlocks the next tab.
+59358	Storage could not change pages. Please try again in a moment.
+59359	Put down the item you are holding before changing Storage pages.
 407001	Enfeeble Duration +1s
 407002	Enfeeble Duration +2s
 407003	Enfeeble Duration +3s
@@ -37722,7 +37727,7 @@ start
 415622	Raises your max HP, HP recovery, defense and evasion.
 415623	Raises your skill power and makes your skills cast faster.
 415624	Raises your max MP/SP, MP/SP recovery and how long your debuffs last on enemies.
-415625	Raises critical chance, critical damage, Heim found and your chance of better item rolls. High Luck also lowers your defense and resistances.
+415625	Raises critical chance, critical damage, Heim found and your chance of better item rolls. Stat points you spend on Luck lower your defense and resistances; Luck from your class, gear, pets and titles is free.
 415626	Points you can spend with the + buttons. Nothing changes until you press Apply.
 415627	The damage range of your normal attacks, before the target's defense.
 415628	Extra attack power from gear options and buffs.
@@ -39291,4 +39296,98 @@ start
 417167	15,000 SUN CHIPs!!
 417168	20,000 SUN CHIPs!!
 417169	30,000 SUN CHIPs!!
+417300	Beta Phase II Vanguard Sigil
+417301	Given to everyone who answered the call for Beta Phase II of S.U.N Reborn.\nKeep it in your bag and its power is always on. Nothing to equip, nothing to switch on.\nPremium doubles its EXP and Heim bonus.
+417302	Beta Phase II: The Vanguard
+417303	S.U.N Reborn Beta Phase II
+418000	Class Change
+418001	Class Change I: The Hunt
+418002	Class Change II: The Elite
+418003	Class Change III: The Captains
+418004	Class Change IV: The Wardens
+418005	Class Change V: The Kings
+418006	Class Change: Berserker (Axe)
+418007	Class Change: Berserker (Two-Handed Sword)
+418008	Class Change: Dragon Knight (One-Handed Sword)
+418009	Class Change: Dragon Knight (Spear)
+418010	Class Change: Shadow (Dagger)
+418011	Class Change: Shadow (Whip)
+418012	Class Change: Valkyrie (Crossbow)
+418013	Class Change: Valkyrie (Ether Weapon)
+418014	Class Change: Elementalist (Staff)
+418015	Class Change: Elementalist (Orb)
+418016	Class Change: Mystic (Gauntlet)
+418017	Class Change: Mystic (Polearm)
+418018	Class Change: Hellroid (Hellroid Weapon)
+418019	Class Change: Witchblade (Arcblade)
+418020	Class Change: Paladin (Lance)
+418021	Twice-Born Writ: Berserker (Axe)
+418022	Twice-Born Writ: Berserker (Two-Handed Sword)
+418023	Twice-Born Writ: Dragon Knight (One-Handed Sword)
+418024	Twice-Born Writ: Dragon Knight (Spear)
+418025	Twice-Born Writ: Shadow (Dagger)
+418026	Twice-Born Writ: Shadow (Whip)
+418027	Twice-Born Writ: Valkyrie (Crossbow)
+418028	Twice-Born Writ: Valkyrie (Ether Weapon)
+418029	Twice-Born Writ: Elementalist (Staff)
+418030	Twice-Born Writ: Elementalist (Orb)
+418031	Twice-Born Writ: Mystic (Gauntlet)
+418032	Twice-Born Writ: Mystic (Polearm)
+418033	Twice-Born Writ: Hellroid (Hellroid Weapon)
+418034	Twice-Born Writ: Witchblade (Arcblade)
+418035	Twice-Born Writ: Paladin (Lance)
+418036	Use it in a town to become a Berserker. Your equipped Elite and W gear turns into the Berserker set of the same tier with an Axe; anything a Berserker can't wear goes to your bag.\nYou are logged out when the change is done. Your level, EXP, Heim, guild, titles and seals stay. Your skills reset, your stat points come back to spend again, costumes come off, your look resets, and your class rankings start over.\nOne class change per month. Make room in your bag first.
+418037	Use it in a town to become a Berserker. Your equipped Elite and W gear turns into the Berserker set of the same tier with a Two-Handed Sword; anything a Berserker can't wear goes to your bag.\nYou are logged out when the change is done. Your level, EXP, Heim, guild, titles and seals stay. Your skills reset, your stat points come back to spend again, costumes come off, your look resets, and your class rankings start over.\nOne class change per month. Make room in your bag first.
+418038	Use it in a town to become a Dragon Knight. Your equipped Elite and W gear turns into the Dragon Knight set of the same tier with a One-Handed Sword; anything a Dragon Knight can't wear goes to your bag.\nYou are logged out when the change is done. Your level, EXP, Heim, guild, titles and seals stay. Your skills reset, your stat points come back to spend again, costumes come off, your look resets, and your class rankings start over.\nOne class change per month. Make room in your bag first.
+418039	Use it in a town to become a Dragon Knight. Your equipped Elite and W gear turns into the Dragon Knight set of the same tier with a Spear; anything a Dragon Knight can't wear goes to your bag.\nYou are logged out when the change is done. Your level, EXP, Heim, guild, titles and seals stay. Your skills reset, your stat points come back to spend again, costumes come off, your look resets, and your class rankings start over.\nOne class change per month. Make room in your bag first.
+418040	Use it in a town to become a Shadow. Your equipped Elite and W gear turns into the Shadow set of the same tier with a Dagger; anything a Shadow can't wear goes to your bag.\nYou are logged out when the change is done. Your level, EXP, Heim, guild, titles and seals stay. Your skills reset, your stat points come back to spend again, costumes come off, your look resets, and your class rankings start over.\nOne class change per month. Make room in your bag first.
+418041	Use it in a town to become a Shadow. Your equipped Elite and W gear turns into the Shadow set of the same tier with a Whip; anything a Shadow can't wear goes to your bag.\nYou are logged out when the change is done. Your level, EXP, Heim, guild, titles and seals stay. Your skills reset, your stat points come back to spend again, costumes come off, your look resets, and your class rankings start over.\nOne class change per month. Make room in your bag first.
+418042	Use it in a town to become a Valkyrie. Your equipped Elite and W gear turns into the Valkyrie set of the same tier with a Crossbow; anything a Valkyrie can't wear goes to your bag.\nYou are logged out when the change is done. Your level, EXP, Heim, guild, titles and seals stay. Your skills reset, your stat points come back to spend again, costumes come off, your look resets, and your class rankings start over.\nOne class change per month. Make room in your bag first.
+418043	Use it in a town to become a Valkyrie. Your equipped Elite and W gear turns into the Valkyrie set of the same tier with an Ether Weapon; anything a Valkyrie can't wear goes to your bag.\nYou are logged out when the change is done. Your level, EXP, Heim, guild, titles and seals stay. Your skills reset, your stat points come back to spend again, costumes come off, your look resets, and your class rankings start over.\nOne class change per month. Make room in your bag first.
+418044	Use it in a town to become an Elementalist. Your equipped Elite and W gear turns into the Elementalist set of the same tier with a Staff; anything an Elementalist can't wear goes to your bag.\nYou are logged out when the change is done. Your level, EXP, Heim, guild, titles and seals stay. Your skills reset, your stat points come back to spend again, costumes come off, your look resets, and your class rankings start over.\nOne class change per month. Make room in your bag first.
+418045	Use it in a town to become an Elementalist. Your equipped Elite and W gear turns into the Elementalist set of the same tier with an Orb; anything an Elementalist can't wear goes to your bag.\nYou are logged out when the change is done. Your level, EXP, Heim, guild, titles and seals stay. Your skills reset, your stat points come back to spend again, costumes come off, your look resets, and your class rankings start over.\nOne class change per month. Make room in your bag first.
+418046	Use it in a town to become a Mystic. Your equipped Elite and W gear turns into the Mystic set of the same tier with a Gauntlet; anything a Mystic can't wear goes to your bag.\nYou are logged out when the change is done. Your level, EXP, Heim, guild, titles and seals stay. Your skills reset, your stat points come back to spend again, costumes come off, your look resets, and your class rankings start over.\nOne class change per month. Make room in your bag first.
+418047	Use it in a town to become a Mystic. Your equipped Elite and W gear turns into the Mystic set of the same tier with a Polearm; anything a Mystic can't wear goes to your bag.\nYou are logged out when the change is done. Your level, EXP, Heim, guild, titles and seals stay. Your skills reset, your stat points come back to spend again, costumes come off, your look resets, and your class rankings start over.\nOne class change per month. Make room in your bag first.
+418048	Use it in a town to become a Hellroid. Your equipped Elite and W gear turns into the Hellroid set of the same tier with a Hellroid Weapon; anything a Hellroid can't wear goes to your bag.\nYou are logged out when the change is done. Your level, EXP, Heim, guild, titles and seals stay. Your skills reset, your stat points come back to spend again, costumes come off, your look resets, and your class rankings start over.\nOne class change per month. Make room in your bag first.
+418049	Use it in a town to become a Witchblade. Your equipped Elite and W gear turns into the Witchblade set of the same tier with an Arcblade; anything a Witchblade can't wear goes to your bag.\nYou are logged out when the change is done. Your level, EXP, Heim, guild, titles and seals stay. Your skills reset, your stat points come back to spend again, costumes come off, your look resets, and your class rankings start over.\nOne class change per month. Make room in your bag first.
+418050	Use it in a town to become a Paladin. Your equipped Elite and W gear turns into the Paladin set of the same tier with a Lance; anything a Paladin can't wear goes to your bag.\nYou are logged out when the change is done. Your level, EXP, Heim, guild, titles and seals stay. Your skills reset, your stat points come back to spend again, costumes come off, your look resets, and your class rankings start over.\nOne class change per month. Make room in your bag first.
+418051	Twice-Born Mark I
+418052	Twice-Born Mark II
+418053	Twice-Born Mark III
+418054	Twice-Born Mark IV
+418055	Twice-Born Seal
+418056	Twice-Born Pass
+418057	Proof of a step on the Twice-Born road. Bring it to Aldric the Twice-Born in Etherain to take the next step.
+418058	The last proof Aldric the Twice-Born asks for. Bring it to him and choose the class you will become.
+418059	Opens the Class Change road at Aldric the Twice-Born. Test item.
+415056	Season Pass
+415057	Season 1 rewards: Normal, Premium and Season Pass rows.
+418200	Season Pass
+418201	Season %d  -  %d days left
+418202	Tier %d / %d
+418203	%d points  -  this week %d / %d
+418204	Weekly limit reached  -  more points next week
+418205	Normal
+418206	Premium
+418207	Season Pass
+418208	Premium active
+418209	Inactive  -  progress kept
+418210	Owned
+418211	Not owned
+418212	Claim all
+418213	Tiers %d - %d
+418214	Tier %d
+418215	Claimed
+418216	Click to claim
+418217	Not reached
+418218	Locked
+418219	No reward on this tier
+418220	GM: +100 points
+418221	GM: toggle pass
+418222	GM: reset season
+418223	Season Pass: +%d points (%d total).
+418224	Season 1 has ended.
+418225	Season 1 has not started yet.
+418226	Earn points from missions, towers, Chaos Zone, Corrupted Temple and quests (from level %d). Hover a reward to see it.
+418227	Normal: everyone  -  Premium: while Premium is active  -  Season Pass: bought on the website
 end
