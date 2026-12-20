@@ -14025,6 +14025,7 @@ start
 6049	Invite Friends Event has ended.
 6050	Cannot find the target.
 42283	Экстремальное золотое железное кольцо
+42337	Go to <NPCNAME=50112/> and get <ITEMNAME=55014/>.
 5466	You have already accepted the quest.
 //їАИД 7:36 2010-02-23	
 158403	Triple Penguin
@@ -37913,6 +37914,9 @@ start
 408368	Claim all stopped: a reward could not be taken.
 408369	All done
 55006	Особые задания
+55104	Nightmare of Secrets
+55105	A nightmare that only the qualified can have.\nYou are qualified for the Chamber of Secrets Nightmare Trial.
+55106	Start Trial - Nightmare of Secrets
 50001	Forest of Beasts
 50002	Etherain Sewer
 50003	Frozen Palace

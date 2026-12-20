@@ -14023,6 +14023,7 @@ start
 6049	Invite Friends Event has ended.
 6050	Cannot find the target.
 42283	Extreme Gold Iron Ring
+42337	Go to <NPCNAME=50112/> and get <ITEMNAME=55014/>.
 5466	You have already accepted the quest.
 //오후 7:36 2010-02-23	
 158403	Triple Penguin
@@ -14859,6 +14860,9 @@ start
 2177	"Mission progress information has been updated. You can check it by pressing the ""O"" key."
 //오후 2:36 2010-08-24	
 55003	%s
+55104	Nightmare of Secrets
+55105	A nightmare that only the qualified can have.\nYou are qualified for the Chamber of Secrets Nightmare Trial.
+55106	Start Trial - Nightmare of Secrets
 2173	%s Mission Progress Information
 //오전 10:46 2010-08-25	
 2228	This item can only be used by %s class.
