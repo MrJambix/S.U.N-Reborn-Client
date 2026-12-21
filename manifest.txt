@@ -1,5 +1,5 @@
 # S.U.N Reborn patch manifest
-# generated 2026-12-20 18:35 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
+# generated 2026-12-20 22:11 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
 FORMAT 1
 BASEPATH files
 PATCH 2026-12-20
@@ -2931,7 +2931,7 @@ pack 0234b72b41cdb659299e7e904038a04613cfb99f519bd39448dbcbe7c9e93ee4 174904 Dat
 pack b35dbf07de273985d8b0be852755b614b31a9558bb6c26c8a5521b549c83a8c3 174904 Data\Armor\Paladin\W003\wing06_wing_b_no.dds
 pack df9fed2df058121afe977db709d87ea5703462ac57e32fe0383fdf21cc866435 349680 Data\Armor\Paladin\W003\wing06_wing_b_sp.dds
 script d62fc3b967862f1865163a8cb0389e3d8feff37ac50b21260adcdaf11ee72dd1 8175 Data\RidingInfo.txt
-script 73691c45ebb6991c57d95e91d3bf5b5e5bb9823f0937fc1fec410bb6cc885bcf 5549364 Data\NPCInfo.txt
+script a5483aea8821802b9acc1f6035197bc5f8a9a249d9d14ef725973488e0714848 5549394 Data\NPCInfo.txt
 script 299a21e165e431ec6f22a0d0a14e8db965effa804fcee5642a2aef138cb6f600 39658 Data\World.txt
 script 90362e1159145e176ebd6b927e64831fcb18d7a724eefee62126f440e9afd975 24234 Data\Worldsubinfo.txt
 script d32d7be7321086006d379cb7d4400884dd9dac085c6fe1142084c64796766005 65885 Data\MapEnterancePortal.txt
