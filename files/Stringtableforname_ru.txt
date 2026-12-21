@@ -5089,6 +5089,12 @@ start
 55069	Бинфорд
 55102	[Кошмар] Тайная палата
 55103	[Кошмар] Контрудары Хелрона
+55107	[Nightmare] Monster Coliseum
+55108	[Nightmare] Monster Coliseum Lv. 1
+55109	[Nightmare] Monster Coliseum Lv. 2
+55110	[Nightmare] Monster Coliseum Lv. 3
+55111	[Nightmare] Monster Coliseum Lv. 4
+55112	[Nightmare] Monster Coliseum Lv. 5
 406302	[Изменение характеристик] Исрафил
 405108	Вестник Нового года
 17509	Auto Hunt Recharger

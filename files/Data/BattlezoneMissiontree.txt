@@ -104,6 +104,11 @@ LGroup	SGroup	Order	Kind	ItemObtain	MName	LGroupStringCode	SGroupStringCode	MNam
 6	2	4	7	0	몬스터콜로세움Lv4	50130	55024	50135	0	60022	125	135	6801	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 6	2	5	7	0	몬스터콜로세움Lv5	50130	55024	55030	0	60024	135	177	6825	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 6	3	1	2	0	붕괴된에텔레인	50130	55025	55025	0	5	125	135	0	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
+6	4	1	7	0	몬스터콜로세움Lv1_악몽	50130	55107	55108	0	60062	35	45	55015	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
+6	4	2	7	0	몬스터콜로세움Lv2_악몽	50130	55107	55109	0	60063	65	75	55016	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
+6	4	3	7	0	몬스터콜로세움Lv3_악몽	50130	55107	55110	0	60064	95	105	55017	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
+6	4	4	7	0	몬스터콜로세움Lv4_악몽	50130	55107	55111	0	60065	125	135	55018	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
+6	4	5	7	0	몬스터콜로세움Lv5_악몽	50130	55107	55112	0	60066	135	177	55019	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 //6	4	1	7	0	추석이벤트_만월의습격	50130	55031	55031	0	60026	1	177	7630	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 //6	4	1	7	0	구정이벤트_가래떡도전장	50130	55045	55046	0	60018	1	177	56363	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 //6	4	1	7	0	추석이벤트_꿈에서본송편	50130	55056	55056	0	60027	30	177	5262	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	

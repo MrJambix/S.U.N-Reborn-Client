@@ -14863,6 +14863,16 @@ start
 55104	Nightmare of Secrets
 55105	A nightmare that only the qualified can have.\nYou are qualified for the Chamber of Secrets Nightmare Trial.
 55106	Start Trial - Nightmare of Secrets
+55113	[Nightmare] Colosseum Fight Ticket Lv. 1
+55114	[Nightmare] Colosseum Fight Ticket Lv. 2
+55115	[Nightmare] Colosseum Fight Ticket Lv. 3
+55116	[Nightmare] Colosseum Fight Ticket Lv. 4
+55117	[Nightmare] Colosseum Fight Ticket Lv. 5
+55118	A ticket that permits entry into Nightmare Monster Coliseum Level 1. Harder monsters, three times the EXP. (Recommended level: 35-45)
+55119	A ticket that permits entry into Nightmare Monster Coliseum Level 2. Harder monsters, three times the EXP. (Recommended level: 65-75)
+55120	A ticket that permits entry into Nightmare Monster Coliseum Level 3. Harder monsters, three times the EXP. (Recommended level: 95-105)
+55121	A ticket that permits entry into Nightmare Monster Coliseum Level 4. Harder monsters, three times the EXP. (Recommended level: 125-135)
+55122	A ticket that permits entry into Nightmare Monster Coliseum Level 5. Harder monsters, three times the EXP. (Recommended level: 135-177)
 2173	%s 미션 진행 정보
 //오전 10:46 2010-08-25	
 2228	해당 아이템은 %s 클래스만 사용할 수 있습니다.

@@ -5089,6 +5089,12 @@ start
 55069	Beanford
 55102	[Nightmare] Chamber of Secrets
 55103	[Nightmare] Counterattacks of Helron
+55107	[Nightmare] Monster Coliseum
+55108	[Nightmare] Monster Coliseum Lv. 1
+55109	[Nightmare] Monster Coliseum Lv. 2
+55110	[Nightmare] Monster Coliseum Lv. 3
+55111	[Nightmare] Monster Coliseum Lv. 4
+55112	[Nightmare] Monster Coliseum Lv. 5
 406302	[Stat Reroll] Israfil
 405108	Herald of the New Year
 17509	Auto Hunt Recharger
