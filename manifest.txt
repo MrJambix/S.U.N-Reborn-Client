@@ -1,8 +1,8 @@
 # S.U.N Reborn patch manifest
-# generated 2026-12-21 23:04 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
+# generated 2026-12-22 12:38 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
 FORMAT 1
 BASEPATH files
-PATCH 2026-12-21
+PATCH 2026-12-22
 script 903d3d8b6140118e520842b44e2366eddde878cc92d65c314775e692e8e72cbc 23470 Data\Attendance.txt
 script 45034a26d33cf82df31c80eea3c0bc6e0a0bf1547015a4659ac97e960891c724 705154 Data\RewardInfoList.txt
 loose 0fb2b79e919b4cd6169d442f8261174e2f2a52b4e4a40fbf00c60abe3b98bc6e 10357760 Sungame.exe
@@ -13,7 +13,7 @@ script b45bc10f031b81ccde27ecee594000c50e2ef0be899237cc596167005e7dee87 3942613 
 script b058aa9672ee4203bbc8fa119ea95242bbb17cfce67fbac30b4e6287055a3009 894722 Data\WeaponItemInfo.txt
 script b90391f1e4b02f6f8a18a172b469c71c8baed1f85d022cba348e6179da9b60fc 11929 Data\DominationInfo.txt
 script 501869a2a048518353edebf189847e1f80bf30f1f0222269f08342b0e4419e0b 611266 Data\AccessoryItemInfo.txt
-script 39bc293d15f9a0f6d22cbb228b67b0a7949961d936cf90e02d1f343935672680 2607683 Data\WasteItemInfo.txt
+script 539776b560b2af2c4f591f18ca6a2eb7520b9bb6ef6bc6b28e34281e51ecd631 2607683 Data\WasteItemInfo.txt
 loose 80c7b73dfc11a4ef5be75d2198ae3aac9269f74f4a944cf5f47e65f693296758 1753607 StringTable.txt
 loose c2890bdd97763ea1466aeea985095bf252a39e06302984495e5a53fec0194342 1753198 StringTable_en.txt
 loose e3821f412fdf8c87b36a668b52193c5a5674b92fecdac7650d9412aa42b120f1 1752287 StringTable_ru.txt
@@ -5816,7 +5816,7 @@ pack 9cf32c08cbd3e4f8ad34c0d224798736002dcd8d714e001ac360cdf0bd628fd6 48630 Data
 pack ac7d91a004b59d912d10cf56ad34d8964a766424ed271391ff72eb2fbaef4e3c 48644 Data\PC\Berserker_W\berserker_W.wzu
 pack 80413a1b832a7a3d8025a7815926fb930249ecb05a4cb857c8aa4547d751337e 42077 Data\PC\Mystic\Mystic.wzu
 pack dfb420da3468cfe5240fa1ab15683cfb9d9c84d9aaf76333fe1223f4966c1a8c 26881 Data\PC\Witchblade\WitchBlade.wzu
-script d77a2965f59a825ba43b76a08873c9681c95885622557de8f14c4eb405265752 1832 Data\CurrencyInfo.txt
+script 755fe12aab04c402f1b220544a68bd24d5e395d0b14101e3f65cee995e80dd1b 2187 Data\CurrencyInfo.txt
 pack 1a6309cbf15f94744a2185d35ce20beb43ec6c7a61db83f0e767b163ccb3a939 271 Data\Effect\x256.wzu
 pack 0f056ee51993cbd33505a1157afe711372d40407e84d1a979180899ac1187371 276 Data\Effect\x258.wzu
 pack d0ef0c7b718f287c18cd421dab559e5ea384d19ca6f837af585ca90b460eba84 276 Data\Effect\x259.wzu
