@@ -39294,6 +39294,12 @@ start
 417151	Permanently increases Luck by %s.
 417152	Effect: Fortune follows you on every hunt. Your Luck rises as this perk levels up.
 417153	Side effect: When used in duplication, Max HP is decreased.
+417154	Seasoned Adventurer
+417155	Effect: Every fight teaches you something. EXP from monsters rises as this perk levels up.
+417156	Golden Touch
+417157	Effect: Heim finds its way to you. Heim from monsters rises as this perk levels up.
+417158	Second Wind
+417159	Effect: You catch your breath faster. HP recovery rises as this perk levels up.
 417160	1,500 SUN CHIPs!!
 417161	2,000 SUN CHIPs!!
 417162	3,000 SUN CHIPs!!
