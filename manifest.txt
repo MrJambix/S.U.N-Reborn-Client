@@ -1,11 +1,11 @@
 # S.U.N Reborn patch manifest
-# generated 2026-12-21 19:23 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
+# generated 2026-12-21 19:35 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
 FORMAT 1
 BASEPATH files
 PATCH 2026-12-21
 script 903d3d8b6140118e520842b44e2366eddde878cc92d65c314775e692e8e72cbc 23470 Data\Attendance.txt
-script 6f3851a0fda757499893ae1f299058d2bb1850f21ac885cf1dbdabfc2b3149ff 705114 Data\RewardInfoList.txt
-loose a0fa7d2cb58323e4eea2960cc4ef59acb48db7b91a08c4c471a7a2a77ec283f8 10338304 Sungame.exe
+script 45034a26d33cf82df31c80eea3c0bc6e0a0bf1547015a4659ac97e960891c724 705154 Data\RewardInfoList.txt
+loose 8e86c5aea5206715388f883d86ce0d38844e35e5edbe96b690bbec24231e8b66 10338816 Sungame.exe
 loose e48a106428369efcdcf3487ac7938e164759b082b6949def36087e13f0a9d887 3623424 Launcher.exe
 loose cc2e2e309b5eaffdb0ceb77879e66e2d606cffb426af9b2c223957aa6fe37121 13283 Launcher.ini
 script 444e52d60543d6dee0b2792fe2763f090e742870d53ca2b26e67194af0de7235 1114952 Data\ChargeIteminfo.txt
@@ -875,7 +875,7 @@ pack a77cbdad44dbb73a03443ff68fc5605f9ad1e2277b2b0b1aba3c3253a545f409 174928 Dat
 pack c91e44330f626c27492663048367cf3d08d6f83e90d1786f1e50dfd333ba8cf8 8804 Data\Effect\A_2027_Badge_effect1.ewz
 pack 03269a109a163ddbcf791f07c230d24920c4be7e030ddd9a4e59128b5caa6a28 640 Data\Icon\element\Events\Badge_2027.dds
 pack 5c2831d58263dea668f9ebb0d0ddc599af8782b764df3a7b1106b6507cf1ab55 640 Data\Icon\element\Events\BetaPhase2_sigil.dds
-script 0b095384e78152c493fa27e67ec9cf7ee741f7d7bdc1c2832fca772454f60788 1490799 Data\QuestInfo.txt
+script 63bccb6554c4f196412deafa7bc1e5a9d1b6274a1e17d3b44029c56272241f50 1490795 Data\QuestInfo.txt
 script beaab2d4a5d6ad9ecc1328ee27e0d05108438a13eb1841486abc636171ead97a 180775 Data\NPCExtraInfo.txt
 loose 69931d050dcbd27877dc5e28188bfeb8c24805a66dac5d3065a1c4f69161c187 2853707 QuestText.txt
 loose 69931d050dcbd27877dc5e28188bfeb8c24805a66dac5d3065a1c4f69161c187 2853707 QuestText_en.txt
