@@ -13660,7 +13660,7 @@ start
 //오후 3:20 2009-12-11	
 3377	Temple of Blood Manager
 3379	Refund the takeover bid.
-3380	Pay the takeover bid
+3380	Temple of Blood holder reward
 //오전 9:39 2009-12-14	
 47350	Secret Potion
 47351	Secret Gem
@@ -13937,7 +13937,7 @@ start
 6075	Your friend is in a place where he/she cannot be summoned.
 6059	Waiting for the other player to respond.
 //오후 5:21 2010-02-03	
-3375	"The participant for this week's %s takeover is %s.\n50% of your bid, %s Heim, has been refunded."
+3375	%sYour guild, %s, holds Temple of Blood ground. Your share this week: %s Reborn Seals. Open this mail to claim them.
 //오후 5:53 2010-02-03	
 158248	Untouchable Tiger
 //오후 8:40 2010-02-04	
@@ -27328,8 +27328,8 @@ start
 159963	Full 0 Enchant 4 Socket Elite 2.5 Armor Box <Helroid>
 159964	Full 0 Enchant 3 Socket Elite 2.5 Armor Box <Helroid>
 //오후 5:31 2013-08-19
-5478	World Ranking
-5479	This is a World Ranking prize notification note.
+5478	Fastest Clear
+5479	Nightmare Fastest Clear daily reward
 //오후 6:59 2013-08-19
 204508	Hello! From now on the World Ranking can be checked from the action skill shortcut icon.
 204509	Hello! With the World Ranking reorganized, it can now be checked from the 'World Ranking' action skill shortcut icon.
@@ -30634,7 +30634,7 @@ start
 9047	October Premium Combination
 9048	November Premium Combination
 //오후 10:18 2014-11-18
-3277	Every Saturday the Temple of Blood Takeover is held. All guilds can take part freely, and the guild that completes the final imprint becomes the new owner of the area.\n\nTakeover Start Time : Saturday 20:00 ~ 20:45 server time (US Eastern)\n\n(1 Pledge of King is consumed each time you enter the Temple of Blood. )
+3277	Each region holds its own Temple of Blood Takeover once a week. All guilds can take part freely, and the guild that completes the final imprint becomes the new owner of the area.\n\nMon 20:00  Forest of Beasts\nTue 14:00  Etherain Sewer\nWed 20:00  Frozen Palace\nThu 14:00  Valley of the Dragonkin\nFri 20:00  Aiort Graveyard\nSat 20:00  Helron's Castle\n(45 minutes each, server time US Eastern)\n\nHold a zone in a region? To fight for another zone there, your guild must first win its Pledge of King bid, and only zones better than your best one can be bid on.\n\n(1 Pledge of King is consumed each time you enter the Temple of Blood. )
 //오후 3:29 2014-11-20
 9094	Recovery Potion Material
 9095	Special Potion Material
@@ -39410,4 +39410,40 @@ start
 418225	Season 1 has not started yet.
 418226	Earn points from missions, towers, Chaos Zone, Corrupted Temple and quests (from level %d). Hover a reward to see it.
 418227	Normal: everyone  -  Premium: while Premium is active  -  Season Pass: bought on the website
+418101	Takeover: every Monday 20:00 ~ 20:45 (server time, US Eastern)
+418102	Takeover: every Tuesday 14:00 ~ 14:45 (server time, US Eastern)
+418103	Takeover: every Wednesday 20:00 ~ 20:45 (server time, US Eastern)
+418104	Takeover: every Thursday 14:00 ~ 14:45 (server time, US Eastern)
+418105	Takeover: every Friday 20:00 ~ 20:45 (server time, US Eastern)
+418106	Takeover: every Saturday 20:00 ~ 20:45 (server time, US Eastern)
+418107	Held by: %s
+418108	Unclaimed - take it in the Temple of Blood Takeover
+418109	Bonuses for every member of the holding guild:
+418110	Holding several zones: each bonus counts once, at its highest value.
+418111	Your guild already holds a zone in this region that is as strong or stronger. You can only bid on zones here with better bonuses than your best one.
+418112	Your guild holds ground in this region, so here it can only fight for its own zones or for a zone it won the Pledge of King bid for.
+415058	Fastest Clear
+418120	Fastest Clear
+418121	All-time Nightmare records: the whole team's time from entering to the clear.
+418122	Ranked: teams of 3 or more players who are there from the start. Every day the top 3 teams of each board get Lv.3 Mayans by mail.
+418123	Loading...
+418124	No clears recorded yet. Be the first team on this board!
+418125	Rank
+418126	Time
+418127	Team
+418128	Date
+418129	Lv. %d
+418130	Forest of Beasts
+418131	Etherain Sewer
+418132	Frozen Palace
+418133	Dragonkin Valley
+418134	Chamber of Secrets
+418135	Coliseum Lv.1
+418136	Coliseum Lv.2
+418137	Coliseum Lv.3
+418138	Coliseum Lv.4
+418139	Coliseum Lv.5
+418140	Daily reward for each team member: #1 5 Lv.3 Mayan Jewel + 5 Lv.3 Mayan Metal, #2 3 + 3, #3 1 + 1
+418141	Your team holds #%s on the %s Fastest Clear board. Today's reward is attached and goes to your bag when you open this mail.
+418143	%d players
 end
