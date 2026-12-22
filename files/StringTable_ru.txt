@@ -39424,12 +39424,12 @@ start
 418112	Your guild holds ground in this region, so here it can only fight for its own zones or for a zone it won the Pledge of King bid for.
 415058	Fastest Clear
 418120	Fastest Clear
-418121	All-time Nightmare records: the whole team's time from entering to the clear.
-418122	Ranked: teams of 3 or more players who are there from the start. Every day the top 3 teams of each board get Lv.3 Mayans by mail.
+418121	All-time Nightmare records. Faster clears and bigger teams score more points.
+418122	Ranked: any team size, everyone there from the start. Every day the top 3 teams of each board get Lv.3 Mayans by mail.
 418123	Loading...
 418124	No clears recorded yet. Be the first team on this board!
 418125	Rank
-418126	Time
+418126	Points
 418127	Team
 418128	Date
 418129	Lv. %d
@@ -39446,4 +39446,5 @@ start
 418140	Daily reward for each team member: #1 5 Lv.3 Mayan Jewel + 5 Lv.3 Mayan Metal, #2 3 + 3, #3 1 + 1
 418141	Your team holds #%s on the %s Fastest Clear board. Today's reward is attached and goes to your bag when you open this mail.
 418143	%d players
+418144	%s pts
 end
