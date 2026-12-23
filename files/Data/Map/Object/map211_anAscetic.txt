@@ -1,0 +1,232 @@
+[VER1.0]
+
+[1.Map_object]
+
+<map211_object>
+mcr1 map01\map211_magicstone_01.WZU //붉은보석1
+mcr2 map01\map211_magicstone_02.WZU //붉은보석2
+mcr3 map01\map211_Magicstone_A.WZU //붉은보석3
+mcr4 map01\map211_Magicstone_D.WZU //붉은보석4
+mcr5 map01\map211_Magicstone_L.WZU //붉은보석5
+mcr6 map01\map211_Mine_Magicstone_F.WZU //붉은보석6
+mcr7 map01\map211_Mine_Magicstone_H.WZU //붉은보석7
+mcr8 map01\map211_Mine_Magicstone_J.WZU //붉은보석8
+mcr9 map01\map211_RedHeadVolcano_Crystal_I_01.WZU //붉은보석9
+mcra map01\map211_RedHeadVolcano_Crystal_I_02.WZU //붉은보석10
+mcrb map01\map211_RedHeadVolcano_Crystal_J_01.WZU //붉은보석11
+mcrc map01\map211_RedHeadVolcano_Crystal_J_02.WZU //붉은보석12
+mcrd map01\map211_stone_Statue_01.WZU //꼬깔석상
+mor1 map01\map211_Orc_relic_01.WZU //항아리1
+mor2 map01\map211_Orc_relic_02.WZU //항아리2
+wb01 map05\map05_z02_woodbox01.WZU //나무상자1
+wb02 map05\map05_z02_woodbox02.WZU //나무상자2
+wb03 map05\map05_z02_woodbox03.WZU //나무상자3
+wb04 map05\map05_z02_woodbox04.WZU //나무상자4
+cobn common_object\common_object_Box02_new.WZU //나무상자5
+entt map01\map211_entrance_object.WZU //보스룸입구틀
+
+<map211_optimization>
+op0a map01\map211_optimization_mesh01.WZU //동굴지대석순01
+op0b map01\map211_optimization_mesh02.WZU //동굴지대석순02
+op0c map01\map211_optimization_mesh03.WZU //동굴지대석순03
+op0d map01\map211_optimization_mesh04.WZU //동굴지대석순04
+op0e map01\map211_optimization_mesh05.WZU //동굴지대석순05
+op0f map01\map211_optimization_mesh06.WZU //동굴지대석순06
+op0g map01\map211_optimization_mesh07.WZU //동굴지대석순07
+op0h map01\map211_optimization_mesh08.WZU //동굴지대석순08
+op0i map01\map211_optimization_mesh09.WZU //동굴지대석순09
+op0j map01\map211_optimization_mesh10.WZU //동굴지대석순10
+op0k map01\map211_optimization_mesh11.WZU //동굴지대석순11
+op0l map01\map211_optimization_mesh12.WZU //동굴지대석순12
+op0m map01\map211_optimization_mesh13.WZU //동굴지대석순13
+op0n map01\map211_optimization_mesh14.WZU //동굴지대석순14
+op0o map01\map211_optimization_mesh15.WZU //동굴지대석순15
+op0p map01\map211_optimization_mesh16.WZU //동굴지대석순16
+op0q map01\map211_optimization_mesh17.WZU //동굴지대석순17
+op0r map01\map211_optimization_mesh18.WZU //동굴지대석순18
+op0s map01\map211_optimization_mesh19.WZU //동굴지대석순19
+op0t map01\map211_optimization_mesh20.WZU //동굴지대석순20
+op0u map01\map211_optimization_mesh21.WZU //동굴지대석순21
+op0v map01\map211_optimization_mesh22.WZU //동굴지대석순22
+op0w map01\map211_optimization_main01.WZU //메인구덩이오브제01
+op0x map01\map211_optimization_main02.WZU //메인구덩이오브제02
+op0y map01\map211_optimization_main03.WZU //메인구덩이오브제03
+op0z map01\map211_optimization_main04.WZU //메인구덩이오브제04
+op1a map01\map211_optimization_main05.WZU //메인구덩이오브제05
+op1b map01\map211_optimization_main06.WZU //메인구덩이오브제06
+op1c map01\map211_optimization_main07.WZU //메인구덩이오브제07
+op1d map01\map211_optimization_main08.WZU //메인구덩이오브제08
+op1e map01\map211_optimization_main09.WZU //메인구덩이오브제09
+op1f map01\map211_optimization_main10.WZU //메인구덩이오브제10
+op1g map01\map211_optimization_main11.WZU //메인구덩이오브제11
+op1h map01\map211_optimization_main12.WZU //메인구덩이오브제12
+op1i map01\map211_optimization_main13.WZU //메인구덩이오브제13
+op1j map01\map211_optimization_main14.WZU //메인구덩이오브제14
+op1k map01\map211_optimization_main15.WZU //메인구덩이오브제15
+op1l map01\map211_optimization_main16.WZU //메인구덩이오브제16
+op1m map01\map211_optimization_main17.WZU //메인구덩이오브제17
+op1n map01\map211_optimization_main18.WZU //메인구덩이오브제18
+op1o map01\map211_optimization_main19.WZU //메인구덩이오브제19
+op1p map01\map211_optimization_main20.WZU //메인구덩이오브제20
+op1q map01\map211_optimization_main21.WZU //메인구덩이오브제21
+op1r map01\map211_optimization_main22.WZU //메인구덩이오브제22
+op1s map01\map211_optimization_main23.WZU //메인구덩이오브제23
+op1t map01\map211_optimization_main24.WZU //메인구덩이오브제24
+op1u map01\map211_optimization_main25.WZU //메인구덩이오브제25
+op1v map01\map211_optimization_main26.WZU //메인구덩이오브제26
+op1w map01\map211_optimization_main27.WZU //메인구덩이오브제27
+op1x map01\map211_optimization_main28.WZU //메인구덩이오브제28
+op1y map01\map211_optimization_main29.WZU //메인구덩이오브제29
+op1z map01\map211_optimization_main30.WZU //메인구덩이오브제30
+op2a map01\map211_optimization_main31.WZU //메인구덩이오브제31
+op2b map01\map211_optimization_main32.WZU //메인구덩이오브제32
+op2c map01\map211_optimization_main33.WZU //메인구덩이오브제33
+op2d map01\map211_optimization_main34.WZU //메인구덩이오브제34
+op2e map01\map211_optimization_main35.WZU //메인구덩이오브제35
+op2f map01\map211_optimization_main36.WZU //메인구덩이오브제36
+op2g map01\map211_optimization_main37.WZU //메인구덩이오브제37
+op2h map01\map211_optimization_main38.WZU //메인구덩이오브제38
+op2i map01\map211_optimization_main39.WZU //메인구덩이오브제39
+op2j map01\map211_optimization_main40.WZU //메인구덩이오브제40
+op2k map01\map211_optimization_main41.WZU //메인구덩이오브제41
+op3a map01\map211_optimization_Tree01.WZU //메인트리뿌리01
+op3b map01\map211_optimization_Tree02.WZU //메인트리뿌리02
+op3c map01\map211_optimization_Tree03.WZU //메인트리뿌리03
+op3d map01\map211_optimization_Tree04.WZU //메인트리뿌리04
+op3e map01\map211_optimization_Tree05.WZU //메인트리뿌리05
+op3f map01\map211_optimization_Tree06.WZU //메인트리뿌리06
+op3g map01\map211_optimization_Tree07.WZU //메인트리뿌리07
+op3h map01\map211_optimization_Tree08.WZU //메인트리뿌리08
+op3i map01\map211_optimization_Tree09.WZU //메인트리뿌리09
+op3j map01\map211_optimization_Tree10.WZU //메인트리뿌리10
+
+<common_object>
+Hd01 common_object\map01_h01_leaves01.WZU
+Hd02 common_object\map01_h01_leaves02.WZU
+Hd03 common_object\map01_h01_leaves03.WZU
+Hd04 common_object\map01_h01_leaves04.WZU
+Hd05 common_object\map01_h01_leaves05.WZU
+Hd06 common_object\map01_h01_leaves06.WZU
+Hd07 common_object\map01_h01_leaves07.WZU
+Hd08 common_object\map01_h01_leaves08.WZU
+Hd09 common_object\map01_h01_leaves09.WZU
+Hd10 common_object\map01_h01_leaves10.WZU
+Hd11 common_object\map01_h01_leaves11.WZU
+Hd12 common_object\map01_h01_leaves12.WZU
+Hd13 common_object\map01_h01_leaves13.WZU
+Hd14 common_object\common_object_Twisted_10.WZU
+hd15 map01\map01_hidden_wfall.WZU
+bly1 common_object\animal_butterfly_01.WZU
+
+<tree>
+m4t6 map04\map04_z04_tree06.WZU
+tr01 common_object\tree_bits_01.WZU
+tr02 common_object\tree_bits_02.WZU
+tr03 common_object\tree_bits_03.WZU
+tr04 common_object\tree_bits_04.WZU
+tr05 common_object\tree_bits_05.WZU
+tr06 map_Esode\map_Esode_M_foresttree_04.WZU
+tr07 map_Esode\map_Esode_M_foresttree_05.WZU
+tr09 map_Esode\map_Esode_M_foresttree_14.WZU
+
+<mushroom>
+em01 common_object\mushroom_01.WZU
+em02 common_object\mushroom_02.WZU
+em03 common_object\mushroom_03.WZU
+em04 common_object\mushroom_04.WZU
+em05 common_object\mushroom_05.WZU
+em06 common_object\mushroom_06.WZU
+em07 common_object\mushroom_07.WZU
+
+<rocks>
+ps01 Map01\passage_stone001.wzu
+ps02 Map01\passage_stone002.wzu
+ps03 Map01\passage_stone003.wzu
+ps04 Map01\passage_stone004.wzu
+rk21 map01\rock02_01.wzu
+rk22 map01\rock02_02.wzu
+rk23 map01\rock02_03.wzu
+sr01 map01\map01_small_rocks01.wzu
+sr02 map01\map01_small_rocks02.wzu
+2r01 map01\map211_rock01.WZU //고행자의길지역_바위1
+2r02 map01\map211_rock05.WZU //고행자의길지역_바위2
+2r03 map01\map211_rock05_1.WZU //고행자의길지역_바위3
+2r04 map01\map211_rock06.WZU //고행자의길지역_바위4
+2r05 map01\map211_rock06_1.WZU //고행자의길지역_바위5
+2r06 map01\map211_rock12.WZU //고행자의길지역_바위6
+2r07 map01\map211_rock12_1.WZU //고행자의길지역_바위7
+2r08 map01\map211_rock12_2.WZU //고행자의길지역_바위8
+2r09 map01\map211_rock13.WZU //고행자의길지역_바위9
+2r10 map01\map211_rock13_1.WZU //고행자의길지역_바위10
+
+<balk>
+BL04 map02\map02_z01_balk2_01.wzu
+BL05 map02\map02_z01_balk2_02.wzu
+BL06 map02\map02_z01_balk2_03.wzu
+
+<stone>
+{waterway}
+WS09 map02\map02_z01_waterway_stone_09.wzu
+WS10 map02\map02_z01_waterway_stone_10.wzu
+WS11 map02\map02_z01_waterway_stone_11.wzu
+WS16 map02\map02_z01_waterway_stone_16.wzu
+WS17 map02\map02_z01_waterway_stone_17.wzu
+
+<Light>
+LT01 common_effect\lightway.wzu
+LT02 common_effect\light.wzu
+
+[2.Effect]
+cp01 common_effect\map_battle_campfire.WZU
+me01 common_effect\BG_flower_leaf.WZU
+me03 common_effect\BG_Water_Course.WZU
+me04 common_effect\BG_Water_Course_thin.WZU
+me06 common_effect\BG_Water_Wave.WZU
+me07 common_effect\BG_Water_Wave2.WZU
+me10 common_effect\BG_Wind_Snow.WZU
+pwf1 common_effect\passage_waterfall001.WZU
+pwf2 common_effect\passage_waterfall002.WZU
+etw1 common_effect\effect_tringel_water01.WZU
+etw2 common_effect\effect_tringel_water02.WZU
+ne01 common_effect\effect_etherain_fountain001.wzu
+ne06 common_effect\effect_etherain_smoke01.WZU
+to01 map02\map02_z04_torch.wzu
+ef09 common_effect\effect_glowlyfly.wzu
+efi1 common_effect\map_Effects_Fantastic01.WZU //반짝반짝환상적인_대
+efi2 common_effect\map_Effects_Fantastic02.WZU //반짝반짝환상적인_중
+efi3 common_effect\map_Effects_Fantastic03.WZU //반짝반짝환상적인_소
+eff1 common_effect\map_Trigger_effect.WZU //트리거장치에붙일수있는이팩트
+effb common_effect\map_Trigger_effect_Big5size.WZU //트리거장치에붙일수있는이팩트5사이즈
+
+[3.Lookpoint]
+LKDM  common_object\common_lookdummy.wzu
+LKMO  common_object\common_lookdummy_1.wzu
+
+[4.Potal]
+pT01 common_effect\Effect_portal1.WZU
+wpnt common_object\waypoint01.wzu
+pT05 common_effect\effect_Potal_Main.WZU
+pT06 common_effect\effect_Potal_Sub.WZU
+pT03 common_effect\Effect_portal3.WZU
+
+[5.HF_object]
+
+[6.Mission_object]
+<trigger_object>
+t6m1 common_object\map206_trigger_mushroom01_A000.WZU //독가루살포버섯1
+t6m2 common_object\map206_trigger_mushroom02_A000.WZU //독가루살포버섯2
+fpf1 common_effect\map_50top_full_poisonfog.WZU //길막기용이팩트
+eps1 common_effect\common_Effect_PoisonSmoke.WZU //독구름
+t6sm common_effect\map206_trigger_summonMagic_A000.wzu //소환마법진
+co10 common_object\common_object_Box01.WZU //상자
+tsb1 map01\map211_StorageBox.WZU //신비로워보이는상자
+tsb2 map01\map211_Brazier_A.WZU //신비로운항아리
+trbd map01\map211_Trigger_Boss_door.WZU //보스룸문
+Tg02 map02\map02_trigger_Block.WZU
+crrf map209\map209_Careeroff_rock.WZU //미션전용길막기바위
+MA14 common_effect\I_RecklessFlash_effect1.WZU
+MA11 common_effect\I_MagicSquare1_effect1.WZU
+MA12 common_effect\I_MagicSquare1_effect2.WZU
+tk07 map01\map01_trigger_attack-tree.WZU //덩쿨
+mT08 map04\Map04_02_Trigger_StoneWall.WZU //돌무더기
+bpnR common_object\battle_potal_03.WZU //세리엔트지역점령전포탈

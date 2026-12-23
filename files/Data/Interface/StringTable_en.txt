@@ -14873,6 +14873,12 @@ start
 55120	A ticket that permits entry into Nightmare Monster Coliseum Level 3. Harder monsters, three times the EXP. (Recommended level: 95-105)
 55121	A ticket that permits entry into Nightmare Monster Coliseum Level 4. Harder monsters, three times the EXP. (Recommended level: 125-135)
 55122	A ticket that permits entry into Nightmare Monster Coliseum Level 5. Harder monsters, three times the EXP. (Recommended level: 135-177)
+55126	Nightmare Earth Key
+55127	[Nightmare] Trial of Earth -- thirty floors of harder monsters, Lv. 177-185. Three times the EXP and the drops. (Recommended level: 177-185)
+55128	Nightmare Water Key
+55129	[Nightmare] Trial of Water -- thirty floors of harder monsters, Lv. 177-185. Three times the EXP and the drops. (Recommended level: 177-185)
+55130	[Nightmare] Colosseum Fight Ticket Lv. 6
+55131	A ticket that permits entry into Nightmare Monster Coliseum Level 6. Harder monsters, three times the EXP and the drops. (Recommended level: 177-185)
 2173	%s Mission Progress Information
 //오전 10:46 2010-08-25	
 2228	This item can only be used by %s class.
@@ -33339,6 +33345,23 @@ start
 42728	Summons Red Monkey [Ⅴ] (bonus when summoned; additional bonuses when its loyalty reaches 60% and 100%)\nThe effects of Red Monkey [Ⅴ] lasts until 2016, in 2017 there will be any effect disappears
 42729	Summons Red Monkey [Ⅵ] (bonus when summoned; additional bonuses when its loyalty reaches 60% and 100%)\nThe effects of Red Monkey [Ⅵ] lasts until 2016, in 2017 there will be any effect disappears
 42730	Summons Red Monkey [Ω] (bonus when summoned; additional bonuses when its loyalty reaches 60% and 100%)\nThe effects of Red Monkey [Ω] lasts until 2016, in 2017 there will be any effect disappears
+42761	[E-4.5 -> E-5] Elite Evolution Additive
+42762	Additives required to evolve the [E-4.5] item to the [E-5] item.
+42763	[E-5 -> E-5.5] Elite Evolution Additive
+42764	Additives required to evolve the [E-5] item to the [E-5.5] item.
+42765	Crystals of Protection Lv 5
+42766	Mysterious crystal that forms when Elite 5 Armor is crystalized.
+42767	Crystals of Destruction Lv 5
+42768	Mysterious crystal that forms when Elite 5 Weapon is crystalized.
+42769	[E-5.5 -> E-6] Elite Evolution Additive
+42770	Additives required to evolve the [E-5.5] item to the [E-6] item.
+42771	[E-6 -> E-6.5] Elite Evolution Additive
+42772	Additives required to evolve the [E-6] item to the [E-6.5] item.
+42773	Crystals of Protection Lv 6
+42774	Mysterious crystal that forms when Elite 6 Armor is crystalized.
+42775	Crystals of Destruction Lv 6
+42776	Mysterious crystal that forms when Elite 6 Weapon is crystalized.
+42777	Elite Crystals
 47740	Nectarine
 42074	Event Production
 //오후 6:26 2016-01-11	
@@ -33617,6 +33640,7 @@ start
 91147	Shining Liberation Stone
 91148	Releases a skill's latent power, strengthening its effects or adding new ones.\nThe number of liberation effects is decided at random, from 1 to 3.\nRight-click this stone in your bag to liberate a skill.\n\n[Effect Count Chance]\n- 1 effect: 65%\n- 2 effects: 30%\n- 3 effects: 5%
 92214	[Gift] Shining Liberation Stone
+92229	High-Class Material
 202006	Absorb Duration +0.5s
 202007	Absorb Duration +2.5s
 202008	Absorb Duration +3s

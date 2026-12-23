@@ -20,6 +20,8 @@
 
 FORMAT 1
 
+[2026-12-24] update | The road to 185: the level cap is now 185, with Path of the Ascetic, Gaia Tears Oasis, Moraine Trade Port and the Ascetic Valley mission, the Second Sun Act V, Nightmare Trial of Earth and Nightmare Trial of Water, Nightmare Monster Colosseum Lv.6, new titles for reaching level 180 and 185, and a new login screen for Beta Phase II
+
 [2026-12-21] update | The launcher can now install the game for you: run Launcher.exe in an empty folder (or anywhere) and it downloads the full client, picks up where it left off if your connection drops, checks every file, and makes Desktop and Start menu shortcuts
 
 [2026-12-04] update | Auto-Hunting can now be used inside the Monster Colosseum, in every round from Lv.1 to Lv.5

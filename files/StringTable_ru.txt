@@ -29779,7 +29779,7 @@ start
 180821	Kuh.. how can this be..
 //їАИД 9:56 2014-08-05
 402249	Proof of Qualification-Trial of Light
-402250	[Nightmare Trial] Trial of Light
+402250	Trial of Light
 //їААь 11:08 2014-08-07
 43613	Grade 7 weapon for each class
 43614	Grade 8 weapon for each class
@@ -29858,14 +29858,14 @@ start
 46989	Awards boxes to be paid to all the warriors who participated in the Siege of Mont Shine
 45158	Box of Lords
 //їАИД 5:16 2014-08-12
-155830	[Nightmare Trial] Light Trial
-155844	[Nightmare] Eliminate the traitors in the Light Trial!
-155845	[Nightmare Trial] The low-grade traitors
-155846	[Nightmare] Eliminate the Lv168 Boss for each class in the Light Trial!
-159992	[Nightmare Trial] Formidable traitors
-159993	[Nightmare] Eliminate the Lv169 Boss for each class in the Light Trial!
-159994	[Nightmare Trial] Powerful traitors
-159995	[Nightmare] Eliminate the Lv170 Boss for each class in the Light Trial!
+155830	Trial of Light
+155844	Eliminate the traitors in the Trial of Light!
+155845	[Trial of Light] The low-grade traitors
+155846	Eliminate the Lv168 Boss for each class in the Trial of Light!
+159992	[Trial of Light] Formidable traitors
+159993	Eliminate the Lv169 Boss for each class in the Trial of Light!
+159994	[Trial of Light] Powerful traitors
+159995	Eliminate the Lv170 Boss for each class in the Trial of Light!
 11996	Troops to punish the traitor
 //їААь 10:34 2014-08-18
 9709	Advanced Materials Items
@@ -33328,6 +33328,23 @@ start
 42728	Summons Red Monkey [Ґґ] (bonus when summoned; additional bonuses when its loyalty reaches 60% and 100%)\nThe effects of Red Monkey [Ґґ] lasts until 2016, in 2017 there will be any effect disappears
 42729	Summons Red Monkey [Ґµ] (bonus when summoned; additional bonuses when its loyalty reaches 60% and 100%)\nThe effects of Red Monkey [Ґµ] lasts until 2016, in 2017 there will be any effect disappears
 42730	Summons Red Monkey [§Щ] (bonus when summoned; additional bonuses when its loyalty reaches 60% and 100%)\nThe effects of Red Monkey [§Щ] lasts until 2016, in 2017 there will be any effect disappears
+42761	[E-4.5 -> E-5] Elite Evolution Additive
+42762	Additives required to evolve the [E-4.5] item to the [E-5] item.
+42763	[E-5 -> E-5.5] Elite Evolution Additive
+42764	Additives required to evolve the [E-5] item to the [E-5.5] item.
+42765	Crystals of Protection Lv 5
+42766	Mysterious crystal that forms when Elite 5 Armor is crystalized.
+42767	Crystals of Destruction Lv 5
+42768	Mysterious crystal that forms when Elite 5 Weapon is crystalized.
+42769	[E-5.5 -> E-6] Elite Evolution Additive
+42770	Additives required to evolve the [E-5.5] item to the [E-6] item.
+42771	[E-6 -> E-6.5] Elite Evolution Additive
+42772	Additives required to evolve the [E-6] item to the [E-6.5] item.
+42773	Crystals of Protection Lv 6
+42774	Mysterious crystal that forms when Elite 6 Armor is crystalized.
+42775	Crystals of Destruction Lv 6
+42776	Mysterious crystal that forms when Elite 6 Weapon is crystalized.
+42777	Elite Crystals
 47740	Nectarine
 42074	Event Production
 //їАИД 6:26 2016-01-11	
@@ -33808,6 +33825,7 @@ start
 91147	Shining Liberation Stone
 91148	Releases a skill's latent power, strengthening its effects or adding new ones.\nThe number of liberation effects is decided at random, from 1 to 3.\nRight-click this stone in your bag to liberate a skill.\n\n[Effect Count Chance]\n- 1 effect: 65%\n- 2 effects: 30%\n- 3 effects: 5%
 92214	[Gift] Shining Liberation Stone
+92229	High-Class Material
 202006	Absorb Duration +0.5s
 202007	Absorb Duration +2.5s
 202008	Absorb Duration +3s
@@ -37927,6 +37945,12 @@ start
 55120	A ticket that permits entry into Nightmare Monster Coliseum Level 3. Harder monsters, three times the EXP. (Recommended level: 95-105)
 55121	A ticket that permits entry into Nightmare Monster Coliseum Level 4. Harder monsters, three times the EXP. (Recommended level: 125-135)
 55122	A ticket that permits entry into Nightmare Monster Coliseum Level 5. Harder monsters, three times the EXP. (Recommended level: 135-177)
+55126	Nightmare Earth Key
+55127	[Nightmare] Trial of Earth -- thirty floors of harder monsters, Lv. 177-185. Three times the EXP and the drops. (Recommended level: 177-185)
+55128	Nightmare Water Key
+55129	[Nightmare] Trial of Water -- thirty floors of harder monsters, Lv. 177-185. Three times the EXP and the drops. (Recommended level: 177-185)
+55130	[Nightmare] Colosseum Fight Ticket Lv. 6
+55131	A ticket that permits entry into Nightmare Monster Coliseum Level 6. Harder monsters, three times the EXP and the drops. (Recommended level: 177-185)
 50001	Forest of Beasts
 50002	Etherain Sewer
 50003	Frozen Palace
@@ -38157,6 +38181,16 @@ start
 409522	Every ring and necklace earned through achievements, the Ring of Luck and the proof of Ignis, forged into a single ring.
 409523	Every ring and necklace earned through achievements, the Ring of Luck and the proof of Ignis, forged into a single necklace.
 409524	Completion Accessory
+409525	The Gigant Arm of Completion
+409526	The Draconic Claw of Completion
+409527	The Helron Crasher of Completion
+409528	The Solid Arm of Completion
+409529	The Frost Nail (P) of Completion
+409530	The Phantom Silhouette of Completion
+409531	The Empress of Ruin of Completion
+409532	The Crimson Trigger of Completion
+409533	The Frost Nail of Completion
+409534	Every Kalbus of your class from Lv.80 to Lv.140, combined in the Cube. Wear it with two Rings of Completion and the Necklace of Completion for the Completion set bonus.
 59653	Оружие и броня с ограниченным сроком не могут передать облик.
 59654	Этот образ пуст. Нажмите ПКМ, чтобы сохранить то, что надето сейчас.
 59655	Образ %d сохранён.
@@ -38869,6 +38903,10 @@ start
 59815	That didn't work. Try again.
 59816	Please wait a moment before trying that again.
 59817	Potions
+90025	You became Lv. 180.
+90026	You became Lv. 185.
+92025	You became Lv. 180.
+92026	You became Lv. 185.
 181974	[E-9] Peruna
 181975	[E-9] Tiama
 181976	[E-9] Kama
@@ -38891,6 +38929,17 @@ start
 204995	[E-8 to E-8.5] Elite Evolution Additive
 204997	Guardian Crystal Lv.8.5
 204999	Destruction Crystal Lv.8.5
+406126	The Long Way Round
+406127	Nothing Walks This Road Clean
+406128	The Column on the Right
+406129	The Valley Keeps Its Own
+406130	Clean Water, Dirty Hands
+406131	Gaia's Tears
+406132	Survey Under the Sand
+406133	Shambalia's Road
+406134	A Harbour Called Esmara
+406135	Manifest of the Lattice
+406136	Esmara-Bound
 409300	[E-9.5] Dark Peruna
 409301	[E-9.5] Dark Tiama
 409302	[E-9.5] Dark Kama
@@ -38923,6 +38972,8 @@ start
 406862	Крылья с розовыми перьями: Тень
 406863	Крылья с розовыми перьями: Мистик
 406864	Крылья с розовыми перьями: Ведьма клинка
+407848	Zenith Seeker
+407849	Zenith Paragon
 408729	Красные крылья: Хеллроид
 408730	Позолоченные крылья: Хеллроид
 408731	Чёрные крылья: Хеллроид
@@ -39447,4 +39498,5 @@ start
 418141	Your team holds #%s on the %s Fastest Clear board. Today's reward is attached and goes to your bag when you open this mail.
 418143	%d players
 418144	%s pts
+418145	Coliseum Lv.6
 end

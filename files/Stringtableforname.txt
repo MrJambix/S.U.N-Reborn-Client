@@ -4487,7 +4487,7 @@ start
 //오전 11:11 2014-07-31	
 18023	Dependent Cerberus
 //오후 10:47 2014-08-05
-52050	[Nightmare]Trial of Light
+52050	Trial of Light
 50986	UP Operator
 //오후 6:35 2014-08-14
 52999	[Mission] Crashed Pride
@@ -5095,6 +5095,9 @@ start
 55110	[Nightmare] Monster Coliseum Lv. 3
 55111	[Nightmare] Monster Coliseum Lv. 4
 55112	[Nightmare] Monster Coliseum Lv. 5
+55123	[Nightmare] Trial of Earth
+55124	[Nightmare] Trial of Water
+55125	[Nightmare] Monster Coliseum Lv. 6
 406302	[Stat Reroll] Israfil
 405108	Herald of the New Year
 17509	Auto Hunt Recharger
@@ -5128,4 +5131,50 @@ start
 17549	Waymarker Anselm
 17550	Waymarker Nadia
 17551	Waymarker Evander
+17567	Fire Temple Tracker
+17568	Fire Temple Sentinel
+17569	Fire Temple Elite Sentinel
+17570	Watch Captain Kookol
+17571	Grotesque Ether Apprentice
+17572	Grotesque Ether Researcher
+17573	Grotesque Chief Ether Researcher
+17574	Lab Director Colley
+17575	Rotten Sap Horror
+17576	Supply Keeper
+17577	Supply Tracker
+17578	Quartermaster
+17579	Supply Officer Urpa
+17580	Fire Temple Monk
+17581	Fire Temple Battle Monk
+17582	Fire Temple Elite Battle Monk
+17583	Fire Inquisitor Maiden
+17584	Venomous Orb Spider
+17585	Venomous Tiger Spider
+17586	Queen Spider Mary Jane
+17587	Savage Brown Ogre Soldier
+17588	Savage Brown Ogre Veteran
+17589	Savage Brown Ogre Elite
+17590	Brown Ogre Chieftain Korok
+17591	Desert Hookworm
+17592	Desert Phantom Hookwasp
+17593	Oasis Whip Vine
+17594	Oasis Man-Eater Flower
+17610	Wraith of the Ascetic
+17611	Gigas
+17612	Purifier Ruan
+17613	Hidden Ascetic Dig
+17614	Karnatus Black Swordsman
+17615	Karnatus Dark Assassin
+17616	Poison Spore Mushroom
+17617	Pit Spider
+17618	Pit Soldier Spider
+17619	Valley Vine
+17620	Great Valley Mana Flower
+19679	Erini
+19693	Airship Guard
+19695	Guild Merchant
+19696	Ferryman Karen
+19701	Recorder Kar'en
+19702	Overseer Ravi
+35970	Crystal of Blessing
 end

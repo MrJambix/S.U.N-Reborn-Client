@@ -508,3 +508,7 @@ FieldCode	FieldMapDir	FieldEnd
 //2015조난당한눈사람							
 44	Map\Object\map03\map03_Snow.wut					//조난당한눈사람	
 45	Map\Object\map03\map03_SnowChance.wut					//조난당한눈사람(찬스타임)	
+144	Map\Object\Map01\Map211_anAscetic_S1.wut	//고행자를위한길_미션					
+10008	Map\Object\Map219\map219_moraine_Village.wut						
+58321	Map\Object\Map01\Map211_anAscetic_F.wut				//고행자를위한길		
+58341	Map\Object\Map02\Map212_Oasis_F.wut				//가이아의눈물오아시스		

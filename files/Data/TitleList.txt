@@ -108,3 +108,6 @@
 	105	407712	1	49	2	6	51	2	3	0	0	0		//	Reborn III	Rebirth tier 3 (ACScript 1702)
 	106	407713	1	41	1	3	78	1	5	28	1	400		//	Reborn IV	Rebirth tier 4 (ACScript 1703)
 	107	407714	1	78	1	8	73	5	15	28	1	800		//	Reborn V	Rebirth tier 5 (ACScript 1704)
+	108	407848	1	0	0	0	0	0	0	0	0	0		//	Zenith Seeker	Level 180 milestone (ACScript 2210)
+	109	407849	1	0	0	0	0	0	0	0	0	0		//	Zenith Paragon	Level 185 milestone (ACScript 2211)
+	110	406136	1	78	1	6	28	1	600	45	5	18		//	Esmara-Bound	Second Sun Act V completion (Q3335)

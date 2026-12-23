@@ -5931,6 +5931,16 @@
 	5243	PolishedShuzetGift_Paladin	0	0	0	0	0	0	0	0	0	0	0	0	2	1	2068	1	0	0	0	0	0	0	0	0	0	0	0	0	0					
 	5244	BlessedShuzetGift_Paladin	0	0	0	0	0	0	0	0	0	0	0	0	2	1	2069	1	0	0	0	0	0	0	0	0	0	0	0	0	0					
 	5245	Quest1773_AliciaSoul_Paladin	0	384401	0	0	0	0	0	0	0	2067	1	0	0	1	40653	1	0	0	0	0	0	0	0	0	0	0	0	0	0					
+	5255	SecondSun_A5_LongWayRound	0	21800000000	100000	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5256	SecondSun_A5_NothingWalksClean	0	21800000000	100000	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5257	SecondSun_A5_ColumnOnTheRight	0	23800000000	100000	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5258	SecondSun_A5_ValleyKeepsItsOwn	0	32400000000	100000	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5259	SecondSun_A5_CleanWaterDirtyHands	0	28300000000	100000	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5260	SecondSun_A5_GaiasTears	0	31000000000	100000	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5261	SecondSun_A5_SurveyUnderTheSand	0	34000000000	100000	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5262	SecondSun_A5_ShambaliasRoad	0	37400000000	100000	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5263	SecondSun_A5_HarbourCalledEsmara	0	41200000000	100000	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+	5264	SecondSun_A5_ManifestOfLattice	0	51400000000	100000	0	0	110	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
 	5600	RebornRoad_01_01_L1	0	18	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
 	5601	RebornRoad_01_02_L2	0	30	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
 	5602	RebornRoad_01_03_L3	0	55	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
@@ -6681,6 +6691,8 @@
 	8817	ClassChangeWrit7_16	0	0	0	0	0	0	0	0	0	54812	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					
 	8818	ClassChangeWrit8_17	0	0	0	0	0	0	0	0	0	54813	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					
 	8819	ClassChangeWrit9_18	0	0	0	0	0	0	0	0	0	54814	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0					
+	9232	Lv180_Title108_MayanJewelMetal	0	0	0	0	0	108	0	0	0	0	0	0	2	4	7246	13	0	7250	13	0	7247	3	0	7251	3	0	0	0	0					
+	9233	Lv185_Title109_MayanJewelMetal	0	0	0	0	0	109	0	0	0	0	0	0	2	4	7246	20	0	7250	20	0	7247	5	0	7251	5	0	0	0	0					
 	9301	SUNReborn_SeasonPass1_Normal_T01	0	0	0	0	0	0	0	0	0	0	0	0	2	2	7246	5	0	7250	5	0	0	0	0	0	0	0	0	0	0
 	9302	SUNReborn_SeasonPass1_Normal_T02	0	0	0	0	0	0	0	0	0	0	0	0	2	2	7246	5	0	7250	5	0	0	0	0	0	0	0	0	0	0
 	9303	SUNReborn_SeasonPass1_Normal_T03	0	0	0	0	0	0	0	0	0	0	0	0	2	2	4952	5	0	4965	2	0	0	0	0	0	0	0	0	0	0

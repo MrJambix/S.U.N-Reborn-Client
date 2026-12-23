@@ -31,6 +31,7 @@
 	26	NightmareColosseumTicketLv3	55115	55120	34017	9999999	16	3	70707	
 	27	NightmareColosseumTicketLv4	55116	55121	34018	9999999	17	3	70707	
 	28	NightmareColosseumTicketLv5	55117	55122	34019	9999999	18	3	70707	
+	29	NightmareColosseumTicketLv6	55130	55131	34019	9999999	19	3	70707	
 //Index 10001 이후는 사용한 화폐값을 저장하는 Index로 유저에게는 미출력										
 	10001	길드코인_기부	70698	70699	25354	9999999	3	1	70705	
 	10002	길드포인트	70696	70697	25354	100	4	1	70705	
