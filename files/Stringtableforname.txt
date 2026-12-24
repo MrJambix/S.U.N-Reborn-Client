@@ -2748,7 +2748,7 @@ start
 50007	Green Earth
 50008	Shelter for Spirits
 50009	Boreas Mountains
-50010	Valley of Life
+50010	Path of the Ascetic
 51006	Kortoq
 51007	Old Esmara
 51009	Esmara Village
@@ -2863,7 +2863,7 @@ start
 52031	Crashed Pride
 52032	Sealed Rage
 52033	Crack of Dimension
-52034	RoadforAscetic_MissionName
+52034	Ascetic Valley
 52035	DesertofFantasy_MissionName
 52036	NaveloftheWorld_MissionName
 52037	NoscaliaCampingGround_MissionName

@@ -39,7 +39,7 @@ LGroup	SGroup	Order	Kind	ItemObtain	MName	LGroupStringCode	SGroupStringCode	MNam
 2	9	2	2	0	추락한자존심	640	50009	52031	50210	40	161	171	0	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 2	9	3	2	0	에테르안개고개	640	50009	52032	50210	41	161	185	0	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 2	9	4	2	0	천국의문	640	50009	52033	50210	38	165	185	0	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
-//2	10	1	2	0	고행자를위한길	640	50010	52034	50211	43	174	184	0	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
+2	10	1	2	0	고행자를위한길	640	50010	52034	50211	43	173	180	0	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 //2	10	2	2	0	몽환의사막	640	50010	52035	50211	44	178	188	0	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 //2	10	3	2	0	세상의배꼽오아시스	640	50010	52036	50211	45	182	192	0	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 //2	10	4	2	0	노스칼리아야영지	640	50010	52037	50211	46	186	196	0	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
@@ -81,13 +81,15 @@ LGroup	SGroup	Order	Kind	ItemObtain	MName	LGroupStringCode	SGroupStringCode	MNam
 3	1	3	3	0	불의시련(캐쉬)	50129	50128	55009	0	60201	75	85	63022	9028	47027	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 3	1	4	3	0	바람의시련(캐쉬)	50129	50128	55010	0	60301	95	105	63023	9029	47103	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 3	1	5	3	0	암흑의시련(캐쉬)	50129	50128	55013	0	60401	115	125	63037	63441	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
-3	1	6	12	0	빛의시련(캐쉬)	50129	50128	52050	0	68	150	185	60094	60095	0	0	0	0	0	0	0	0	0xffffff00	0xff9b9b9b	0xffff0000	0xffff0000	
+3	1	6	12	0	빛의시련(캐쉬)	50129	50128	52050	0	68	150	185	60094	60095	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
+3	1	7	3	0	악몽_대지의시련(캐쉬)	50129	50128	55123	0	60067	177	185	55021	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
+3	1	8	3	0	악몽_물의시련(캐쉬)	50129	50128	55124	0	60068	177	185	55022	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 3	2	1	4	0	대지의시련	50129	50129	55007	0	60001	35	45	6643	7278	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 3	2	2	4	0	물의시련	50129	50129	55008	0	60101	55	65	6644	7279	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 3	2	3	4	0	불의시련	50129	50129	55009	0	60201	75	85	6645	7280	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 3	2	4	4	0	바람의시련	50129	50129	55010	0	60301	95	105	6646	7281	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 3	2	5	4	0	암흑의시련	50129	50129	55013	0	60401	115	125	6699	7291	6983	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
-3	2	6	11	0	빛의시련	50129	50129	52050	0	68	150	185	6856	0	0	0	0	0	0	0	0	0	0xffffff00	0xff9b9b9b	0xffff0000	0xffff0000	
+3	2	6	11	0	빛의시련	50129	50129	52050	0	68	150	185	6856	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 //4	1	1	5	0	야수들의숲(개인전)	50131	698	50001	0	50001	1	177	0	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 //4	1	2	5	0	에텔레인지하수로(개인전)	50131	698	50002	0	50002	1	177	0	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
 //4	1	3	5	0	얼어붙은궁전(개인전)	50131	698	50003	0	50003	1	177	0	0	0	0	0	0	0	0	0	0	0xffffffff	0xff9b9b9b	0xffffffff	0xffffffff	
