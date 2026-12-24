@@ -1,5 +1,5 @@
 # S.U.N Reborn patch manifest
-# generated 2026-12-24 10:37 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
+# generated 2026-12-24 10:40 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
 FORMAT 1
 BASEPATH files
 PATCH 2026-12-24
@@ -9103,6 +9103,7 @@ pack ca34b9a39466f53f63bf52c915cd8abb1b8b3a2f5f342f3ee1392a40675ccd65 32896 Data
 pack cd1ddcb92c7dfd89cfe121e842ecdc3ef4b577c7fbfc5f0c3d43fc46c8b2a915 32896 Data\Effect\z313_z.dds
 pack 0099b2b56a06b833324e6efcc108b58d527c27b694d199f8e1673c62d7577432 16512 Data\Effect\z314_z.dds
 pack beecb1c506b94415e4d4180cba1d762c1e06e99459d2197053e1ad9bc114ad10 32896 Data\Effect\z264_z.dds
+pack 8800d25f97bf6d86b66eb94192d51ca92624b5be74bdb92311fbf54b7eaaf547 1512 Data\Effect\z299_z.dds
 pack eb6b8e39e66519ca8f206f8f8dcf47a3e65107dd38815eedc9bb8894fe621426 4224 Data\Effect\z265_z.dds
 pack 51024e5eace353de66b60df0e2391beb2544754e93ef9d583ffc97dca239bbf0 43856 Data\Effect\z298_z.dds
 pack a026ac2150ad56407c085931486d55d05816452f3e8974dbc3eef2c3008e7542 4224 Data\Effect\z161.dds
