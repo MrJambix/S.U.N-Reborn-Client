@@ -35768,6 +35768,29 @@ start
 409759	Reborn Bloodmoon Wings
 409760	Reborn Sun Engine Wings
 409761	Reborn Solar Core Wings
+419936	Berserker Fox Hood and Tail
+419937	Dragon Knight Fox Hood and Tail
+419938	Shadow Fox Hood and Tail
+419939	Valkyrie Fox Hood and Tail
+419940	Elementalist Fox Hood and Tail
+419941	Mystic Fox Hood and Tail
+419942	Helroid Fox Hood and Tail
+419943	Witchblade Fox Hood and Tail
+419944	Berserker Fox Tail
+419945	Dragon Knight Fox Tail
+419946	Shadow Fox Tail
+419947	Valkyrie Fox Tail
+419948	Elementalist Fox Tail
+419949	Mystic Fox Tail
+419950	Helroid Fox Tail
+419951	Witchblade Fox Tail
+419952	Gold Aqua Mermaid
+419953	Summons Gold Aqua Mermaid, a companion pet.
+419954	Pumpkin Jack
+419955	Summons Pumpkin Jack, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419956	Keep this badge in your bag to wear its effect and gain its bonus.
+419957	8th Anniversary Commemorative Badge
+419958	Pray for Japan Badge
 end
 405110	The Spear of Dawn
 405111	Complete your class change-up. The Order of the Dawn will take you, and you may create a Paladin.

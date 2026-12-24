@@ -384,5 +384,7 @@ MV25	"EP2\M_EliteSet95_pal_effect2.ewz"
 MV26	"EP2\M_EliteSet95_pal_effect3.ewz"
 MV27	"EP2\M_EliteSet95_pal_effect4.ewz"
 A993	"Sun_Sovereign_Seal_effect1.ewz"
+AB26	"EP2\A_8years_Badge.effect1.ewz"
+AB27	"EP2\A_PrayforJapan_Badge_effect1.ewz"
 End
 
