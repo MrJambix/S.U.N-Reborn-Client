@@ -1,8 +1,8 @@
 # S.U.N Reborn patch manifest
-# generated 2026-12-24 02:18 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
+# generated 2026-12-25 10:25 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
 FORMAT 1
 BASEPATH files
-PATCH 2026-12-24
+PATCH 2026-12-25
 script 903d3d8b6140118e520842b44e2366eddde878cc92d65c314775e692e8e72cbc 23470 Data\Attendance.txt
 script c90bb750b4b5ca308ab337a55695ba4dbb4e0d0932bd333b92adae9f41809eaf 706490 Data\RewardInfoList.txt
 loose 611e885b8bbe23c3cce6f8b840ec8b31eba5d2a5d38fa2ec5d580a595ed68018 11419648 Sungame.exe
@@ -9063,3 +9063,15 @@ pack c8099b7a519791d23a9d15e2a2cfe357be6c8600ef98a55efbef2273bd023af1 2928658 Da
 pack 5a03e72a773f448e7ba77b2d7f4621fc649806a0febb4ee37e1145cec8a919ef 327698 Data\Interface\Login_Reborn_Glow.tga
 pack 3d16c8625aa6551d105a404b5884f91b314120cc08f4c7dc4e8f73b03bbf1057 4114 Data\Interface\Login_Spark.tga
 pack 0d86d09936573323d8fd6417bea0df88f50964add92f1fd1e12918fe5b4439c1 16402 Data\Interface\Login_Glint.tga
+pack 19e2daf2d9914c138f5354c6612513386ad724b5694dcbaa5ea3afdc708fd85c 174904 Data\Armor\Berserker\c001\c_ber_18_costume_a_di_h.dds
+pack b10325d47e9cc80351e812c9292a0ce175915002a4e6132d97fc57225c92a079 174904 Data\Armor\Berserker\c001\c_ber_18_costume_b_di_h.dds
+pack cd94a8a67fa89ed61a3d7209984316eb4f3aa706b201dd16312205ac9e13bf95 174904 Data\Armor\Dragon\C001\c_dra_18_costume_a_di_h.dds
+pack d056c6c4bae419978277f39fb4000bd8fc8a3d5842d95e136660843cb9a30765 174904 Data\Armor\Dragon\C001\c_dra_18_costume_b_di_h.dds
+pack cb59b839939fb76020c196aefde110183175f68f6f8c11b16a3b454c861a1bd0 349680 Data\Armor\Valkyrie\C001\c_val_18_costume_a_di_h.dds
+pack 944284905b55545c96fdfa2281a4922339ad22cece234b4237f437827fed0741 349680 Data\Armor\Valkyrie\C001\c_val_18_costume_b_di_h.dds
+pack 4222ae62f4ad61eceb293cd333dc6b52b7279c10cb4b4f6488b8944989ddfd6c 349680 Data\Armor\Magician\c001\c_mag_18_costume_a_di_h.dds
+pack a030b01097986623ccf00c4dbdc79a1fa8dc82d75c48df11442f639c0c362837 349680 Data\Armor\Magician\c001\c_mag_18_costume_b_di_h.dds
+pack c1de67f789289990631d3e70e5ace618834d1646462d13c8af4a92cdbfe03c96 174904 Data\Armor\Shadow\C001\c_sha_18_costume_a_di_h.dds
+pack 130529ed1c2117389b4c13dba13fadae991f5b892f808f2a167655545da56cac 174904 Data\Armor\Shadow\C001\c_sha_18_costume_b_di_h.dds
+pack 4fd1804bca58b45638c4e0d55059986841efa7d4c02457a90bc62d560fa2e1d3 349680 Data\Armor\Mystic\C001\c_mys_18_costume_a_di_h.dds
+pack f9e2124d8823c62b3f0cecd1b164b158bf11d46b7466a7fcebd3286d0a0dcb89 349680 Data\Armor\Mystic\C001\c_mys_18_costume_b_di_h.dds
