@@ -1,5 +1,5 @@
 # S.U.N Reborn patch manifest
-# generated 2026-12-24 00:42 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
+# generated 2026-12-24 02:18 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
 FORMAT 1
 BASEPATH files
 PATCH 2026-12-24
@@ -12,7 +12,7 @@ script 67a861034c0a5c421638806b7e11e012ccc9666bd2e2c4adb873dbc1456e3195 1115786 
 script b45bc10f031b81ccde27ecee594000c50e2ef0be899237cc596167005e7dee87 3942613 Data\ArmorItemInfo.txt
 script b058aa9672ee4203bbc8fa119ea95242bbb17cfce67fbac30b4e6287055a3009 894722 Data\WeaponItemInfo.txt
 script b90391f1e4b02f6f8a18a172b469c71c8baed1f85d022cba348e6179da9b60fc 11929 Data\DominationInfo.txt
-script 501869a2a048518353edebf189847e1f80bf30f1f0222269f08342b0e4419e0b 611266 Data\AccessoryItemInfo.txt
+script 36a3c80987b13674f965f35563ede356baed75e6ebdba10248a9e3ff10bda1c1 615295 Data\AccessoryItemInfo.txt
 script 4776d58adf9125e4607b1ba9b89f368412965fa50b602bdaa548dc0832f071b9 2609751 Data\WasteItemInfo.txt
 loose 43b95afee6ff8d720d69e40848302a96c81f45b2de6cae76a3bc9a571ce2d092 1756130 StringTable.txt
 loose c257eb59aea420cb0b1da5302f03ccbf4e06377515e1be7fac6d8ee83cc89a3d 1755721 StringTable_en.txt
@@ -577,7 +577,8 @@ pack 565a545557f47ed3705098503281dc603540465a7786b8b55af7e50622cb2ffa 4194322 Da
 pack 560e50a51211098d2ff98767e61b98ebe6709b52cb7f7b1fde9549e6b21414c5 1048594 Data\Interface\Login_Sun_Glow.tga
 pack c8ccdba35b04bd83e11a9b18c1b5895b681ddbc8043f56ca2a0f5e1b2ccda32b 524306 Data\Interface\Login_Sun_Streak.tga
 pack ce7af1dee80f1d7244d8620cf8c6600f0bb416b6d583db083e944277bb1f9310 4114 Data\Interface\Login_Sun_Ember.tga
-script af0bd7d172118438200609fbcdad0ba1fffa644e567aef6828ee35c785e0a71e 144621 Data\SetItemoptioninfo.txt
+script 9cc27e91b3bd9f358b0e2cabc0778be9c5b008c04b266a969d6973237298d99d 145011 Data\SetItemoptioninfo.txt
+script 1641b224b8791478259398894a3463e688d921ca3c92dd4af71b17c0d6cb744a 48733 Data\CubeComposeInfo.txt
 pack 420cbe9f1bebd89ac570d72c0716c375b77746421acaf05f3c34b77abd4f8e8d 602914 Data\Interface\Dlg46_2.jpg
 pack 8938a5b3ec31fa75865d52d299fed2e8716fff6b945d0907cd41e2dd4b086745 515073 Data\Interface\Dlg46_3.jpg
 pack d880c4fe6f2513146501e1bf50be13528df40ca4372c10deee0ea30f502539d1 9932 Data\Interface\46_Full_Map2.iwz
