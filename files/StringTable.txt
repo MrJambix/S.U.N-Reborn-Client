@@ -19921,7 +19921,7 @@ start
 402081	Mine Ether (Repeat 3 times)
 //¿ÀÀü 10:45 2011-09-06	
 155552	Purchased Items
-155566	https://pay.webzen.com/BuyWcoin/PaymentMethod
+155566	https://www.gathertheguilty.com/donate
 155567	https://pay.webzen.com/BuyWcoin/PaymentMethod
 155568	Receiving all items ...
 155569	Received all items successfully.
@@ -37681,6 +37681,8 @@ start
 415069	Connection
 415070	Performance
 415071	Looks
+415072	Donate
+415073	Get W-Coin on the S.U.N Reborn website. Opens the donate page in your browser.
 415080	Snapping back or rubber-banding while moving.
 415081	Skills that will not cast or get refused.
 415082	Lag spikes, freezes or disconnects.
