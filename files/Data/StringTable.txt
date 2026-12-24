@@ -35791,6 +35791,740 @@ start
 419956	Keep this badge in your bag to wear its effect and gain its bonus.
 419957	8th Anniversary Commemorative Badge
 419958	Pray for Japan Badge
+419202	Berserker Christmas Costume
+419203	Dragon Knight Christmas Costume
+419204	Shadow Christmas Costume
+419205	Valkyrie Christmas Costume
+419206	Elementalist Christmas Costume
+419207	Mystic Christmas Costume
+419208	Helroid Christmas Costume
+419209	Witchblade Christmas Costume
+419210	Helroid Frog Suit Costume
+419211	Berserker Sailor Suit Costume
+419212	Dragon Knight Sailor Suit Costume
+419213	Shadow Sailor Suit Costume
+419214	Valkyrie Sailor Suit Costume
+419215	Elementalist Sailor Suit Costume
+419216	Helroid Sailor Suit Costume
+419217	Shadow Shadow Assassin II Costume
+419218	Berserker Summer Sailor Suit Costume
+419219	Dragon Knight Summer Sailor Suit Costume
+419220	Shadow Summer Sailor Suit Costume
+419221	Valkyrie Summer Sailor Suit Costume
+419222	Elementalist Summer Sailor Suit Costume
+419223	Mystic Summer Sailor Suit Costume
+419224	Witchblade Summer Sailor Suit Costume
+419225	Berserker Wild Tiger Costume
+419226	Dragon Knight Wild Tiger Costume
+419227	Shadow Wild Tiger Costume
+419228	Valkyrie Wild Tiger Costume
+419229	Elementalist Wild Tiger Costume
+419230	Mystic Wild Tiger Costume
+419231	Helroid Wild Tiger Costume
+419232	Witchblade Wild Tiger Costume
+419233	Berserker Legendary Totem of the Ancestors
+419234	Dragon Knight Legendary Totem of the Ancestors
+419235	Shadow Legendary Totem of the Ancestors
+419236	Valkyrie Legendary Totem of the Ancestors
+419237	Elementalist Legendary Totem of the Ancestors
+419238	Mystic Legendary Totem of the Ancestors
+419239	Helroid Legendary Totem of the Ancestors
+419240	Witchblade Legendary Totem of the Ancestors
+419241	Berserker Ocean Fairy
+419242	Dragon Knight Ocean Fairy
+419243	Shadow Ocean Fairy
+419244	Valkyrie Ocean Fairy
+419245	Elementalist Ocean Fairy
+419246	Mystic Ocean Fairy
+419247	Helroid Ocean Fairy
+419248	Witchblade Ocean Fairy
+419249	Berserker Pumpkin Head of Attack
+419250	Dragon Knight Pumpkin Head of Attack
+419251	Shadow Pumpkin Head of Attack
+419252	Valkyrie Pumpkin Head of Attack
+419253	Elementalist Pumpkin Head of Attack
+419254	Mystic Pumpkin Head of Attack
+419255	Helroid Pumpkin Head of Attack
+419256	Witchblade Pumpkin Head of Attack
+419257	Berserker Pumpkin Head of Defense
+419258	Dragon Knight Pumpkin Head of Defense
+419259	Shadow Pumpkin Head of Defense
+419260	Valkyrie Pumpkin Head of Defense
+419261	Elementalist Pumpkin Head of Defense
+419262	Mystic Pumpkin Head of Defense
+419263	Helroid Pumpkin Head of Defense
+419264	Witchblade Pumpkin Head of Defense
+419265	Berserker Pumpkin Head of Origin
+419266	Dragon Knight Pumpkin Head of Origin
+419267	Shadow Pumpkin Head of Origin
+419268	Valkyrie Pumpkin Head of Origin
+419269	Elementalist Pumpkin Head of Origin
+419270	Mystic Pumpkin Head of Origin
+419271	Helroid Pumpkin Head of Origin
+419272	Witchblade Pumpkin Head of Origin
+419273	Berserker Pumpkin Head of Time
+419274	Dragon Knight Pumpkin Head of Time
+419275	Shadow Pumpkin Head of Time
+419276	Valkyrie Pumpkin Head of Time
+419277	Elementalist Pumpkin Head of Time
+419278	Mystic Pumpkin Head of Time
+419279	Helroid Pumpkin Head of Time
+419280	Witchblade Pumpkin Head of Time
+419281	Berserker Santa Mascot Head
+419282	Dragon Knight Santa Mascot Head
+419283	Shadow Santa Mascot Head
+419284	Valkyrie Santa Mascot Head
+419285	Elementalist Santa Mascot Head
+419286	Mystic Santa Mascot Head
+419287	Helroid Santa Mascot Head
+419288	Witchblade Santa Mascot Head
+419289	Berserker Snorkel
+419290	Dragon Knight Snorkel
+419291	Shadow Snorkel
+419292	Valkyrie Snorkel
+419293	Elementalist Snorkel
+419294	Mystic Snorkel
+419295	Helroid Snorkel
+419296	Witchblade Snorkel
+419297	Berserker Totem of the Ancestors
+419298	Dragon Knight Totem of the Ancestors
+419299	Shadow Totem of the Ancestors
+419300	Valkyrie Totem of the Ancestors
+419301	Elementalist Totem of the Ancestors
+419302	Mystic Totem of the Ancestors
+419303	Helroid Totem of the Ancestors
+419304	Witchblade Totem of the Ancestors
+419305	Berserker Totem of the Dead I
+419306	Dragon Knight Totem of the Dead I
+419307	Shadow Totem of the Dead I
+419308	Valkyrie Totem of the Dead I
+419309	Elementalist Totem of the Dead I
+419310	Mystic Totem of the Dead I
+419311	Helroid Totem of the Dead I
+419312	Witchblade Totem of the Dead I
+419313	Berserker Totem of the Dead II
+419314	Dragon Knight Totem of the Dead II
+419315	Shadow Totem of the Dead II
+419316	Valkyrie Totem of the Dead II
+419317	Elementalist Totem of the Dead II
+419318	Mystic Totem of the Dead II
+419319	Helroid Totem of the Dead II
+419320	Witchblade Totem of the Dead II
+419321	Berserker Totem of the Dead III
+419322	Dragon Knight Totem of the Dead III
+419323	Shadow Totem of the Dead III
+419324	Valkyrie Totem of the Dead III
+419325	Elementalist Totem of the Dead III
+419326	Mystic Totem of the Dead III
+419327	Helroid Totem of the Dead III
+419328	Witchblade Totem of the Dead III
+419329	Berserker Totem of the Dead IV
+419330	Dragon Knight Totem of the Dead IV
+419331	Shadow Totem of the Dead IV
+419332	Valkyrie Totem of the Dead IV
+419333	Elementalist Totem of the Dead IV
+419334	Mystic Totem of the Dead IV
+419335	Helroid Totem of the Dead IV
+419336	Witchblade Totem of the Dead IV
+419337	Berserker Transcended Totem of the Ancestors
+419338	Dragon Knight Transcended Totem of the Ancestors
+419339	Shadow Transcended Totem of the Ancestors
+419340	Valkyrie Transcended Totem of the Ancestors
+419341	Elementalist Transcended Totem of the Ancestors
+419342	Mystic Transcended Totem of the Ancestors
+419343	Helroid Transcended Totem of the Ancestors
+419344	Witchblade Transcended Totem of the Ancestors
+419345	Helroid Abyssal Wings
+419346	Helroid Divine Wings
+419347	Helroid Fantasy Wings
+419348	Berserker Flame Wings
+419349	Dragon Knight Flame Wings
+419350	Shadow Flame Wings
+419351	Valkyrie Flame Wings
+419352	Elementalist Flame Wings
+419353	Mystic Flame Wings
+419354	Helroid Flame Wings
+419355	Witchblade Flame Wings
+419356	Berserker Golden Plume Wings
+419357	Dragon Knight Golden Plume Wings
+419358	Shadow Golden Plume Wings
+419359	Valkyrie Golden Plume Wings
+419360	Elementalist Golden Plume Wings
+419361	Mystic Golden Plume Wings
+419362	Witchblade Golden Plume Wings
+419363	Berserker Ivory Wings
+419364	Dragon Knight Ivory Wings
+419365	Shadow Ivory Wings
+419366	Valkyrie Ivory Wings
+419367	Elementalist Ivory Wings
+419368	Mystic Ivory Wings
+419369	Witchblade Ivory Wings
+419370	Halloween Pumpkin Axe (Weapon Skin)
+419371	Halloween Pumpkin Sword (Weapon Skin)
+419372	Halloween Pumpkin Dagger (Weapon Skin)
+419373	Halloween Pumpkin Crossbow (Weapon Skin)
+419374	Halloween Pumpkin Staff (Weapon Skin)
+419375	Halloween Pumpkin Scythe (Weapon Skin)
+419376	Halloween Pumpkin Blaster (Weapon Skin)
+419377	Halloween Pumpkin Arcblade (Weapon Skin)
+419378	Cake Slice Axe (Weapon Skin)
+419379	Cake Slice Greatsword (Weapon Skin)
+419380	Cake Slice Sword (Weapon Skin)
+419381	Cake Slice Spear (Weapon Skin)
+419382	Cake Slice Dagger (Weapon Skin)
+419383	Cake Slice Whip-Sword (Weapon Skin)
+419384	Mystic Custom-designed Steel Chest (Recolored)
+419385	Helroid Customized Steel Chest (Recolored)
+419386	Mystic Custom-designed Steel Helm (Recolored)
+419387	Mystic Custom-designed Steel Pants (Recolored)
+419388	Mystic Custom-designed Steel Boots (Recolored)
+419389	Mystic Custom-designed Steel Gloves (Recolored)
+419390	Helroid Customized Platinum Chest (Recolored)
+419391	Helroid Customized Platinum Helm (Recolored)
+419392	Helroid Customized Platinum Pants (Recolored)
+419393	Helroid Customized Platinum Boots (Recolored)
+419394	Helroid Customized Platinum Gloves (Recolored)
+419395	Witchblade Stranger Hunter's Chest (Recolored)
+419396	Witchblade Stranger Hunter's Helm (Recolored)
+419397	Witchblade Stranger Hunter's Pants (Recolored)
+419398	Witchblade Stranger Hunter's Boots (Recolored)
+419399	Witchblade Stranger Hunter's Gloves (Recolored)
+419400	Witchblade Customized Stranger Hunter's Chest (Recolored)
+419401	Witchblade Customized Stranger Hunter's Helm (Recolored)
+419402	Witchblade Customized Stranger Hunter's Pants (Recolored)
+419403	Witchblade Customized Stranger Hunter's Boots (Recolored)
+419404	Witchblade Customized Stranger Hunter's Gloves (Recolored)
+419405	Mystic Custom-designed Liatris Chest (Recolored)
+419406	Mystic Custom-designed Liatris Helm (Recolored)
+419407	Mystic Custom-designed Liatris Pants (Recolored)
+419408	Mystic Custom-designed Liatris Boots (Recolored)
+419409	Mystic Custom-designed Liatris Gloves (Recolored)
+419410	Helroid Customized Guardian's Chest (Recolored)
+419411	Helroid Customized Guardian's Helm (Recolored)
+419412	Helroid Customized Guardian's Pants (Recolored)
+419413	Helroid Customized Guardian's Boots (Recolored)
+419414	Helroid Customized Guardian's Gloves (Recolored)
+419415	Mystic Custom-designed Anemone Chest (Recolored)
+419416	Mystic Custom-designed Anemone Helm (Recolored)
+419417	Mystic Custom-designed Anemone Pants (Recolored)
+419418	Mystic Custom-designed Anemone Boots (Recolored)
+419419	Mystic Custom-designed Anemone Gloves (Recolored)
+419420	Helroid Customized Destroyer's Chest (Recolored)
+419421	Helroid Customized Destroyer's Helm (Recolored)
+419422	Helroid Customized Destroyer's Pants (Recolored)
+419423	Helroid Customized Destroyer's Boots (Recolored)
+419424	Helroid Customized Destroyer's Gloves (Recolored)
+419425	Berserker Kalbus Armlet
+419426	Dragon Knight Kalbus Armlet
+419427	Valkyrie Kalbus Armlet
+419428	Elementalist Kalbus Armlet
+419429	Shadow Kalbus Armlet
+419430	Mystic Kalbus Armlet
+419431	Witchblade Kalbus Armlet
+419432	Festive Rudolph
+419433	Summons Festive Rudolph, a reindeer mount.
+419434	[Fire] Cell
+419435	Summons [Fire] Cell, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419436	[Fire] Cellin
+419437	Summons [Fire] Cellin, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419438	[Fire] Seos
+419439	Summons [Fire] Seos, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419440	[Water] Cell
+419441	Summons [Water] Cell, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419442	[Water] Cellin
+419443	Summons [Water] Cellin, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419444	[Water] Seos
+419445	Summons [Water] Seos, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419446	[Wind] Cell
+419447	Summons [Wind] Cell, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419448	[Wind] Cellin
+419449	Summons [Wind] Cellin, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419450	[Wind] Seos
+419451	Summons [Wind] Seos, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419452	[Earth] Cell
+419453	Summons [Earth] Cell, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419454	[Earth] Cellin
+419455	Summons [Earth] Cellin, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419456	[Earth] Seos
+419457	Summons [Earth] Seos, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419458	[Darkness] Cell
+419459	Summons [Darkness] Cell, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419460	[Darkness] Cellin
+419461	Summons [Darkness] Cellin, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419462	[Darkness] Seos
+419463	Summons [Darkness] Seos, a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419464	[Fire] Bomb Warrior (C)
+419465	Summons [Fire] Bomb Warrior (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419466	[Fire] Bomb Warrior (B)
+419467	Summons [Fire] Bomb Warrior (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419468	[Fire] Bomb Warrior (A)
+419469	Summons [Fire] Bomb Warrior (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419470	[Fire] Bomb Warrior (S)
+419471	Summons [Fire] Bomb Warrior (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419472	[Fire] Bomb Warrior (SS)
+419473	Summons [Fire] Bomb Warrior (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419474	[Fire] Gargoyle (C)
+419475	Summons [Fire] Gargoyle (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419476	[Fire] Gargoyle (B)
+419477	Summons [Fire] Gargoyle (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419478	[Fire] Gargoyle (A)
+419479	Summons [Fire] Gargoyle (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419480	[Fire] Gargoyle (S)
+419481	Summons [Fire] Gargoyle (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419482	[Fire] Gargoyle (SS)
+419483	Summons [Fire] Gargoyle (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419484	[Water] White Bear (C)
+419485	Summons [Water] White Bear (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419486	[Water] White Bear (B)
+419487	Summons [Water] White Bear (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419488	[Water] White Bear (S)
+419489	Summons [Water] White Bear (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419490	[Water] White Bear (SS)
+419491	Summons [Water] White Bear (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419492	[Water] Lapu (SS)
+419493	Summons [Water] Lapu (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419494	[Water] Fat Cat (S)
+419495	Summons [Water] Fat Cat (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419496	[Water] Fat Cat (SS)
+419497	Summons [Water] Fat Cat (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419498	[Wind] Super Mouse (C)
+419499	Summons [Wind] Super Mouse (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419500	[Wind] Super Mouse (A)
+419501	Summons [Wind] Super Mouse (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419502	[Wind] Super Mouse (SS)
+419503	Summons [Wind] Super Mouse (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419504	[Wind] Lapu (SS)
+419505	Summons [Wind] Lapu (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419506	[Wind] Big Horned Goat (C)
+419507	Summons [Wind] Big Horned Goat (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419508	[Wind] Big Horned Goat (B)
+419509	Summons [Wind] Big Horned Goat (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419510	[Wind] Big Horned Goat (A)
+419511	Summons [Wind] Big Horned Goat (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419512	[Wind] Big Horned Goat (S)
+419513	Summons [Wind] Big Horned Goat (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419514	[Wind] Big Horned Goat (SS)
+419515	Summons [Wind] Big Horned Goat (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419516	[Wind] Black Phantom (C)
+419517	Summons [Wind] Black Phantom (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419518	[Wind] Black Phantom (A)
+419519	Summons [Wind] Black Phantom (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419520	[Wind] Black Phantom (SS)
+419521	Summons [Wind] Black Phantom (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419522	[Earth] Creto (C)
+419523	Summons [Earth] Creto (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419524	[Earth] Creto (B)
+419525	Summons [Earth] Creto (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419526	[Earth] Creto (S)
+419527	Summons [Earth] Creto (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419528	[Earth] Creto (SS)
+419529	Summons [Earth] Creto (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419530	[Earth] Lapu (C)
+419531	Summons [Earth] Lapu (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419532	[Earth] Lapu (A)
+419533	Summons [Earth] Lapu (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419534	[Earth] Lapu (SS)
+419535	Summons [Earth] Lapu (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419536	[Earth] Big Horned Goat (C)
+419537	Summons [Earth] Big Horned Goat (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419538	[Earth] Big Horned Goat (B)
+419539	Summons [Earth] Big Horned Goat (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419540	[Earth] Big Horned Goat (A)
+419541	Summons [Earth] Big Horned Goat (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419542	[Earth] Big Horned Goat (S)
+419543	Summons [Earth] Big Horned Goat (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419544	[Earth] Big Horned Goat (SS)
+419545	Summons [Earth] Big Horned Goat (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419546	[Earth] Sphinky (C)
+419547	Summons [Earth] Sphinky (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419548	[Earth] Sphinky (A)
+419549	Summons [Earth] Sphinky (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419550	[Earth] Sphinky (SS)
+419551	Summons [Earth] Sphinky (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419552	[Darkness] Hatchling (C)
+419553	Summons [Darkness] Hatchling (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419554	[Darkness] Hatchling (B)
+419555	Summons [Darkness] Hatchling (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419556	[Darkness] Hatchling (A)
+419557	Summons [Darkness] Hatchling (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419558	[Darkness] Hatchling (S)
+419559	Summons [Darkness] Hatchling (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419560	[Darkness] Hatchling (SS)
+419561	Summons [Darkness] Hatchling (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419562	[Darkness] Big Horned Goat (C)
+419563	Summons [Darkness] Big Horned Goat (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419564	[Darkness] Big Horned Goat (B)
+419565	Summons [Darkness] Big Horned Goat (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419566	[Darkness] Big Horned Goat (A)
+419567	Summons [Darkness] Big Horned Goat (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419568	[Darkness] Big Horned Goat (S)
+419569	Summons [Darkness] Big Horned Goat (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419570	[Darkness] Big Horned Goat (SS)
+419571	Summons [Darkness] Big Horned Goat (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419572	[Darkness] Beast Belby (C)
+419573	Summons [Darkness] Beast Belby (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419574	[Darkness] Beast Belby (A)
+419575	Summons [Darkness] Beast Belby (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419576	[Darkness] Beast Belby (S)
+419577	Summons [Darkness] Beast Belby (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419578	[Darkness] Beast Belby (SS)
+419579	Summons [Darkness] Beast Belby (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419580	[Fire] Night Fury (C)
+419581	Summons [Fire] Night Fury (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419582	[Fire] Night Fury (B)
+419583	Summons [Fire] Night Fury (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419584	[Fire] Night Fury (A)
+419585	Summons [Fire] Night Fury (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419586	[Fire] Night Fury (S)
+419587	Summons [Fire] Night Fury (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419588	[Fire] Night Fury (SS)
+419589	Summons [Fire] Night Fury (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419590	[Fire] Shadow Knight (C)
+419591	Summons [Fire] Shadow Knight (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419592	[Fire] Shadow Knight (B)
+419593	Summons [Fire] Shadow Knight (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419594	[Fire] Shadow Knight (A)
+419595	Summons [Fire] Shadow Knight (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419596	[Fire] Shadow Knight (S)
+419597	Summons [Fire] Shadow Knight (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419598	[Fire] Shadow Knight (SS)
+419599	Summons [Fire] Shadow Knight (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419600	[Fire] Guardian Spirit (C)
+419601	Summons [Fire] Guardian Spirit (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419602	[Fire] Guardian Spirit (B)
+419603	Summons [Fire] Guardian Spirit (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419604	[Fire] Guardian Spirit (S)
+419605	Summons [Fire] Guardian Spirit (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419606	[Water] Night Fury (B)
+419607	Summons [Water] Night Fury (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419608	[Water] Night Fury (A)
+419609	Summons [Water] Night Fury (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419610	[Water] Night Fury (S)
+419611	Summons [Water] Night Fury (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419612	[Water] Night Fury (SS)
+419613	Summons [Water] Night Fury (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419614	[Water] Shadow Knight (C)
+419615	Summons [Water] Shadow Knight (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419616	[Water] Shadow Knight (B)
+419617	Summons [Water] Shadow Knight (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419618	[Water] Shadow Knight (A)
+419619	Summons [Water] Shadow Knight (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419620	[Water] Shadow Knight (S)
+419621	Summons [Water] Shadow Knight (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419622	[Water] Shadow Knight (SS)
+419623	Summons [Water] Shadow Knight (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419624	[Water] Guardian Spirit (C)
+419625	Summons [Water] Guardian Spirit (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419626	[Water] Guardian Spirit (B)
+419627	Summons [Water] Guardian Spirit (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419628	[Water] Guardian Spirit (S)
+419629	Summons [Water] Guardian Spirit (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419630	[Wind] Night Fury (B)
+419631	Summons [Wind] Night Fury (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419632	[Wind] Night Fury (A)
+419633	Summons [Wind] Night Fury (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419634	[Wind] Night Fury (S)
+419635	Summons [Wind] Night Fury (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419636	[Wind] Night Fury (SS)
+419637	Summons [Wind] Night Fury (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419638	[Wind] Shadow Knight (C)
+419639	Summons [Wind] Shadow Knight (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419640	[Wind] Shadow Knight (B)
+419641	Summons [Wind] Shadow Knight (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419642	[Wind] Shadow Knight (A)
+419643	Summons [Wind] Shadow Knight (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419644	[Wind] Shadow Knight (S)
+419645	Summons [Wind] Shadow Knight (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419646	[Wind] Shadow Knight (SS)
+419647	Summons [Wind] Shadow Knight (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419648	[Wind] Guardian Spirit (C)
+419649	Summons [Wind] Guardian Spirit (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419650	[Wind] Guardian Spirit (B)
+419651	Summons [Wind] Guardian Spirit (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419652	[Wind] Guardian Spirit (S)
+419653	Summons [Wind] Guardian Spirit (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419654	[Earth] Night Fury (B)
+419655	Summons [Earth] Night Fury (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419656	[Earth] Night Fury (A)
+419657	Summons [Earth] Night Fury (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419658	[Earth] Night Fury (S)
+419659	Summons [Earth] Night Fury (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419660	[Earth] Night Fury (SS)
+419661	Summons [Earth] Night Fury (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419662	[Earth] Shadow Knight (C)
+419663	Summons [Earth] Shadow Knight (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419664	[Earth] Shadow Knight (B)
+419665	Summons [Earth] Shadow Knight (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419666	[Earth] Shadow Knight (A)
+419667	Summons [Earth] Shadow Knight (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419668	[Earth] Shadow Knight (S)
+419669	Summons [Earth] Shadow Knight (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419670	[Earth] Shadow Knight (SS)
+419671	Summons [Earth] Shadow Knight (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419672	[Earth] Guardian Spirit (C)
+419673	Summons [Earth] Guardian Spirit (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419674	[Earth] Guardian Spirit (B)
+419675	Summons [Earth] Guardian Spirit (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419676	[Earth] Guardian Spirit (S)
+419677	Summons [Earth] Guardian Spirit (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419678	[Darkness] Night Fury (B)
+419679	Summons [Darkness] Night Fury (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419680	[Darkness] Night Fury (A)
+419681	Summons [Darkness] Night Fury (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419682	[Darkness] Night Fury (S)
+419683	Summons [Darkness] Night Fury (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419684	[Darkness] Night Fury (SS)
+419685	Summons [Darkness] Night Fury (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419686	[Darkness] Shadow Knight (C)
+419687	Summons [Darkness] Shadow Knight (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419688	[Darkness] Shadow Knight (B)
+419689	Summons [Darkness] Shadow Knight (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419690	[Darkness] Shadow Knight (A)
+419691	Summons [Darkness] Shadow Knight (A), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419692	[Darkness] Shadow Knight (S)
+419693	Summons [Darkness] Shadow Knight (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419694	[Darkness] Shadow Knight (SS)
+419695	Summons [Darkness] Shadow Knight (SS), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419696	[Darkness] Guardian Spirit (C)
+419697	Summons [Darkness] Guardian Spirit (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419698	[Darkness] Guardian Spirit (B)
+419699	Summons [Darkness] Guardian Spirit (B), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419700	[Darkness] Guardian Spirit (S)
+419701	Summons [Darkness] Guardian Spirit (S), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419702	[Fire] Dark Wizard JIMMY (C)
+419703	Summons [Fire] Dark Wizard JIMMY (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419704	[Fire] Dark Knight MUda (C)
+419705	Summons [Fire] Dark Knight MUda (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419706	[Fire] Elf ZENNIE (C)
+419707	Summons [Fire] Elf ZENNIE (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419708	[Fire] Magic Swordsman Khan (C)
+419709	Summons [Fire] Magic Swordsman Khan (C), a companion pet.\n\nIts bonuses grow stronger as its loyalty rises.
+419710	Keep this badge in your bag to wear its effect and gain its bonus.
+419711	[Fire] Ether Badge Lv.1
+419712	[Fire] Ether Badge Lv.2
+419713	[Fire] Ether Badge Lv.3
+419714	[Fire] Ether Badge Lv.4
+419715	[Fire] Ether Badge Lv.5
+419716	[Fire] Ether Badge Lv.6
+419717	[Fire] Ether Badge Lv.7
+419718	[Fire] Ether Badge Lv.8
+419719	[Fire] Ether Badge Lv.9
+419720	[Fire] Ether Badge Lv.10
+419721	[Wind] Ether Badge Lv.1
+419722	[Wind] Ether Badge Lv.2
+419723	[Wind] Ether Badge Lv.3
+419724	[Wind] Ether Badge Lv.4
+419725	[Wind] Ether Badge Lv.5
+419726	[Wind] Ether Badge Lv.6
+419727	[Wind] Ether Badge Lv.7
+419728	[Wind] Ether Badge Lv.8
+419729	[Wind] Ether Badge Lv.9
+419730	[Wind] Ether Badge Lv.10
+419731	[Earth] Ether Badge Lv.1
+419732	[Earth] Ether Badge Lv.2
+419733	[Earth] Ether Badge Lv.3
+419734	[Earth] Ether Badge Lv.4
+419735	[Earth] Ether Badge Lv.5
+419736	[Earth] Ether Badge Lv.6
+419737	[Earth] Ether Badge Lv.7
+419738	[Earth] Ether Badge Lv.8
+419739	[Earth] Ether Badge Lv.9
+419740	[Earth] Ether Badge Lv.10
+419741	[Darkness] Ether Badge Lv.1
+419742	[Darkness] Ether Badge Lv.2
+419743	[Darkness] Ether Badge Lv.3
+419744	[Darkness] Ether Badge Lv.4
+419745	[Darkness] Ether Badge Lv.5
+419746	[Darkness] Ether Badge Lv.6
+419747	[Darkness] Ether Badge Lv.7
+419748	[Darkness] Ether Badge Lv.8
+419749	[Darkness] Ether Badge Lv.9
+419750	[Darkness] Ether Badge Lv.10
+419751	[Water] Ether Badge Lv.1
+419752	[Water] Ether Badge Lv.2
+419753	[Water] Ether Badge Lv.3
+419754	[Water] Ether Badge Lv.4
+419755	[Water] Ether Badge Lv.5
+419756	[Water] Ether Badge Lv.6
+419757	[Water] Ether Badge Lv.7
+419758	[Water] Ether Badge Lv.8
+419759	[Water] Ether Badge Lv.9
+419760	[Water] Ether Badge Lv.10
+419761	[Fire] Transcended Ether Badge (Attack) Lv.1
+419762	[Fire] Transcended Ether Badge (Attack) Lv.2
+419763	[Fire] Transcended Ether Badge (Attack) Lv.3
+419764	[Fire] Transcended Ether Badge (Attack) Lv.4
+419765	[Fire] Transcended Ether Badge (Attack) Lv.5
+419766	[Fire] Transcended Ether Badge (Attack) Lv.6
+419767	[Fire] Transcended Ether Badge (Attack) Lv.7
+419768	[Fire] Transcended Ether Badge (Attack) Lv.8
+419769	[Fire] Transcended Ether Badge (Attack) Lv.9
+419770	[Fire] Transcended Ether Badge (Attack) Lv.10
+419771	[Fire] Transcended Ether Badge (Defense) Lv.1
+419772	[Fire] Transcended Ether Badge (Defense) Lv.2
+419773	[Fire] Transcended Ether Badge (Defense) Lv.3
+419774	[Fire] Transcended Ether Badge (Defense) Lv.4
+419775	[Fire] Transcended Ether Badge (Defense) Lv.5
+419776	[Fire] Transcended Ether Badge (Defense) Lv.6
+419777	[Fire] Transcended Ether Badge (Defense) Lv.7
+419778	[Fire] Transcended Ether Badge (Defense) Lv.8
+419779	[Fire] Transcended Ether Badge (Defense) Lv.9
+419780	[Fire] Transcended Ether Badge (Defense) Lv.10
+419781	[Fire] Transcended Ether Badge (PVP) Lv.1
+419782	[Fire] Transcended Ether Badge (PVP) Lv.2
+419783	[Fire] Transcended Ether Badge (PVP) Lv.3
+419784	[Fire] Transcended Ether Badge (PVP) Lv.4
+419785	[Fire] Transcended Ether Badge (PVP) Lv.5
+419786	[Fire] Transcended Ether Badge (PVP) Lv.6
+419787	[Fire] Transcended Ether Badge (PVP) Lv.7
+419788	[Fire] Transcended Ether Badge (PVP) Lv.8
+419789	[Fire] Transcended Ether Badge (PVP) Lv.9
+419790	[Fire] Transcended Ether Badge (PVP) Lv.10
+419791	[Water] Transcended Ether Badge (Attack) Lv.1
+419792	[Water] Transcended Ether Badge (Attack) Lv.2
+419793	[Water] Transcended Ether Badge (Attack) Lv.3
+419794	[Water] Transcended Ether Badge (Attack) Lv.4
+419795	[Water] Transcended Ether Badge (Attack) Lv.5
+419796	[Water] Transcended Ether Badge (Attack) Lv.6
+419797	[Water] Transcended Ether Badge (Attack) Lv.7
+419798	[Water] Transcended Ether Badge (Attack) Lv.8
+419799	[Water] Transcended Ether Badge (Attack) Lv.9
+419800	[Water] Transcended Ether Badge (Attack) Lv.10
+419801	[Water] Transcended Ether Badge (Defense) Lv.1
+419802	[Water] Transcended Ether Badge (Defense) Lv.2
+419803	[Water] Transcended Ether Badge (Defense) Lv.3
+419804	[Water] Transcended Ether Badge (Defense) Lv.4
+419805	[Water] Transcended Ether Badge (Defense) Lv.5
+419806	[Water] Transcended Ether Badge (Defense) Lv.6
+419807	[Water] Transcended Ether Badge (Defense) Lv.7
+419808	[Water] Transcended Ether Badge (Defense) Lv.8
+419809	[Water] Transcended Ether Badge (Defense) Lv.9
+419810	[Water] Transcended Ether Badge (Defense) Lv.10
+419811	[Water] Transcended Ether Badge (PVP) Lv.1
+419812	[Water] Transcended Ether Badge (PVP) Lv.2
+419813	[Water] Transcended Ether Badge (PVP) Lv.3
+419814	[Water] Transcended Ether Badge (PVP) Lv.4
+419815	[Water] Transcended Ether Badge (PVP) Lv.5
+419816	[Water] Transcended Ether Badge (PVP) Lv.6
+419817	[Water] Transcended Ether Badge (PVP) Lv.7
+419818	[Water] Transcended Ether Badge (PVP) Lv.8
+419819	[Water] Transcended Ether Badge (PVP) Lv.9
+419820	[Water] Transcended Ether Badge (PVP) Lv.10
+419821	[Earth] Transcended Ether Badge (Attack) Lv.1
+419822	[Earth] Transcended Ether Badge (Attack) Lv.2
+419823	[Earth] Transcended Ether Badge (Attack) Lv.3
+419824	[Earth] Transcended Ether Badge (Attack) Lv.4
+419825	[Earth] Transcended Ether Badge (Attack) Lv.5
+419826	[Earth] Transcended Ether Badge (Attack) Lv.6
+419827	[Earth] Transcended Ether Badge (Attack) Lv.7
+419828	[Earth] Transcended Ether Badge (Attack) Lv.8
+419829	[Earth] Transcended Ether Badge (Attack) Lv.9
+419830	[Earth] Transcended Ether Badge (Attack) Lv.10
+419831	[Earth] Transcended Ether Badge (Defense) Lv.1
+419832	[Earth] Transcended Ether Badge (Defense) Lv.2
+419833	[Earth] Transcended Ether Badge (Defense) Lv.3
+419834	[Earth] Transcended Ether Badge (Defense) Lv.4
+419835	[Earth] Transcended Ether Badge (Defense) Lv.5
+419836	[Earth] Transcended Ether Badge (Defense) Lv.6
+419837	[Earth] Transcended Ether Badge (Defense) Lv.7
+419838	[Earth] Transcended Ether Badge (Defense) Lv.8
+419839	[Earth] Transcended Ether Badge (Defense) Lv.9
+419840	[Earth] Transcended Ether Badge (Defense) Lv.10
+419841	[Earth] Transcended Ether Badge (PVP) Lv.1
+419842	[Earth] Transcended Ether Badge (PVP) Lv.2
+419843	[Earth] Transcended Ether Badge (PVP) Lv.3
+419844	[Earth] Transcended Ether Badge (PVP) Lv.4
+419845	[Earth] Transcended Ether Badge (PVP) Lv.5
+419846	[Earth] Transcended Ether Badge (PVP) Lv.6
+419847	[Earth] Transcended Ether Badge (PVP) Lv.7
+419848	[Earth] Transcended Ether Badge (PVP) Lv.8
+419849	[Earth] Transcended Ether Badge (PVP) Lv.9
+419850	[Earth] Transcended Ether Badge (PVP) Lv.10
+419851	[Wind] Transcended Ether Badge (Attack) Lv.1
+419852	[Wind] Transcended Ether Badge (Attack) Lv.2
+419853	[Wind] Transcended Ether Badge (Attack) Lv.3
+419854	[Wind] Transcended Ether Badge (Attack) Lv.4
+419855	[Wind] Transcended Ether Badge (Attack) Lv.5
+419856	[Wind] Transcended Ether Badge (Attack) Lv.6
+419857	[Wind] Transcended Ether Badge (Attack) Lv.7
+419858	[Wind] Transcended Ether Badge (Attack) Lv.8
+419859	[Wind] Transcended Ether Badge (Attack) Lv.9
+419860	[Wind] Transcended Ether Badge (Attack) Lv.10
+419861	[Wind] Transcended Ether Badge (Defense) Lv.1
+419862	[Wind] Transcended Ether Badge (Defense) Lv.2
+419863	[Wind] Transcended Ether Badge (Defense) Lv.3
+419864	[Wind] Transcended Ether Badge (Defense) Lv.4
+419865	[Wind] Transcended Ether Badge (Defense) Lv.5
+419866	[Wind] Transcended Ether Badge (Defense) Lv.6
+419867	[Wind] Transcended Ether Badge (Defense) Lv.7
+419868	[Wind] Transcended Ether Badge (Defense) Lv.8
+419869	[Wind] Transcended Ether Badge (Defense) Lv.9
+419870	[Wind] Transcended Ether Badge (Defense) Lv.10
+419871	[Wind] Transcended Ether Badge (PVP) Lv.1
+419872	[Wind] Transcended Ether Badge (PVP) Lv.2
+419873	[Wind] Transcended Ether Badge (PVP) Lv.3
+419874	[Wind] Transcended Ether Badge (PVP) Lv.4
+419875	[Wind] Transcended Ether Badge (PVP) Lv.5
+419876	[Wind] Transcended Ether Badge (PVP) Lv.6
+419877	[Wind] Transcended Ether Badge (PVP) Lv.7
+419878	[Wind] Transcended Ether Badge (PVP) Lv.8
+419879	[Wind] Transcended Ether Badge (PVP) Lv.9
+419880	[Wind] Transcended Ether Badge (PVP) Lv.10
+419881	[Darkness] Transcended Ether Badge (Attack) Lv.1
+419882	[Darkness] Transcended Ether Badge (Attack) Lv.2
+419883	[Darkness] Transcended Ether Badge (Attack) Lv.3
+419884	[Darkness] Transcended Ether Badge (Attack) Lv.4
+419885	[Darkness] Transcended Ether Badge (Attack) Lv.5
+419886	[Darkness] Transcended Ether Badge (Attack) Lv.6
+419887	[Darkness] Transcended Ether Badge (Attack) Lv.7
+419888	[Darkness] Transcended Ether Badge (Attack) Lv.8
+419889	[Darkness] Transcended Ether Badge (Attack) Lv.9
+419890	[Darkness] Transcended Ether Badge (Attack) Lv.10
+419891	[Darkness] Transcended Ether Badge (Defense) Lv.1
+419892	[Darkness] Transcended Ether Badge (Defense) Lv.2
+419893	[Darkness] Transcended Ether Badge (Defense) Lv.3
+419894	[Darkness] Transcended Ether Badge (Defense) Lv.4
+419895	[Darkness] Transcended Ether Badge (Defense) Lv.5
+419896	[Darkness] Transcended Ether Badge (Defense) Lv.6
+419897	[Darkness] Transcended Ether Badge (Defense) Lv.7
+419898	[Darkness] Transcended Ether Badge (Defense) Lv.8
+419899	[Darkness] Transcended Ether Badge (Defense) Lv.9
+419900	[Darkness] Transcended Ether Badge (Defense) Lv.10
+419901	[Darkness] Transcended Ether Badge (PVP) Lv.1
+419902	[Darkness] Transcended Ether Badge (PVP) Lv.2
+419903	[Darkness] Transcended Ether Badge (PVP) Lv.3
+419904	[Darkness] Transcended Ether Badge (PVP) Lv.4
+419905	[Darkness] Transcended Ether Badge (PVP) Lv.5
+419906	[Darkness] Transcended Ether Badge (PVP) Lv.6
+419907	[Darkness] Transcended Ether Badge (PVP) Lv.7
+419908	[Darkness] Transcended Ether Badge (PVP) Lv.8
+419909	[Darkness] Transcended Ether Badge (PVP) Lv.9
+419910	[Darkness] Transcended Ether Badge (PVP) Lv.10
+419911	12th Anniversary Badge
+419912	Veteran Warrior's Badge Lv.1
+419913	Veteran Warrior's Badge Lv.2
+419914	Veteran Warrior's Badge Lv.3
+419915	Veteran Warrior's Badge Lv.4
+419916	Veteran Warrior's Badge Lv.5
+419917	Veteran Warrior's Badge Lv.6
+419918	Veteran Warrior's Badge Lv.7
+419919	Veteran Warrior's Badge Lv.8
+419920	Veteran Warrior's Badge Lv.9
+419921	Veteran Warrior's Badge Lv.10
+419922	9th Anniversary Badge
+419923	Halloween 2019 Badge
+419924	Wind and Thunder Badge
+419925	Loving Valentine Badge
+419926	Transcended Veteran Warrior's Badge Lv.1
+419927	Transcended Veteran Warrior's Badge Lv.2
+419928	Transcended Veteran Warrior's Badge Lv.3
+419929	Transcended Veteran Warrior's Badge Lv.4
+419930	Transcended Veteran Warrior's Badge Lv.5
+419931	Transcended Veteran Warrior's Badge Lv.6
+419932	Transcended Veteran Warrior's Badge Lv.7
+419933	Transcended Veteran Warrior's Badge Lv.8
+419934	Transcended Veteran Warrior's Badge Lv.9
+419935	Transcended Veteran Warrior's Badge Lv.10
 end
 405110	The Spear of Dawn
 405111	Complete your class change-up. The Order of the Dawn will take you, and you may create a Paladin.
