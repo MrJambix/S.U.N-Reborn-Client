@@ -246,7 +246,7 @@ StrCode	Str	FieldEnd
 25001	Press the K key to open the Skill window.	
 25002	Press the Enter key to open the chat input box.	
 25003	Press the C key to open the Character window.	
-25004	Double-click the Cube to open the Cube window.	
+25004	Press the Cube button in your Inventory to open the Cube window.	
 25005	Press the K key to open the Skill window, then click the Custom Passive tab.	
 30000	Welcome.<RETURN=1/>This is the library of knowledge, the '<COLOR=FFE46D0A>Information Room</COLOR>'.<RETURN=1/>Here you can browse all sorts of practical information gathered from the advice of adventurers and scholars across the continent, as well as records such as the history of the continent.	
 30001	The default shortcut keys are shown in the picture above.	
@@ -325,7 +325,7 @@ StrCode	Str	FieldEnd
 30097	To enter a mission area through the Battle Zone you must first <COLOR=FFE46D0A>complete the prerequisite quest</COLOR>. If you are already on the <COLOR=FFE46D0A>'[Mission] quest'</COLOR> for that mission area, you have completed the prerequisite quest.	
 30098	The <COLOR=FFE46D0A>free pass level</COLOR> is the <COLOR=FFE46D0A>level at which you may enter and leave the Battle Zone freely</COLOR> without completing the prerequisite quest.<RETURN=1/>Each area has its own free pass level, and the free pass level for the <COLOR=FFE46D0A>Forest of Beasts </COLOR>is <COLOR=FFE46D0A>Lv. 20 </COLOR>.	
 30100	To enter a mission area through the Battle Zone you must first <COLOR=FFE46D0A>complete the prerequisite quest</COLOR>. If you are already on the <COLOR=FFE46D0A>'[Mission] quest'</COLOR> for that mission area, you have completed the prerequisite quest.	
-30102	The <COLOR=FFE46D0A>Cube</COLOR> is a magic tool that <COLOR=FFE46D0A>combines</COLOR> several items or <COLOR=FFE46D0A>breaks down</COLOR> existing ones to <COLOR=FFE46D0A>create new items</COLOR>.<RETURN=1/>First open your <COLOR=FF0070C0>Inventory (I)</COLOR> and <COLOR=FF0070C0>double left-click</COLOR> the <COLOR=FFE46D0A>Cube</COLOR> you received from Sentry Captain Bachen.	
+30102	The <COLOR=FFE46D0A>Cube</COLOR> is a magic tool that <COLOR=FFE46D0A>combines</COLOR> several items or <COLOR=FFE46D0A>breaks down</COLOR> existing ones to <COLOR=FFE46D0A>create new items</COLOR>.<RETURN=1/>First open your <COLOR=FF0070C0>Inventory (I)</COLOR> and press the <COLOR=FFE46D0A>Cube</COLOR> button. Every character has one.	
 30103	<COLOR=FF0070C0>Right-click</COLOR> the <COLOR=FFE46D0A>Beast Blood</COLOR> and <COLOR=FFE46D0A>Purified Ether</COLOR> in your <COLOR=FF0070C0>Inventory (I)</COLOR> to <COLOR=FFE46D0A>place them in the Cube</COLOR>.<RETURN=1/>Once both are in, <COLOR=FF0070C0>click the 'Combine' button</COLOR> in the Cube window.	
 30105	<COLOR=FF0070C0>Right-click</COLOR> the <COLOR=FFE46D0A>Liberation Army weapon</COLOR> in your <COLOR=FF0070C0>Inventory (I)</COLOR> to <COLOR=FFE46D0A>place it in the Cube</COLOR>.<RETURN=1/>Once it is in, <COLOR=FF0070C0>click the 'Disassemble' button</COLOR> in the Cube window.	
 30106	Beyond the recipes the crafting NPCs know, there are many more Cube combinations and disassembly formulas that have not yet been discovered.<RETURN=1/>Finding out what can be combined and what can be broken down may well become a pleasure of its own.	

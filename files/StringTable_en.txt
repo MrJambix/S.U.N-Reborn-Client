@@ -15718,7 +15718,7 @@ start
 12152	Hard Emerald Zard
 12153	Sharp Diamond Zard
 12154	Hard Diamond Zard
-3401	Mysterious magic box that allows you to try different types of synthesis through a crafting merchant. <Double click to open>
+3401	Combines items or breaks them down. Every character has a Cube now: open it with the Cube button in your Inventory.
 //오후 4:31 2010-11-01	
 50559	Flying Vessel Sleipnir
 50560	Flying Vessel Svadilfari
@@ -30634,7 +30634,7 @@ start
 9047	October Premium Combination
 9048	November Premium Combination
 //오후 10:18 2014-11-18
-3277	Each region holds its own Temple of Blood Takeover once a week. All guilds can take part freely, and the guild that completes the final imprint becomes the new owner of the area.\n\nMon 20:00  Forest of Beasts\nTue 14:00  Etherain Sewer\nWed 20:00  Frozen Palace\nThu 14:00  Valley of the Dragonkin\nFri 20:00  Aiort Graveyard\nSat 20:00  Helron's Castle\n(45 minutes each, server time US Eastern)\n\nHold a zone in a region? To fight for another zone there, your guild must first win its Pledge of King bid, and only zones better than your best one can be bid on.\n\n(1 Pledge of King is consumed each time you enter the Temple of Blood. )
+3277	Each region holds its own Temple of Blood Takeover once a week. All guilds can take part freely, and the guild that completes the final imprint becomes the new owner of the area.\n\nMon 20:00  Forest of Beasts\nTue 14:00  Etherain Sewer\nWed 20:00  Frozen Palace\nThu 14:00  Valley of the Dragonkin\nFri 20:00  Aiort Graveyard\nSat 17:00  Serient\nSat 20:00  Helron's Castle\n(45 minutes each, server time US Eastern)\n\nHold a zone in a region? To fight for another zone there, your guild must first win its Pledge of King bid, and only zones better than your best one can be bid on.\n\n(1 Pledge of King is consumed each time you enter the Temple of Blood. )
 //오후 3:29 2014-11-20
 9094	Recovery Potion Material
 9095	Special Potion Material
@@ -34935,6 +34935,13 @@ start
 406318	Locked
 406319	Fixed
 406320	Nothing to reroll: the unlocked lines can't change any further. Nothing was taken.
+406321	Auto Reroll
+406322	Stop
+406323	Auto: %d rolls
+406324	Stats
+406325	Click a stat to lock it. Each lock raises the cost.
+406326	Auto Reroll stopped after %d rolls.
+406327	Range
 406350	Campfire Warmth I
 406351	Campfire Warmth II
 406352	Campfire Warmth III
@@ -37134,6 +37141,10 @@ start
 407950	Aegis
 407951	Punisher
 407952	[W-2] Blood-stained Sephira's
+407953	Raises Skill Enhancement for %s skills.
+407954	Raises Skill Enhancement for %s skills (each point counts half).
+407955	Shown for your %s tree, the one with the most skill points.
+407956	Affects Casting Speed and Elemental Damage. \n
 407960	Bloodstained Sephira's Lance
 407961	Bloodstained Sephira Armor
 407962	Bloodstained Sephira Pants
@@ -37844,7 +37855,7 @@ start
 416416	chance to appear
 416600	Bestiary
 416601	What every monster can drop, and what the cube can make.
-416602	Drops are shown by how often they turn up, not exact chances. Event bonuses are not included.
+416602	Chances are per kill at normal rates. Event bonuses are not included. Hover an item for details.
 416603	Monsters
 416604	Cube Recipes
 416605	Search monsters or items
@@ -37874,6 +37885,10 @@ start
 416629	This monster drops nothing.
 416630	Leader
 416631	Captain
+416632	HP
+416633	Attack
+416634	Defence
+416635	Drag to turn, scroll to zoom
 600410	[Enhancement] Polka Dot Sunbrella Costume
 600411	Victor's Golden Flag
 406809	Paladin Wedding Costume (Unlimited)
@@ -39364,6 +39379,8 @@ start
 417168	20,000 SUN CHIPs!!
 417169	30,000 SUN CHIPs!!
 417170	Side effect: When used in duplication, Attack Speed and Movement Speed are decreased.
+417171	Fortune's Dodge: %d%% chance to avoid a hit completely
+417172	Safe Enchant: %d%% chance a failed enchant keeps the item and its level
 417300	Beta Phase II Vanguard Sigil
 417301	Given to everyone who answered the call for Beta Phase II of S.U.N Reborn.\nKeep it in your bag and its power is always on. Nothing to equip, nothing to switch on.\nPremium doubles its EXP and Heim bonus.
 417302	Beta Phase II: The Vanguard
@@ -39458,6 +39475,8 @@ start
 418225	Season 1 has not started yet.
 418226	Earn points from missions, towers, Chaos Zone, Corrupted Temple and quests (from level %d). Hover a reward to see it.
 418227	Normal: everyone  -  Premium: while Premium is active  -  Season Pass: bought on the website
+419200	Send crash reports automatically
+419201	A crash report was sent. Thank you.
 418101	Takeover: every Monday 20:00 ~ 20:45 (server time, US Eastern)
 418102	Takeover: every Tuesday 14:00 ~ 14:45 (server time, US Eastern)
 418103	Takeover: every Wednesday 20:00 ~ 20:45 (server time, US Eastern)
@@ -39470,6 +39489,7 @@ start
 418110	Holding several zones: each bonus counts once, at its highest value.
 418111	Your guild already holds a zone in this region that is as strong or stronger. You can only bid on zones here with better bonuses than your best one.
 418112	Your guild holds ground in this region, so here it can only fight for its own zones or for a zone it won the Pledge of King bid for.
+418113	Takeover: every Saturday 17:00 ~ 17:45 (server time, US Eastern)
 415058	Fastest Clear
 418120	Fastest Clear
 418121	All-time Nightmare records. Faster clears and bigger teams score more points.
@@ -40255,4 +40275,125 @@ start
 419935	Transcended Veteran Warrior's Badge Lv.10
 419980	Candy Cane Tiger
 419981	Summons your Candy Cane Tiger. <Right click to summon>
+424110	Cube: combine items or break them down. Every character has one.
+424120	Items
+424121	Search all items...
+424122	Weapons
+424123	Armour
+424124	Rings
+424125	Necklaces
+424126	Wings
+424127	Specials
+424128	Pets
+424129	Zards
+424130	Supplies
+424131	Materials
+424132	All classes
+424133	Berserker
+424134	Dragon Knight
+424135	Shadow
+424136	Valkyrie
+424137	Elementalist
+424138	Mystic
+424139	Hellroid
+424140	Witchblade
+424141	Paladin
+424142	Pick an item on the left to see where it comes from.
+424143	No items found.
+424144	Dropped by
+424145	Sold by
+424146	Crafting
+424147	Cube
+424148	Cube  (one of %d possible results)
+424149	Quest reward
+424150	Cash Shop
+424151	Available in the Cash Shop
+424152	Evolves from
+424153	Not available yet
+424154	and %d more
+424155	Lv. %d
+424180	Gear Conversion
+424181	Turn a piece of gear into the same piece for another class.
+424182	Enchant, awakening, options and sockets stay as they are. Costumes and timed items cannot be converted.
+424183	Right-click a piece in your bag.
+424184	Your item
+424185	Becomes
+424186	Class
+424187	Weapon 1
+424188	Weapon 2
+424189	Cost: %s Heim (you have %s)
+424190	Convert
+424191	Click again to confirm
+424192	%s is now %s.
+424193	Pick a class.
+424194	Gear Conversion
+424195	Change a piece of gear to another class.
+424197	Berserker
+424198	Dragon Knight
+424199	Shadow
+424200	Valkyrie
+424201	Elementalist
+424202	Mystic
+424203	Hellroid
+424204	Witchblade
+424205	Paladin
+424206	Gear conversion is not available right now.
+424207	That item is no longer in your bag.
+424208	There is no matching piece for that class.
+424209	This piece already belongs to that class.
+424210	Unlock this item first.
+424211	Timed items cannot be converted.
+424212	Remove the other look from this item first.
+424213	This piece cannot keep all of its options, so it was not converted.
+424214	You do not have enough Heim.
+424215	You cannot convert gear right now. Finish what you are doing first.
+424216	You can only convert gear in a town.
+424217	The result or the price changed. Check it and try again.
+424218	Checking...
+424220	Party Finder
+424221	Find a group, or post your own. A listing stays up for one hour.
+424222	The leader gets your request and sends the invite. Notes are seen by everybody.
+424223	Nobody is looking for players right now. Post a listing below.
+424224	Loading...
+424225	All
+424226	Missions
+424227	Hunting
+424228	Colosseum
+424229	Quests
+424230	Other
+424231	Your listing
+424232	Add a note (optional)
+424233	From level
+424234	To level
+424235	Players
+424236	Post
+424237	Update
+424238	Remove
+424239	Ask to Join
+424240	Lv. %d
+424241	Lv. %d-%d
+424242	%d/%d players
+424243	%s (Lv. %d %s) wants to join your party. Send an invite?
+424244	%s (Lv. %d %s) wants to join your party.
+424245	Your listing is up.
+424246	Your listing was removed.
+424247	Request sent. The leader can now invite you.
+424248	Please wait a moment before asking again.
+424249	You cannot post while your chat is restricted.
+424250	That listing is no longer available.
+424251	That party is already full.
+424252	Leave your party before asking to join another.
+424253	Your level does not fit that listing.
+424254	That did not work. Please try again.
+424255	Only the party leader can post a listing.
+424260	Titles
+424261	Every title you own adds its stats, worn or not. Wear one to show it to others.
+424262	Search titles or stats...
+424263	%d titles owned
+424264	Wear
+424265	Take Off
+424266	Worn now
+424267	Shows an emblem
+424268	No titles found.
+424269	No stats
 end

@@ -520,6 +520,8 @@ z598	"z598_z.dds"
 //Sovereign of the Sun seal (Best of Best #1): z105/z106 recoloured yellow
 z900	"z900_z.dds"
 z901	"z901_z.dds"
+z902	"z902.dds"
+z903	"z903.dds"
 jp12	"z312_z.dds"
 jp13	"z313_z.dds"
 jp14	"z314_z.dds"

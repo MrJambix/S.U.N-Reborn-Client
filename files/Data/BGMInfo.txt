@@ -364,3 +364,8 @@ Num	Desc	Type	FieldCode	MapType	BGMNum	FieldEnd
 358	고행자를위한길_미션	1	144	3	70		
 359	고행자를위한길_필드	1	58321	10	38		
 360	가이아의눈물오아시스_필드	1	58341	10	70		
+361	Serient_ToB	1	64601	14	31	
+362	Serient_ToB	1	64602	14	31	
+363	Serient_ToB	1	64603	14	31	
+364	Serient_ToB	1	64604	14	31	
+365	Serient_ToB	1	64605	14	31	
