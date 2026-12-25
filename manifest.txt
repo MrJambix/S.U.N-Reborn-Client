@@ -1,5 +1,5 @@
 # S.U.N Reborn patch manifest
-# generated 2026-12-25 09:36 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
+# generated 2026-12-25 12:48 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
 FORMAT 1
 BASEPATH files
 PATCH 2026-12-25
@@ -10861,5 +10861,5 @@ pack d6fe15e4499be4352ca5caaec0dd0d96abfc2f7aa96f843fe75abd6bd4be61cb 5944 Data\
 pack 1983f72a334d1050f83b33e6ac8d82c84de9c0344bcecfa2154461dcd63f9e1b 49774 Data\NPC\m2005\hs03_bleedmil_damage_skill_3.wza
 pack 3510fe6db7ee927c0281d64d475f1e4c03dcda179ff68d6c8b7bda551ada459c 17374 Data\NPC\m2005\hs04_bleedmil_damage_skill_4.wza
 pack 7fa6ea69b84d8b94f7cf37ae86f5d76cf6ac4d40ff511ed7bed958685dcdf170 2289 Data\Riding\A011\CandyTiger.wzu
-pack 7f432c176980350fcf41b7d4037a497f9223d31b5ef2bfe94ac3bd5fce89af39 699192 Data\Riding\A011\candytiger_di_h.dds
+pack a6ac4c930ff8a00c478b7066a6fdf762e7a0434550cbbed09ad75a7f095c7324 699192 Data\Riding\A011\candytiger_di_h.dds
 pack c61fa6de0e8cd1ab61af870babe218080b3c7fdc99e5e797a272dee23c999e15 640 Data\Icon\Commercial\CandyTiger.dds
