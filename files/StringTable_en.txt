@@ -40252,4 +40252,6 @@ start
 419933	Transcended Veteran Warrior's Badge Lv.8
 419934	Transcended Veteran Warrior's Badge Lv.9
 419935	Transcended Veteran Warrior's Badge Lv.10
+419980	Candy Cane Tiger
+419981	Summons your Candy Cane Tiger. <Right click to summon>
 end

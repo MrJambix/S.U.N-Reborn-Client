@@ -50,3 +50,4 @@ Index	AniMaping	Flying	MonsterCode	SetParts1	SetParts2	SetParts3	SetSpeed	SetJum
 76	A	0	55922	0	0	0	500	160	80	0	20	10	1	1.0	A648	//80K (Arkadia original)																																																																																							
 77	A	0	55924	0	0	0	500	160	80	0	20	10	1	1.0	A648	//WorldCup (Arkadia original)																																																																																							
 49	D	0	8000	0	0	0	500	135	40	0	20	10	1	1	A648																																																																																								
+50	A	0	5488	0	0	0	500	160	80	0	20	10	1	1.0	A648																																																																																								

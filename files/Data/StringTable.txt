@@ -36525,6 +36525,8 @@ start
 419933	Transcended Veteran Warrior's Badge Lv.8
 419934	Transcended Veteran Warrior's Badge Lv.9
 419935	Transcended Veteran Warrior's Badge Lv.10
+419980	Candy Cane Tiger
+419981	Summons your Candy Cane Tiger. <Right click to summon>
 end
 405110	The Spear of Dawn
 405111	Complete your class change-up. The Order of the Dawn will take you, and you may create a Paladin.

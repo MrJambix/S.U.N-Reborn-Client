@@ -18452,3 +18452,5 @@ dwCode	szFileName	FieldEnd
 66467 Data\Icon\element\Events\2018Halloween1.tga		
 66468 Data\Icon\element\Events\11Years_badge.tga		
 66469 Data\Icon\element\Badge\v_Badge_BattleReward_Synthesis.dds		
+67150 Data\Riding\A011\CandyTiger.wzu		
+67151 Data\Icon\Commercial\CandyTiger.dds		

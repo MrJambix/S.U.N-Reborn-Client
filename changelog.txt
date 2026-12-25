@@ -20,6 +20,8 @@
 
 FORMAT 1
 
+[2026-12-25] event | New mount: the Candy Cane Tiger
+
 [2026-12-25] fix | Path of the Ascetic, Gaia Tears Oasis and Moraine Trade Port: added missing scenery files and full-detail textures, which should stop the loading screen getting stuck when you enter them
 
 [2026-12-24] update | The road to 185: the level cap is now 185, with Path of the Ascetic, Gaia Tears Oasis, Moraine Trade Port and the Ascetic Valley mission, the Second Sun Act V, Nightmare Trial of Earth and Nightmare Trial of Water, Nightmare Monster Colosseum Lv.6, new titles for reaching level 180 and 185, and a new login screen for Beta Phase II
