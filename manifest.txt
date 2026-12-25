@@ -1,5 +1,5 @@
 # S.U.N Reborn patch manifest
-# generated 2026-12-25 14:13 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
+# generated 2026-12-25 15:23 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
 FORMAT 1
 BASEPATH files
 PATCH 2026-12-25
@@ -9,8 +9,8 @@ loose 611e885b8bbe23c3cce6f8b840ec8b31eba5d2a5d38fa2ec5d580a595ed68018 11419648 
 loose 98d04e2776ca154dfb43cd44d7ba3a30c45c1f83d1922662052d3f84da72c87c 3689472 Launcher.exe
 loose cc2e2e309b5eaffdb0ceb77879e66e2d606cffb426af9b2c223957aa6fe37121 13283 Launcher.ini
 script ae4e73d3b0718f0959f250e83e6d49fcbb7ec9ddb44354d686327831d3b4e421 1200459 Data\ChargeIteminfo.txt
-script 8a863a0a567b5f1713a4dd0eafe46264685e132ce6b104bc2f6e0e637a5a8207 3963357 Data\ArmorItemInfo.txt
-script b058aa9672ee4203bbc8fa119ea95242bbb17cfce67fbac30b4e6287055a3009 894722 Data\WeaponItemInfo.txt
+script 47a5297311bbdc19b97a04daaa9ecdf636d4e157b6306fff3a9102df5861ddb1 3962031 Data\ArmorItemInfo.txt
+script c4ae281ffc78f9c135dc932c3aa01ea7a60da9c23adc54e2f247862f41f4c9e3 894293 Data\WeaponItemInfo.txt
 script b90391f1e4b02f6f8a18a172b469c71c8baed1f85d022cba348e6179da9b60fc 11929 Data\DominationInfo.txt
 script 267b21ffb455db37b78c933d53329fc8531d8dd98a0558f0461642adddb40ce7 679195 Data\AccessoryItemInfo.txt
 script 01076c16ccb0dc90d85cc93b3a6a624af753b89dbfbe41e0b3ce88e2083ddd71 2706649 Data\WasteItemInfo.txt
