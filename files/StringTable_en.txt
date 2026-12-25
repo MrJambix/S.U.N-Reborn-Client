@@ -39363,6 +39363,7 @@ start
 417167	15,000 SUN CHIPs!!
 417168	20,000 SUN CHIPs!!
 417169	30,000 SUN CHIPs!!
+417170	Side effect: When used in duplication, Attack Speed and Movement Speed are decreased.
 417300	Beta Phase II Vanguard Sigil
 417301	Given to everyone who answered the call for Beta Phase II of S.U.N Reborn.\nKeep it in your bag and its power is always on. Nothing to equip, nothing to switch on.\nPremium doubles its EXP and Heim bonus.
 417302	Beta Phase II: The Vanguard
