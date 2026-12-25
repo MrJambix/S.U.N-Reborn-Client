@@ -20,6 +20,8 @@
 
 FORMAT 1
 
+[2026-12-25] update | A new launcher: the next Temple of Blood battle with a countdown in your own time, running EXP bonuses, the top 3 by level, and an Events tab with the whole week. Also a server status light, Verify / repair files, display options, a countdown to the daily restart, unread counts on News and Changelog, quick links to the website, Discord, guides and rankings, and smoother animations you can turn off in Options
+
 [2026-12-25] event | New mount: the Candy Cane Tiger
 
 [2026-12-25] fix | Path of the Ascetic, Gaia Tears Oasis and Moraine Trade Port: added missing scenery files and full-detail textures, which should stop the loading screen getting stuck when you enter them
