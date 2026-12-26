@@ -115,3 +115,5 @@ Index	OptionName	ValueType	ValueType2	Ncode	FieldEnd
 128	PerfectRoll	0	0	406761	
 130	LotteryLuck	0	0	407602	
 151	Penetration	1	0	422944	
+152	SkillDefense	0	0	422945	
+153	DebuffSuccess	1	0	422946	

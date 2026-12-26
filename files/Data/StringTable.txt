@@ -36616,6 +36616,212 @@ start
 421197	[U-6.5] Ether Blaster
 421198	[U-6.5] Arcblade
 422944	Penetration
+421000	Copper
+421001	Bronze
+421002	Hematite
+421003	Steel
+421010	Black Iron
+421011	Brass
+421029	[E-1] Level-up Reward
+421030	[E-1.5] Level-up Reward
+421031	[E-2] Level-up Reward
+421032	[E-2.5] Level-up Reward
+421071	[E-4.5] Prestigious Blainn's
+421072	[E-4.5] Prestigious Gunnarr's
+421073	[E-4.5] Prestigious Gridr's
+421074	[E-4.5] Prestigious Rindr's
+421075	[E-4.5] Prestigious Shachhi's
+421076	[E-4.5] Prestigious Idun's
+421077	[E-4.5] Prestigious Volundr's
+421078	[E-4.5] Prestigious Sinmara's
+421105	[E-6] Dreamy Eos'
+421106	[E-6] Dreamy Selene's
+421107	[E-6] Dreamy Hyperion's
+421108	[E-6] Dreamy Leto's
+421109	[E-6] Dreamy Pallas'
+421110	[E-6] Dreamy Dione's
+421199	The returning hero's
+421203	returner
+421204	Bellis
+421205	Liatris
+421206	Anemone
+421207	Iris
+421208	Vritra
+421209	Yaksa
+421210	Hanuman
+421211	Makara
+421212	Stupid Stranger's
+421213	Traveler's
+421214	Exotic Wind
+421215	Unknown Fragrance
+421216	Stranger Hunter's
+421217	Cruel occupation Forces's
+421218	Other Ethnic Dominator's
+421219	Cold Fascinating
+421220	Special Blain Armor
+421221	Special Blain Helmet
+421222	Special Blain Pants
+421223	Special Blain Boots
+421224	Special Blain Gloves
+421225	Special Gunnar Armor
+421226	Special Gunnar Helmet
+421227	Special Gunnar Pants
+421228	Special Gunnar Boots
+421229	Special Gunnar Gloves
+421230	Special Rindr Armor
+421231	Special Rindr Helmet
+421232	Special Rindr Pants
+421233	Special Rindr Boots
+421234	Special Rindr Gloves
+421235	Special Gridr Armor
+421236	Special Gridr Helmet
+421237	Special Gridr Pants
+421238	Special Gridr Boots
+421239	Special Gridr Gloves
+421240	Special Shachi Armor
+421241	Special Shachi Helmet
+421242	Special Shachi Pants
+421243	Special Shachi Boots
+421244	Special Shachi Gloves
+421245	Special Idun Armor
+421246	Special Idun Helmet
+421247	Special Idun Pants
+421248	Special Idun Boots
+421249	Special Idun Gloves
+421250	Special Volund Armor
+421251	Special Volund Helmet
+421252	Special Volund Pants
+421253	Special Volund Boots
+421254	Special Volund Gloves
+421255	Special Sinmara Armor
+421256	Special Sinmara Helmet
+421257	Special Sinmara Pants
+421258	Special Sinmara Boots
+421259	Special Sinmara Gloves
+421260	Special Abellio Armor
+421261	Special Abellio Helmet
+421262	Special Abellio Pants
+421263	Special Abellio Boots
+421264	Special Abellio Gloves
+421265	Special Belisa Armor
+421266	Special Belisa Helmet
+421267	Special Belisa Pants
+421268	Special Belisa Boots
+421269	Special Belisa Gloves
+421270	Special Pater Armor
+421271	Special Pater Helmet
+421272	Special Pater Pants
+421273	Special Pater Boots
+421274	Special Pater Gloves
+421275	Special Andarta Armor
+421276	Special Andarta Helmet
+421277	Special Andarta Pants
+421278	Special Andarta Boots
+421279	Special Andarta Gloves
+421280	Flag Trader's Armor (Helloid)
+421281	Flag Trader's Armor (Berserker)
+421282	Alterna Maahes Helmet Berserker
+421283	Alterna Miner Helmet Dragon Knight
+421284	Alterna Wep Helmet Valkyrie
+421285	Alterna Diana Helmet Elementalist
+421286	Alterna Nergal Helmet Shadow
+421287	Alterna Irene Helmet Mystic
+421288	Alterna Vulca Helmet Helroid
+421289	Alterna Menhit Helmet Witchblade
+421290	Alterna II Void Maahes Helmet
+421291	Alterna II Void Miner Helmet
+421292	Alterna II Void Wep Helmet
+421293	Alterna II Void Diana Helmet
+421294	Alterna II Void Nergal Helmet
+421295	Alterna II Void Irene Helmet
+421296	Alterna II Void Vulca Helmet
+421297	Alterna II Void Menhit Helmet
+422945	Skill Defense
+422946	Debuff Success Rate
+424000	Shadow Wings IV (Normal)
+424001	Mystic Wings IV (Normal)
+424002	Helroid Wings IV (Normal)
+424003	Witchblade Wings IV (Normal)
+424004	Berserker Wings IV (Rare)
+424005	Dragon Knight Wings IV (Rare)
+424006	Valkyrie Wings IV (Rare)
+424007	Elementalist Wings IV (Rare)
+424008	Shadow Wings IV (Rare)
+424009	Mystic Wings IV (Rare)
+424010	Helroid Wings IV (Rare)
+424011	Witchblade Wings IV (Rare)
+424012	Berserker Wings IV (Elite)
+424013	Dragon Knight Wings IV (Elite)
+424014	Valkyrie Wings IV (Elite)
+424015	Elementalist Wings IV (Elite)
+424016	Shadow Wings IV (Elite)
+424017	Mystic Wings IV (Elite)
+424018	Helroid Wings IV (Elite)
+424019	Witchblade Wings IV (Elite)
+424020	Berserker Wings IV (Unique)
+424021	Dragon Knight Wings IV (Unique)
+424022	Valkyrie Wings IV (Unique)
+424023	Elementalist Wings IV (Unique)
+424024	Shadow Wings IV (Unique)
+424025	Mystic Wings IV (Unique)
+424026	Helroid Wings IV (Unique)
+424027	Witchblade Wings IV (Unique)
+424028	Berserker Wings V (Normal)
+424029	Dragon Knight Wings V (Normal)
+424030	Valkyrie Wings V (Normal)
+424031	Elementalist Wings V (Normal)
+424032	Shadow Wings V (Normal)
+424033	Mystic Wings V (Normal)
+424034	Helroid Wings V (Normal)
+424035	Witchblade Wings V (Normal)
+424036	Berserker Wings V (Rare)
+424037	Dragon Knight Wings V (Rare)
+424038	Valkyrie Wings V (Rare)
+424039	Elementalist Wings V (Rare)
+424040	Shadow Wings V (Rare)
+424041	Mystic Wings V (Rare)
+424042	Helroid Wings V (Rare)
+424043	Witchblade Wings V (Rare)
+424044	Berserker Wings V (Elite)
+424045	Dragon Knight Wings V (Elite)
+424046	Valkyrie Wings V (Elite)
+424047	Elementalist Wings V (Elite)
+424048	Shadow Wings V (Elite)
+424049	Mystic Wings V (Elite)
+424050	Helroid Wings V (Elite)
+424051	Witchblade Wings V (Elite)
+424052	Berserker Wings V (Unique)
+424053	Dragon Knight Wings V (Unique)
+424054	Valkyrie Wings V (Unique)
+424055	Elementalist Wings V (Unique)
+424056	Shadow Wings V (Unique)
+424057	Mystic Wings V (Unique)
+424058	Helroid Wings V (Unique)
+424059	Witchblade Wings V (Unique)
+424060	Dimensional Guardian's Special Accessory
+424061	Patron Saint's Special Accessory
+424062	Special Accessory of the Twisted World
+424063	[Engraved] Special Accessory of the Twisted World
+424064	Abyss Conqueror's Special Accessory
+424065	[Engraved] Abyss Conqueror's Special Accessory
+424066	Abyss Conqueror's Special Accessory (Timed)
+424067	[Engraved] Abyss Conqueror's Special Accessory (Timed)
+424068	Cake Slice Crossbow
+424069	Cake Slice Ether Weapon
+424070	Cake Slice Staff
+424071	Cake Slice Orb
+424072	Cake Slice Gauntlet
+424073	Cake Slice Ether Scythe
+424074	Cake Slice Ether Blaster
+424075	Cake Slice Arcblade
+424076	Unfinished Durga Arcblade
+424077	Unique Axe I Costume
+424078	Unique Axe II Costume
+424079	Unique Axe III Costume
+424080	Unique Axe IV Costume
+424081	Paladin School Uniform Costume
+424082	Paladin Rice Cake Helm
+424083	Paladin Santa Head
 end
 405110	The Spear of Dawn
 405111	Complete your class change-up. The Order of the Dawn will take you, and you may create a Paladin.
