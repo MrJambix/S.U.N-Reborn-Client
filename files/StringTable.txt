@@ -37738,6 +37738,9 @@ start
 415427	Looks you have collected for this character's class, out of every look it can wear.
 415428	Showing
 415429	Clear the search to see every look.
+415430	Extras
+415431	Hats, masks and back pieces. You can show one at a time.
+415432	It shows over any costume or armour.
 415600	Strength
 415601	Dexterity
 415602	Vitality
