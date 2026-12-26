@@ -37755,7 +37755,7 @@ start
 415624	Raises your max MP/SP, MP/SP recovery and how long your debuffs last on enemies.
 415625	Raises critical chance, critical damage, Heim found and your chance of better item rolls. Stat points you spend on Luck lower your defense and resistances; Luck from your class, gear, pets and titles is free.
 415626	Points you can spend with the + buttons. Nothing changes until you press Apply.
-415627	The damage range of your normal attacks, before the target's defense.
+415627	The damage range of your attacks, before the target's defense.
 415628	Extra attack power from gear options and buffs.
 415629	Your chance to land a hit. The target's evasion works against it.
 415630	Your chance to land a critical hit.
