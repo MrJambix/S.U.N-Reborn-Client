@@ -1,5 +1,5 @@
 # S.U.N Reborn patch manifest
-# generated 2026-12-26 10:40 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
+# generated 2026-12-26 16:16 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
 FORMAT 1
 BASEPATH files
 PATCH 2026-12-26
@@ -3598,6 +3598,11 @@ pack 3d1fdabb8e43b47d467f1cf4822594f445a9df01ad9850b455d13e1c3287ec8f 400556 Dat
 pack 7061f6602bd53776c181111d2612961afc2aaad230d8af35f77e36ca8e9f9748 1875844 Data\Map\Object\Map_Etherain\Map_Etherain_F1.wmo
 pack c79af16838f900b78e205f6c5a04a2cc8d7638945ba16f29460cebf7ca391709 1146670 Data\Map\Object\map_Aukra\map_Aukra.wmo
 pack 69985fd4d6dc18123c0ab9ba45b47f9a216538d450038546f53f1b27ff59da40 645444 Data\Map\Object\map201\map_Qortoq.wmo
+pack f6005400c609f15aae152ed392eaf40b39e6d4d1dfb6b6e3c5f1a7c04d537c03 1983005 Data\Map\Object\map201\Map201_F.wmo
+pack ac3c8e15d1b8f707cfd3c7f7f7b2a86154fe0b31b25277368f54ab9634e322ab 1094610 Data\Map\Object\map202\Map202_F.wmo
+pack 71c1c1b3da0239dbbe2bab22d0e11d4d093d34a4f22234090d1670958bc925e0 1449537 Data\Map\Object\map203\Map203_F.wmo
+pack 06c77d2ccde83e5807fa6f554984bcba4b79a06235231f7f55cbd7de5b6f4177 1413918 Data\Map\Object\map204\Map204_F.wmo
+pack b0ce3af26815cc89656d4c8b55391396d0bcf15f5aaac77c66f98058dee9297f 1656672 Data\Map\Object\map205\Map205_F.wmo
 pack d2f6c512ed0b6fe4a3060e8f48c23399afd4cf41cf68eeb3f6816c586745b999 524178 Data\Map\Object\map207\map207_Asmara.wmo
 pack 5b405d7d65ea60f163f3969ea44e7ad36428a6cf9f80244c67463271bc3d4ef7 131090 Data\Interface\reborn_actionbar.tga
 pack dd6aa4a9b59d7faacefd52f7dd233536779f69fdb695568ffaa5a6b76c8715c4 262162 Data\Interface\reborn_hud.tga
