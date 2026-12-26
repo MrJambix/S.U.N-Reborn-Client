@@ -1,5 +1,5 @@
 # S.U.N Reborn patch manifest
-# generated 2026-12-26 21:18 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
+# generated 2026-12-26 22:46 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
 FORMAT 1
 BASEPATH files
 PATCH 2026-12-26
@@ -887,7 +887,7 @@ pack b320490c2d1f38de83c78d523cf01ff99434e01e79703b5a52817136cce4fbed 479 Data\I
 pack cb242548cc421b2a1111754d44410c31ca1fb1b7d85964db6ffd4efb903e5c76 485 Data\Interface\cursor\documenton_beta.wzu
 script a0a7746bf6e0ed985b8e0752a2968076c700d541d8312133a041ca818ac2c920 5626 Data\GameOptionList.txt
 script 48cc85504eaf2697786ff9d02fe353a9ffb9801336ce83d8f09c707c1bfa4f7a 1608248 Data\SkillInfo.txt
-script 8ad63581fbe31685d131e77477457e0d285856df3616603e857b925e3db4ef1c 15443 Data\PerkInfo.txt
+script a74c4eeb8a21c11130f94a0299a9add47dfeefe5c28b478b77340d2e8bfc0f32 15443 Data\PerkInfo.txt
 script fb2a8773c8c2f8b8c9ed0dc4d4bafe72752837034e736144ad262e06f24b3e79 59545 Data\Skilltext.txt
 script b2a5a87287a9907fc90a25fe6d6aa5859e703c13fbe80a8e595efb292dee739c 4665 Data\SkillInventoryStore.txt
 script 444448985f04c4c22bffd47afd130b178cf3fc9488612fea5b54b185edcffe3b 89492 Data\StateInfo.txt
