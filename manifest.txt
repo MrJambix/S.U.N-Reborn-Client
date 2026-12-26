@@ -1,5 +1,5 @@
 # S.U.N Reborn patch manifest
-# generated 2026-12-26 18:57 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
+# generated 2026-12-26 20:53 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
 FORMAT 1
 BASEPATH files
 PATCH 2026-12-26
@@ -886,7 +886,7 @@ pack 140926d59a9eab0fbb6b7bec0965fd1e8401cbc0350e933ab7a7c2223bc64b73 2193 Data\
 pack b320490c2d1f38de83c78d523cf01ff99434e01e79703b5a52817136cce4fbed 479 Data\Interface\cursor\scrollon_beta.wzu
 pack cb242548cc421b2a1111754d44410c31ca1fb1b7d85964db6ffd4efb903e5c76 485 Data\Interface\cursor\documenton_beta.wzu
 script a0a7746bf6e0ed985b8e0752a2968076c700d541d8312133a041ca818ac2c920 5626 Data\GameOptionList.txt
-script 0309952a73ec5b734c0cbb75f879ceb56930101ca76d99c86ef190c8f3d3127b 1608208 Data\SkillInfo.txt
+script 48cc85504eaf2697786ff9d02fe353a9ffb9801336ce83d8f09c707c1bfa4f7a 1608248 Data\SkillInfo.txt
 script 8ad63581fbe31685d131e77477457e0d285856df3616603e857b925e3db4ef1c 15443 Data\PerkInfo.txt
 script fb2a8773c8c2f8b8c9ed0dc4d4bafe72752837034e736144ad262e06f24b3e79 59545 Data\Skilltext.txt
 script b2a5a87287a9907fc90a25fe6d6aa5859e703c13fbe80a8e595efb292dee739c 4665 Data\SkillInventoryStore.txt
@@ -1328,7 +1328,7 @@ pack fd97dff75e9acfb267c69dd52252f543846cea7a1ffed7fe29d99439f88a6e2a 8425 Data\
 pack 81e9030b41b0ddb76eb09b7ca3eae560e44032dfaa0121e70502bbbf1a7210c1 174904 Data\Weapon\Shadow\W025\w_sha_25_dagger_di_h.dds
 pack 88a1766fd5a3c6c69a2bf4cf4b90f0cd2fe1b352f243867ac90d563f35af3eac 16512 Data\Effect\z155.dds
 script 0edc5949ad90282b95b5613e14562cd3f4a6e3545e084e864675a82a8be2e22a 267 Data\SkillLiberationSlotInfo.txt
-script accc1f206c653b567570e1dc05db58e24fcd061afa61fb9c00fc757fee2c8c0b 1447327 Data\SkillLiberationAbilityInfo.txt
+script 2389de355232246d33db9fdfb7faf1601bdf6ab10fff90bb3628fa06cade1d65 1447333 Data\SkillLiberationAbilityInfo.txt
 pack 2db152dd3129c6ca0c167c5c98884b1bf3b720fa6786c5fc2973823a0e4566f0 6765 Data\Interface\42_14_Skill_Release.iwz
 pack 28e29755ccb4bc6ba429a56ba3107c54da711e76763a4689d78ca8687c273995 262188 Data\Interface\Skill_Release_01.tga
 pack a3fe6436c0d562c607d033371dbc48784544310a018e9a37237476c4681eed2e 640 Data\Icon\Commercial\LiberationStone_1.dds
