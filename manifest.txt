@@ -1,11 +1,11 @@
 # S.U.N Reborn patch manifest
-# generated 2026-12-26 22:46 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
+# generated 2026-12-26 23:24 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
 FORMAT 1
 BASEPATH files
 PATCH 2026-12-26
 script 903d3d8b6140118e520842b44e2366eddde878cc92d65c314775e692e8e72cbc 23470 Data\Attendance.txt
 script 6b3b127c031645e3059e00de2f1ff08a37a1b8008cd3f19d49ff90bfc551cf65 706488 Data\RewardInfoList.txt
-loose 55314c61f8176e66cb43fd21d2607778213f2e450f9dcf736c8ce3a03d4db8cd 11539968 Sungame.exe
+loose 38f7a6b4589ac3f76bcaa4033a210395831befc18f5e8839eaa9470b8c53e170 11540992 Sungame.exe
 loose 47f898f3e09dab64f7073b8c877e4ff28343960502aa97c023319ce0056da2db 3804672 Launcher.exe
 loose cc2e2e309b5eaffdb0ceb77879e66e2d606cffb426af9b2c223957aa6fe37121 13283 Launcher.ini
 script 3fc92259dd71a148fd8ce5e74c796008cdc8c0bac1d505d772e6a8749718d409 1200963 Data\ChargeIteminfo.txt
