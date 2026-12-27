@@ -1,5 +1,5 @@
 # S.U.N Reborn patch manifest
-# generated 2026-12-27 04:26 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
+# generated 2026-12-27 04:27 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
 FORMAT 1
 BASEPATH files
 PATCH 2026-12-27
@@ -2935,7 +2935,7 @@ script 317d476e4d13503e1a86858f2e8cdc66b9b6f1ffed50a97846b4137d93e9db12 8447 Dat
 script 47f6fb16348dddc9b9e49ca994c88f062df69038888b4489778b45d74a536725 5915968 Data\NPCInfo.txt
 script 721b4af237161b4e648a4b32945620a0a3f8557bf2998baf5da1373bc521c585 41311 Data\World.txt
 script 35ba08ee54c20d79c1190e173836b3623d5125059862ec0b4c8743dfa478da90 26273 Data\Worldsubinfo.txt
-script 6a0af251d634446170ff45e26585ad025f7238429c467c0c69864e83fb1adbe0 69366 Data\MapEnterancePortal.txt
+script 65496438b1ffe442f85d04d3d020e64aaab852f42fb1539c0e46e5f65918563f 69363 Data\MapEnterancePortal.txt
 script 07283d853f9e6162b8e9a8f363be2e6f165c7e376ddd5af6251be7db5eaa6263 16276 Data\BattlezoneMissiontree.txt
 pack b719225961a32a133f0ebc39ecdfb34f408f119f7ca154fa09ffddebe1203ac6 1156 Data\Armor\Z_Kalbus\Custom\C002\C002.WZU
 pack a5a45b07555fc07f23542525f041e0c9413e1a042d81db7bdff92a903468f4a1 69122 Data\Armor\Z_Kalbus\Custom\C002\M_Boss_Omega.jpg

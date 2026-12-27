@@ -20,6 +20,8 @@
 
 FORMAT 1
 
+[2026-12-27] update | Path of the Ascetic: the boss mission is open as soon as you reach the zone, no long quest chain needed first
+
 [2026-12-27] fix | Path of the Ascetic: fixed a crash that could happen when certain monsters in the zone came into view. Some monsters that showed a stand-in look now appear as they should
 
 [2026-12-27] fix | Path of the Ascetic and Gaia Tears Oasis: the loading screen no longer gets stuck when you enter them. The missing rocks, trees, crystals, ruins and doors are now in place
