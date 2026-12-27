@@ -1,5 +1,5 @@
 # S.U.N Reborn patch manifest
-# generated 2026-12-27 02:57 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
+# generated 2026-12-27 04:26 (staged by hand, see manifest.txt.bak_* chain) -- do not hand-edit
 FORMAT 1
 BASEPATH files
 PATCH 2026-12-27
@@ -12148,3 +12148,28 @@ pack 021aa55429ca2f97ecc70198c71e240ae3029df779e9b28ddd5a5d8202f65082 174904 Dat
 pack 0ab20edf28930845b2221055e3e422a454f71974bd116215adc437a697bf923a 87528 Data\Map\Object\Map02\tringel_bri_building01k_h.dds
 pack 316e058a15cd81ba52a996504337d56abbca058cc0cd2d4af5fca3faf75b32ef 43832 Data\Map\Object\Map02\Tringel_furniture_01.dds
 pack f08cbbaee9db615a57a730c321eb17e255c6743a6d3eed8ade440da91956a1ab 43832 Data\Map\Object\Map02\water_h01.dds
+pack ce79efb67c7ccf27048d55b100b41cfa821889204e5d933ec3f0a1298a8beb47 1376384 Data\NPC\M0532\blackknight_di.DDS
+pack d1d6cb600592b1b5023b5bb519183bd3dba2565399c42a7d95fd1e0101b36251 34601 Data\NPC\M2002\A001_Vainass_Attack1.wza
+pack dfdf637587325af4107a0adf23dc1132dd57e74dd532186e85e9d98dcab964bb 39551 Data\NPC\M2002\A002_Vainass_Attack2.wza
+pack 815239a8fc95912bdf1ee7b4e057572def52433ee2eb67626081822f57a14cf5 52421 Data\NPC\M2002\D001_Vainass_Die.wza
+pack 09dc9936c327fa317909ffa01e4664fc318ef2c73d746832f8be8675d5c2ff6d 66281 Data\NPC\M2002\F004_Vainass_Fainting.wza
+pack 18ec265862b402fb2c601052a53c5fa453132be642ee6d02357cb1efdcaba0c6 8861 Data\NPC\M2002\H0L1_Vainass_Damage_SL.wza
+pack 06655bfdb42f70dfdc4ea57c4202c456ebbc243b5468f75f0d522760b1ce7e8e 14801 Data\NPC\M2002\H0L2_Vainass_Damage_BL.wza
+pack 7621242564634ef06f9bfb0fa9db6aadf96710b1256f7a4c9d85c5ae8db3aab2 8861 Data\NPC\M2002\H0R1_Vainass_Damage_SR.wza
+pack ad4fecce403923ca446febddbef753cdebca4ab80c668f21264d40f61cbb5691 14801 Data\NPC\M2002\H0R2_Vainass_Damage_BR.wza
+pack df63e47a7ca18b802d31cdbe8889a9915d8029cd4eccc1f4726b690610c867c7 7871 Data\NPC\M2002\M001_Vainass_Defense.wza
+pack 03156dc22a528bbd11ce002a26a79e0ac99f90c84ba8aa23fbd873a6552f42ae 61331 Data\NPC\M2002\N001_Vainass_Idle.wza
+pack 3d622ebeb3e0320ccc2ece8993093ae2e21ae970787dd6f6defeec3cb02a7cf5 17771 Data\NPC\M2002\N004_Vainass_Walk.wza
+pack d106d162dc7fcd5ef4a025ce308e66cee497f9e15459e080f9870cbe24250aa8 12821 Data\NPC\M2002\N005_Vainass_Run.wza
+pack 9f7774d25f6874dad7283e2a6be8352f7b1d8dea143358d5ecd757a1002eb5f1 1855 Data\NPC\M2002\Vainass.WZU
+pack 4fbb89e271129b57600b9176e2cccd6fa6e5f39169dd6463ac2828dc32a49156 43832 Data\NPC\M2002\Vainass_di_h.dds
+pack 2614b0bae956ec64f46d25b0ed5a89fa708516f9fc5191a5ebaf4dd844a5436b 111439 Data\NPC\M2002\Vainass.WZM
+pack 7685f2b275fc676daa1fd820be37f2358188b50a4e1301e03512acbfb2ff1ec2 63055 Data\NPC\M2002\Vainass_1.wzm
+pack 4f7839140f243a3b372cb169bbd4fa0e2c23b7d213cb5bc0fab96eea71cb93ce 27396 Data\NPC\M2002\Vainass_2.wzm
+pack 1798f8c7c8aa55d564265989430b690e459d848fcdd268c17947cfd61f2a0cd0 43832 Data\NPC\M2002\Vainass_no.DDS
+pack c2cd626ba21e9030c06dcb58179ff326193b20755f92f1ece42d34b53b92acd5 43832 Data\NPC\M2002\Vainass_sp.DDS
+pack 9df5bfb63e65785f4154a59283c3437b159829fadfec60e5a4494eea5be2a941 1398256 Data\NPC\M9018\dof_low_di.dds
+pack 4d8a9d601b8c58dad182f26fa8021a056ba46a686730e74e50206e2df0b362e7 3521 Data\NPC\m2001\HS01_Harazoff_Damage skill_1.wza
+pack 1b202715bdf6ea7b1ed788acb6efdd8138a1c7df883b435678c8da09e9250171 17051 Data\NPC\m2001\HS03_Harazoff_Damage skill_3.wza
+pack c339ff97b1a2a0ddfc26072788675bbb4ff7ced76d983e52d6ac7132743c62db 9551 Data\NPC\m2001\HS04_Harazoff_Damage skill_4.wza
+script 92f3b19eae4c367109b9e61e2008ebf8ac4ac71f2055807d92142e42113d3f30 43826 Data\NPCImageInfo.txt
